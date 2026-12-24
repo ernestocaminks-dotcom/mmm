@@ -11,50 +11,6 @@ play("lastshake"); CAP.append((SEG["lastshake"] + 3.28, now(), "*THE CHEF.*", 14
 FF = now()
 for s, a, b, sp in (("shutter", 13, 31, 2.4), ("sneeze", 36, 58, 3), ("seesaw", 20, 46, 3.2), ("sky", 8, 28, 3), ("dinner", 4, 34, 3.6)): play(s, a, b, 0, sp)
 FFE = now(); play("again"); CAP.append((SEG["again"] + 1.72, now(), "SO... WHOSE|*FAULT* IS IT?", 250, 120))
-# ---- sounds only this film needs ----
-def trumpet(d, f0, f1, seed=0, rough=.5):
-    """elephant: brassy lips, rough and shaking, pitch rises then falls away"""
-    x = tt(d); k = x / d; r = np.random.default_rng(seed); f = (f0 + (f1 - f0) * np.sin(np.pi * np.minimum(1, k * 1.15) * .62)) * (1 + .035 * np.sin(2 * np.pi * 11 * x)) * (1 + .03 * np.interp(x, np.linspace(0, d, int(d * 60) + 2), r.standard_normal(int(d * 60) + 2)))
-    p = 2 * np.pi * np.cumsum(f) / SR; y = np.tanh(3 * (np.sin(p) + .7 * np.sin(2 * p + .4) + .5 * np.sin(3 * p))) * (1 + rough * np.sin(2 * np.pi * 47 * x)) + .25 * r.standard_normal(len(x)); return nm((bp(y, 380, 1500) + .9 * bp(y, 1500, 4200)) * np.minimum(1, x * 30) * np.minimum(1, (d - x) * 7))
-def slide(d, f0, f1):
-    x = tt(d); f = f0 * (f1 / f0) ** (x / d) * (1 + .012 * np.sin(2 * np.pi * 7 * x)); return nm((np.sin(2 * np.pi * np.cumsum(f) / SR) + .06 * nz(d)) * np.minimum(1, x * 30) * np.minimum(1, (d - x) * 20))
-def inhale(d, f0, f1, big=1.):
-    """aah: voiced breath in, rising"""
-    x = tt(d); return nm(scream(d, f0, f1, [(720 / big, 120, 1.), (1150 / big, 140, .8), (2500 / big, 260, .4)], .02, 11, 0, .8) * (.25 + .75 * x / d) + .35 * bp(nz(d), 700, 4000) * (x / d) ** 1.5)
-def choo(d, f0, big=1.):
-    x = tt(d); a = nm(bp(nz(d), 1800 / big, 9000)) * np.exp(-x * 9) * np.minimum(1, x * 200); v = scream(d, f0 * 1.6, f0 * .55, [(430 / big, 110, 1.), (950 / big, 140, .6), (2300 / big, 260, .3)], .02, 12, 0, .6) * np.exp(-x * 4); return nm(a + 1.1 * v + .7 * np.sin(2 * np.pi * (60 * x + 2.5 * (1 - np.exp(-x * 22)))) * np.exp(-x * 9))
-def cough(f0, seed):
-    d = .2; x = tt(d); return nm(scream(d, f0 * 1.25, f0 * .7, MA, .02, seed, 0, 1.4) * np.exp(-x * 13) + .7 * nm(bp(nz(d), 500, 4500)) * np.exp(-x * 24))
-def shake_(d=.13): x = tt(d); return nm(bp(nz(d), 4200, 13000) * np.sin(np.pi * x / d) ** 2)
-def snare(d):
-    x = tt(d); return nm(bp(nz(d), 500, 7000) * (.35 + .65 * np.maximum(0, np.sin(2 * np.pi * 14.5 * x)) ** 3) * (.35 + .65 * x / d))
-def brk(d=1.3):
-    """plates and glasses"""
-    y = np.zeros(int(d * SR)); r = np.random.default_rng(5)
-    for _ in range(34): a = int(r.uniform(0, .6) ** 1.4 * d * SR); f = r.uniform(1700, 5200); u = tt(.3); g = sum(np.sin(2 * np.pi * f * h * u) * np.exp(-u * k) for h, k in ((1, 22), (1.47, 30), (2.09, 38))); g = g + .8 * nm(bp(nz(.3), 3000, 12000)) * np.exp(-u * 70); y[a:a + len(g)] += (g * r.uniform(.2, .8))[:len(y) - a]
-    return nm(y)
-def waltz(d, seed=0):
-    """soft restaurant music box in C"""
-    y = np.zeros(int((d + 1) * SR)); bt = .34; hz = lambda m: 440 * 2 ** ((m - 69) / 12); ch = [(48, 64, 67), (53, 65, 69), (43, 62, 71), (48, 64, 72)]; ml = [79, 0, 76, 81, 79, 77, 79, 0, 74, 76, 0, 0]
-    def nt(m, w): u = tt(w); return sum(np.sin(2 * np.pi * hz(m) * h * u) * a * np.exp(-u * k) for h, a, k in ((1, 1, 4), (2, .4, 7), (4, .15, 12)))
-    for i in range(int(d / bt) + 1):
-        c = ch[(i // 3 + seed) % 4]; a = int(i * bt * SR); L = [(c[i % 3], .5), (ml[i % 12], .7)]
-        for m, g in L:
-            if m: q = nt(m, .9); y[a:a + len(q)] += g * q[:len(y) - a]
-    return nm(y[:int(d * SR)] * np.minimum(1, (d - tt(d)) * 12)[:int(d * SR)])
-def circus(d, seed=0, bpm=176):
-    """own circus gallop in C: oompah, chromatic whistle run, cymbals"""
-    bt = 60 / bpm; y = np.zeros(int((d + 1) * SR)); hz = lambda m: 440 * 2 ** ((m - 69) / 12); C = [(36, (60, 64, 67)), (43, (59, 62, 65)), (36, (60, 64, 67)), (41, (60, 65, 69))]
-    M = [[84, 83, 82, 81, 80, 79, 80, 81], [79, 78, 77, 76, 75, 74, 77, 79], [84, 83, 84, 88, 86, 84, 79, 76], [81, 80, 81, 86, 84, 81, 77, 72]]
-    def put(a, s, v): i = int(a * SR); y[i:i + len(s)] += v * s[:max(0, len(y) - i)]
-    u = tt(.2); tub = lambda m: np.tanh(1.8 * (np.sin(2 * np.pi * hz(m) * u) + .5 * np.sin(4 * np.pi * hz(m) * u))) * np.minimum(1, u * 120) * np.exp(-u * 7); w = tt(.12); st = lambda m: (np.sin(2 * np.pi * hz(m) * w) + .4 * np.sin(4 * np.pi * hz(m) * w) + .25 * np.sin(6 * np.pi * hz(m) * w)) * np.exp(-w * 18); v = tt(bt * .5); wh = lambda m: (np.sin(2 * np.pi * hz(m) * v) + .35 * np.sin(6 * np.pi * hz(m) * v) + .12 * np.sin(4 * np.pi * hz(m) * v)) * np.minimum(1, v * 150) * np.exp(-v * 5)
-    cy = nm(bp(nz(.3), 4000, 14000)) * np.exp(-tt(.3) * 14)
-    for b in range(int(d / (2 * bt)) + 1):
-        r, c = C[(b // 2 + seed) % 4]; ml = M[(b // 2 + seed) % 4][(b % 2) * 4:][:4]
-        for k in range(2):
-            a = (b * 2 + k) * bt; put(a, tub(r + 12 * 0 + (7 if k else 0)), .6); [put(a + bt / 2, st(m), .17) for m in c]; put(a + bt / 2, cy[:3000], .10); k == 0 and put(a, cy, .16)
-            for j in (0, 1): put(a + j * bt / 2, wh(ml[k * 2 + j]), .20)
-    return np.tanh(y[:int(d * SR)] * 1.1)
 def sound(x):
     put, p, m = x.put, x.p, True; at = lambda k, u: SEG[k] + u
     lady, man, crowd = scream(1.3, 800, 960, FA, .05, 21), scream(1.1, 330, 450, OO, .03, 22), [scream(1.2, f, g, F_, .05, i) for i, (f, g, F_) in enumerate(((620, 760, FA), (340, 430, MA), (860, 720, FA), (260, 360, MA), (520, 640, MA)))]

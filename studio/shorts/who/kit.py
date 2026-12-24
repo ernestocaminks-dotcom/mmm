@@ -49,6 +49,21 @@ def _bm(key, f):
     for p in me.polygons: p.use_smooth = True
     _g[key] = me; return me
 def sphere(n=40): return _bm(("sph", n), lambda b: bmesh.ops.create_uvsphere(b, u_segments=n, v_segments=n // 2, radius=1))
+def puff(k=0):
+    """a lump of dust: bumpy like a cauliflower, not a marble"""
+    r = random.Random(k); c = [V((r.gauss(0, 1), r.gauss(0, 1), r.gauss(0, 1))).normalized() for _ in range(16)]
+    def f(b):
+        bmesh.ops.create_icosphere(b, subdivisions=4, radius=1)
+        for v in b.verts: n = v.co.normalized(); v.co = n * (.74 + .30 * max(math.exp(-(1 - n.dot(q)) * 9) for q in c))
+    return _bm(("puff", k), f)
+def dbone(L, r):
+    """a cartoon bone from 0 to L along z"""
+    L, r = round(L, 3), round(r, 3)
+    def f(b):
+        bmesh.ops.create_cone(b, segments=20, radius1=r, radius2=r, depth=L, matrix=T((0, 0, L / 2)))
+        for z in (0, L):
+            for x in (-1, 1): bmesh.ops.create_uvsphere(b, u_segments=20, v_segments=12, radius=r * 1.35, matrix=T((x * r * .95, 0, z)))
+    return _bm(("dbone", L, r), f)
 def cyl(n=40, r2=1.):
     me = _bm(("cyl", n, r2), lambda b: bmesh.ops.create_cone(b, cap_ends=True, segments=n, radius1=1, radius2=r2, depth=1))
     for p in me.polygons: p.use_smooth = abs(p.normal.z) < .9
@@ -194,7 +209,7 @@ class Pin:
             pz = .058 * s.e; lx, lz = look[0] * .045, look[1] * .06
             Pm = E @ T((lx * s.e, -.058 + .25 * (lx * lx + lz * lz) / .1, lz * s.e)); put(s.ep[i], Pm @ S(pz, .025, pz * 1.2 * min(1, z * 1.1)) if blink < .8 else ZERO)
             put(s.eg[i], Pm @ T((.02, -.02, .028)) @ S(.014) if blink < .5 else ZERO)
-            put(s.br[i], H @ T((sx * .10, -.245, .49 + brow[0] * .07 + .05 * (eye - 1))) @ R('Y', sx * (math.pi / 2 - .1 - brow[1] * .6)) @ T((0, 0, -.06)))
+            put(s.br[i], H @ T((sx * .10, -.232 + .035 * max(0, brow[0]), .475 + brow[0] * .035 + .04 * (eye - 1))) @ R('Y', sx * (math.pi / 2 - .1 - brow[1] * .6)) @ T((0, 0, -.06)))
         put(s.nose, H @ T((0, -.235, .235)) @ R('X', math.pi / 2 + .12))
         mw, mh = mouth
         M = H @ T((0, -.205 + .02 * mh, .09 - .045 * mh))
@@ -313,7 +328,7 @@ def ribbon(key, xs, zoff, ys, thick=.0):
     vs = [(x, y, slope(y) + zoff) for y in ys for x in xs]; n = len(xs); fs = [(i * n + k, i * n + k + 1, (i + 1) * n + k + 1, (i + 1) * n + k) for i in range(len(ys) - 1) for k in range(n - 1)]
     return mesh(key, vs, fs)
 def text(s, m, M, size=1., ext=.06, font=None):
-    c = bpy.data.curves.new("t", 'FONT'); c.body = s; c.size = size; c.extrude = ext; c.bevel_depth = .01; c.align_x = 'CENTER'; c.align_y = 'CENTER'
+    c = bpy.data.curves.new("t", 'FONT'); c.body = s; c.size = size; c.extrude = ext; c.bevel_depth = .01 if size > .8 else .001; c.align_x = 'CENTER'; c.align_y = 'CENTER'; c.space_character = 1.12
     if font: c.font = bpy.data.fonts.load(font, check_existing=True)
     c.materials.append(m); o = bpy.data.objects.new("t", c); bpy.context.scene.collection.objects.link(o); o.matrix_world = M; return o
 def window(it, M, w=1.0, h=1.4, fr="#FFFFFF", lit=False):

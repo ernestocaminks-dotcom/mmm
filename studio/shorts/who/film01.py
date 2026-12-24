@@ -11,12 +11,12 @@ class Puffs:
     def __init__(s, p, n, seed, t0, sp=4, size=.8, c="#FFFFFF", life=1.6, up=1.5):
         r = random.Random(seed); s.t0, s.life = t0, life; s.a = []
         for i in range(n):
-            a = r.uniform(0, 6.283); v = V((math.cos(a) * r.uniform(.4, 1) * sp, math.sin(a) * r.uniform(.4, 1) * sp, r.uniform(.2, 1) * up)); s.a.append((add(sphere(28), smoke(c)), V(p), v, r.uniform(.5, 1) * size, r.uniform(0, .15)))
+            a = r.uniform(0, 6.283); v = V((math.cos(a) * r.uniform(.4, 1) * sp, math.sin(a) * r.uniform(.4, 1) * sp, r.uniform(.2, 1) * up)); s.a.append((add(puff(i % 5), smoke(c)), V(p), v, r.uniform(.5, 1) * size * 1.1, r.uniform(0, .15)))
     def put(s, t):
         for o, p, v, z, d in s.a:
             u = t - s.t0 - d
             if u <= 0 or u > s.life: put(o, ZERO); continue
-            k = u / s.life; put(o, T(p + v * (1 - math.exp(-3 * u)) / 3 * 1.6) @ S(max(1e-4, z * out(0, .25, k) * (1 - k * k))))
+            k = u / s.life; put(o, T(p + v * (1 - math.exp(-3 * u)) / 3 * 1.6) @ R('Z', z * 40) @ R('X', z * 23 + .8 * u) @ S(max(1e-4, z * out(0, .25, k) * (1 - k * k))))
 class Bits:
     """money, coins, crumbs: thrown objects with flutter"""
     def __init__(s, me, m, n, seed, t0, src, vel, spread, g=9.8, drag=0., life=9, floor=None, spin=8, spreadp=.5, jit=.3, sz=1.):
