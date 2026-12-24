@@ -2,13 +2,15 @@
 plan writes smokey_timing.txt (every shot as long as its longest language needs); en/es mix the sound and join the picture."""
 import sys,json,re,subprocess,pathlib,numpy as np,soundfile as sf,librosa
 H=pathlib.Path(__file__).parent;OUT=H.parent.parent/"out/smokey";SR=48000;FPS=30
-ORDER="blast grin arrive car burnout floor flat blue cell ask answer stare fine mad ban sneak legend prince faster".split()
-FLIP=set("blast grin arrive car burnout floor flat blue".split())
+ORDER="hook blast grin arrive car burnout floor flat blue cell ask answer stare fine mad ban sneak legend prince faster".split()
+FLIP=set("hook blast grin arrive car burnout floor flat blue".split())
+OFF={"blast":24}   # frames skipped at the head of a shot
 SPEED={"en":[(0,60),(2,100),(4,150),(5,190),(9,194)],"es":[(0,100),(2,160),(4,240),(6,310),(9,312)]}  # step -> dial, placed on the spoken numbers below
 def plan(L):
     T=json.load(open(OUT/L/"words.json"));t=0.;st={};W=[];ln={}
     for l in T:
         n=l["shot"];st[n]=t;ln[n]=(t,l["len"]);w=[(t+a,x) for a,x in l["words"]];W+=[(a,x,n) for a,x in w]
+        if n=="blast": st["hook"]=t;st["blast"]=[a for a,x in w if x.lower() in("almost","más")][0]-.05
         if n=="floor": st["flat"]=[a for a,x in w if x.lower().startswith(("one","doscientos"))][0]-.05
         if n=="answer": st["stare"]=t+l["len"]+.05
         if n=="sneak": st["ban"]=t;st["sneak"]=[a for a,x in w if x in("so","así")][0]-.03
@@ -19,11 +21,11 @@ def captions(W,total,L):
     G=[];i=0
     for l in json.load(open(H/"script.json"))[L]["lines"]:
         for c in l[3].split("|"):
-            said,_,show=c.partition(">");k=len(said.replace("*","").split());G.append((W[i][0],(show or said).replace("*","").strip().rstrip(".,:"),"*" in c));i+=k
+            said,_,show=c.partition(">");k=len(said.replace("*","").split());G.append((W[i][0],(show or said).replace("*","").strip().rstrip(",:").rstrip("." if "A.M" not in c else ""),"*" in c));i+=k
     assert i==len(W),(L,i,len(W))
     ts=lambda s:f"{int(s//3600)}:{int(s//60)%60:02d}:{s%60:05.2f}";ev=[]
     for i,(a,x,hot) in enumerate(G):
-        b=min(G[i+1][0]-.03 if i+1<len(G) else total,a+1.6)
+        b=min(G[i+1][0]-.03 if i+1<len(G) else total,a+1.05)
         ev.append(f"Dialogue: 1,{ts(max(0,a-.03))},{ts(b)},Cap,,0,0,0,,{{\\fscx90\\fscy90\\t(0,60,\\fscx100\\fscy100)}}{x}")
     return ev,ts
 HEAD="""[Script Info]
@@ -104,7 +106,7 @@ def sound(L,K,W,ln,total):
     T=total/FPS;N=int(T*SR);v=np.zeros(N);s=np.zeros(N+4*SR);sec=lambda n:K[n][0]/FPS;dur=lambda n:(K[n][1]-K[n][0])/FPS
     for n,(a,_) in ln.items(): y=librosa.load(OUT/L/f"{n}.wav",sr=SR)[0];i=int(a*SR);v[i:i+len(y)]+=y[:N-i]
     def put(t,y,g): i=max(0,int(t*SR));s[i:i+len(y)]+=g*y[:len(s)-i]
-    road=dur("blast")+dur("grin");put(0,engine(road,5.2,7.4)*np.minimum(1,(road-tt(road))*8),.34);put(1.55,fx("whoosh",.9),.6);put(0,fx("boom",.8),.6);put(sec("grin")+1.2,fx("pop",.14),.35)
+    road=dur("hook")+dur("blast")+dur("grin");put(0,engine(road,5.2,7.4)*np.minimum(1,(road-tt(road))*8),.34);put(sec("blast")+1.35,fx("whoosh",.9),.6);put(sec("blast")-.05,fx("whoosh",.45),.45);put(0,fx("boom",.8),.6);put(sec("grin")+1.2,fx("pop",.14),.35)
     end=sec("cell");rain=nm(bp(nz(end),900,9000))*(1+.2*np.sin(tt(end)*1.7));put(0,rain*np.minimum(1,(end-tt(end))*8),.10)
     put(sec("arrive"),fx("whoosh",.6),.4);put(sec("car")+.7,fx("clang",.5),.3);put(sec("car")+.72,fx("chime",1.2),.35);put(sec("car")+1.4,engine(.9,1.2,4.5,.5)*np.exp(-tt(.9)*1.5),.28)
     b=sec("burnout");put(b,engine(1.25,1.3,1.6),.22);d=dur("burnout")-1.25;put(b+1.25,engine(d,3.5,7.6,.4),.42);put(b+1.3,fx("screech",d-.05),.4);put(b+1.22,fx("boom",.7),.7)
@@ -126,10 +128,10 @@ def make(L):
     for f in range(int(a0*FPS),K["flat"][1]):
         t=f/FPS;v=int(np.interp(t,kx,ky));j=int(6*np.sin(f*2.3));ev.append(f"Dialogue: 0,{ts(t)},{ts(t+1/FPS)},Num,,0,0,0,,{{\\pos({540+j},330)}}{v}");ev.append(f"Dialogue: 0,{ts(t)},{ts(t+1/FPS)},Unit,,0,0,0,,{{\\pos({540+j},480)}}{'MPH' if L=='en' else 'KM/H'}")
     ev=[e.replace(",,{\\fscx90",",,{\\pos(540,1345)\\fscx90") for e in ev];(D/"subs.ass").write_text(HEAD+"\n".join(ev)+"\n")
-    sound(L,K,W,ln,total);subprocess.run(["ffmpeg","-y","-v","error","-i",D/"raw.wav","-af","loudnorm=I=-14:TP=-1.5:LRA=9","-ar",str(SR),D/"mix.wav"],check=True)
+    sound(L,K,W,ln,total);subprocess.run(["ffmpeg","-y","-v","error","-i",D/"raw.wav","-af","loudnorm=I=-14:TP=-1.5:LRA=9,volume=2.2dB,alimiter=limit=0.84:level=false","-ar",str(SR),D/"mix.wav"],check=True)
     shots=H/"out/smokey/shots";args=[];flt=[]
     for i,n in enumerate(ORDER):
-        p=next(shots.glob(f"[0-9][0-9]_{n}.mp4"));args+=["-i",p];c=K[n][1]-K[n][0];flt.append(f"[{i}:v]trim=end_frame={c},setpts=PTS-STARTPTS{',hflip' if n in FLIP else ''}[v{i}]")
+        p=next(shots.glob(f"[0-9][0-9]_{n}.mp4"));args+=["-i",p];c=K[n][1]-K[n][0];flt.append(f"[{i}:v]trim=start_frame={OFF.get(n,0)}:end_frame={c+OFF.get(n,0)},setpts=PTS-STARTPTS{',hflip' if n in FLIP else ''}[v{i}]")
     fonts=H.parent.parent/"assets";flt.append("".join(f"[v{i}]" for i in range(len(ORDER)))+f"concat=n={len(ORDER)}:v=1[c];[c]subtitles={D/'subs.ass'}:fontsdir={fonts},format=yuv420p[o]")
     out=OUT/f"smokey_{L}.mp4";subprocess.run(["ffmpeg","-y","-v","error",*map(str,args),"-i",str(D/"mix.wav"),"-filter_complex",";".join(flt),"-map","[o]","-map",f"{len(ORDER)}:a","-c:v","libx264","-crf","17","-preset","fast","-r",str(FPS),"-c:a","aac","-b:a","256k","-shortest","-movflags","+faststart",str(out)],check=True);print(out,total/FPS)
 if sys.argv[1]=="plan":

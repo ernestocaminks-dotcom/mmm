@@ -25,7 +25,7 @@
     "blast",
     "This guy's about to do almost two hundred on a public highway,",
     0,
-    "This guy's|about to do|*almost two hundred>ALMOST 200|on a public|highway"
+    "This guy's|about to do|*almost two hundred>almost 200|on a public|highway"
    ],
    [
     "grin",
@@ -97,7 +97,7 @@
     "sneak",
     "They ban him from the country for ten years, so he sneaks out the back door of his hotel,",
     0,
-    "They ban him|from the country|for *ten years>10 YEARS|so he|sneaks out|the back door|of his hotel"
+    "They ban him|from the country|for *ten years>10 years|so he|sneaks out|the back door|of his hotel"
    ],
    [
     "legend",

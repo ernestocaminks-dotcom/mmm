@@ -52,6 +52,14 @@ void drive(World& w, std::shared_ptr<Car> c, std::function<double(double)> x, do
 std::shared_ptr<DustTrail> spray(World& w, std::function<vec3(double)> p, double from, double to, double size, double amount, double life, const std::string& col = "#c9d6f2", double op = 0.55, double rise = 0.7) { auto d = w.keep(std::make_shared<DustTrail>(DustOpt{.path = p, .from = from, .to = to, .size = size, .amount = amount, .life = life, .rise = rise, .col = col, .opacity = op})); w.add(d->node); w.lateTick([=](double t, World& q) { d->show(t, q); }); return d; }
 std::shared_ptr<Actor> person(World& w, const std::string& who, vec3 at, double base = 0, double h = 1) { auto a = w.keep(std::make_shared<Actor>(who, ActorOpt{.at = at, .base = base, .h = h, .cast = true})); w.add(a->node); return a; }
 
+/** The very first picture: his face, straight at us, the road tearing away behind him. */
+W hookShot() {
+  auto w = night(); auto c = goldCar(*w); c->glass->visible = false; auto a = atWheel(*w, *c); constexpr double V = 60; auto x = [](double t) { return 30 + V * t; };
+  a->key({.t = 0, .dur = 0, .face = "mean", .pose = "drive", .gaze = vec2{0.5, 0}, .yaw = 0.25, .wind = 1}); a->key({.t = 0.18, .dur = 0.07, .gaze = vec2{0, 0}}).key({.t = 0.24, .dur = 0.13, .ease = "back", .yaw = 0, .tilt = -5, .pop = 1.1}); a->key({.t = 0.5, .dur = 0.1, .ease = "back", .face = "grin", .browR = 14, .pop = 0.8}); a->blink({0.17}); seatDriver(*a, *c); a->live(*w); drive(*w, c, x, MID, V); traffic(*w, 0);
+  auto L = w->keep(std::make_shared<SpeedLines>()); c->node->add(L->node); w->tick([=](double t, World&) { L->show(0.55, x(t)); });
+  w->camera = [=](double t, Camera& m) { vec3 h = c->driverHead; mat4 q = c->node->matrix(); m.pos = q.point(h + vec3{0.82 - 0.16 * t, 0.03, 0.18}) + rumble(t, 0.8) * 0.5; m.lookAt(q.point(h + vec3{0, -0.11, 0}) + rumble(t + 5, 0.8) * 0.3, 0.05); m.fov = 80; m.near = 0.03; };
+  return w;
+}
 W blastShot() {
   auto w = night(); auto c = goldCar(*w); auto a = atWheel(*w, *c); constexpr double V = 58; auto x = [](double t) { return V * t; };
   a->key({.t = 0, .dur = 0, .face = "mean", .pose = "drive", .wind = 1}); seatDriver(*a, *c); a->live(*w); drive(*w, c, x, MID, V); traffic(*w, 0);
@@ -128,10 +136,10 @@ W cellShot() {
 }
 void desk(World& w) { N s = group(); Mat wood = surf("#a06a3e", {.pattern = Pat::Planks, .w = 1.6, .h = 0.2}), dark = surf("#2c3044"); s->add(box({2.7, 0.08, 0.9}, {0, 0.76, 0.2}, wood, {.r = 0.02})); for (double x : {-1.2, 1.2}) s->add(box({0.08, 0.74, 0.7}, {x, 0.37, 0.2}, dark)); s->add(bar({0, 4.6, 0.1}, {0, 3.0, 0.1}, 0.03, dark, true)); s->add(mesh(coneGeo(0.42, 0.3, 28, true), surf("#2f7a5c", {.side = Side::Double}), {0, 2.95, 0.1})); s->add(mesh(sphereGeo(0.12), surf("#ffe9b8", {.emit = 1.6}), {0, 2.84, 0.1})); s->add(box({0.4, 0.02, 0.28}, {-0.3, 0.81, 0.3}, surf("#b9b4a6"))); s->add(mesh(cylinderGeo(0.06, 0.05, 0.13, 20), surf("#e8eef4"), {0.55, 0.865, 0.3})); w.add(bake(s)); w.lamps = {{{0, 2.6, 0.7}, hex("#ffd9a0"), 1.1, 5}, {{-2.0, 2.4, 1.6}, hex("#8fb0ff"), 0.9, 6}}; }
 W askShot() {
-  auto w = room("#7f9a94", true); desk(*w); auto cop = person(*w, "cop", {-0.85, 0, -0.55}, 0.7), iv = person(*w, "ivy", {0.05, 0, -0.95}, 0), a = person(*w, "smokey", {0.92, 0, -0.45}, -0.7);
+  auto w = room("#7f9a94", true); desk(*w); auto cop = person(*w, "cop", {-0.85, 0, -0.55}, 0.7), iv = person(*w, "ivy", {0.05, 0, -0.95}, 0), a = person(*w, "smokey", {0.82, 0, -0.5}, -0.7);
   cop->key({.t = 0, .dur = 0, .face = "stern", .pose = "hipsHands", .yaw = 0.5, .talk = "off"}).key({.t = 1.4, .dur = 0.14, .ease = "back", .pose = "point", .yaw = 0.6, .lean = 7, .talk = "angry", .pop = 0.6}); iv->key({.t = 0, .dur = 0, .face = "content", .pose = "wave", .pop = 0.6}).key({.t = 0.8, .dur = 0.14, .pose = "relaxed", .yaw = -0.6}).key({.t = 1.9, .dur = 0.14, .face = "talk", .yaw = 0.7, .talk = "worried"});
   a->key({.t = 0, .dur = 0, .face = "nervous", .pose = "slump", .yaw = -0.4, .sweat = 1}).key({.t = 1.45, .dur = 0.08, .face = "surprised", .pop = 0.8}).key({.t = 2.1, .dur = 0.1, .gaze = vec2{-1, 0}, .yaw = -0.6}); cop->live(*w); iv->live(*w); a->live(*w);
-  w->camera = cameraPath({{.t = 0, .p = {0.12, 1.55, 3.3}, .look = vec3{0.04, 1.42, -0.6}, .fov = 66, .creep = 0.08}}); return w;
+  w->camera = cameraPath({{.t = 0, .p = {0.03, 1.5, 3.0}, .look = vec3{0.0, 1.4, -0.6}, .fov = 66, .creep = 0.08}}); return w;
 }
 W answerShot() {
   auto w = room("#7f9a94", true); desk(*w); auto a = person(*w, "smokey", {0.2, 0, -0.5}); a->key({.t = 0, .dur = 0, .face = "nervous", .pose = "relaxed", .gaze = vec2{-1, 0}, .yaw = -0.3, .sweat = 1}).key({.t = 0.4, .dur = 0.1, .gaze = vec2{1, 0}, .yaw = 0.3}).key({.t = 0.78, .dur = 0.14, .ease = "back", .face = "grin", .pose = "shrug", .gaze = vec2{0, 0}, .yaw = 0, .tilt = 7, .talk = "worried", .pop = 0.8}).key({.t = 1.55, .dur = 0.06, .shake = 1.4, .talk = "off"}); a->blink({0.38, 0.75}); a->live(*w);
@@ -139,7 +147,7 @@ W answerShot() {
 }
 W stareShot() {
   auto w = room("#7f9a94", true); desk(*w); auto cop = person(*w, "cop", {-0.5, 0, -0.5}), iv = person(*w, "ivy", {0.62, 0, -0.8}); cop->key({.t = 0, .dur = 0, .face = "deadpan", .pose = "hipsHands"}).key({.t = 0.55, .dur = 0.1, .ease = "back", .browR = 16, .tilt = 4}); iv->key({.t = 0, .dur = 0, .face = "deadpan", .pose = "relaxed", .gaze = vec2{-0.9, 0}}).key({.t = 0.7, .dur = 0.1, .gaze = vec2{0, 0}}); cop->blink({0.3}); iv->blink({0.48}); cop->live(*w); iv->live(*w);
-  w->camera = cameraPath({{.t = 0, .p = {0.05, 1.5, 2.35}, .look = vec3{0.02, 1.36, -0.6}, .fov = 60, .creep = 0.1}}); return w;
+  w->camera = cameraPath({{.t = 0, .p = {-0.03, 1.5, 2.45}, .look = vec3{-0.03, 1.38, -0.6}, .fov = 60, .creep = 0.1}}); return w;
 }
 W paperShot(bool ban) {
   auto w = room("#7f9a94", true); desk(*w); w->look.expo = 0.95; w->lamps = {{{1.4, 2.2, 1.6}, hex("#ffd9a0"), 0.9, 6}}; N p = group();
@@ -154,7 +162,7 @@ W fineShot() { return paperShot(false); }
 W banShot() { return paperShot(true); }
 W madShot() {
   auto w = room("#7f9a94", true); desk(*w); auto cop = person(*w, "cop", {-0.45, 0, -0.35}), a = person(*w, "smokey", {0.75, 0, -1.2}); cop->key({.t = 0, .dur = 0, .face = "stern", .pose = "hipsHands"}).key({.t = 0.5, .dur = 0.08, .face = "angry", .pop = 1}).key({.t = 0.55, .dur = 0.14, .ease = "back", .pose = "armsUp", .shake = 2.4, .talk = "shout"}).key({.t = 1.7, .dur = 0.14, .face = "mean", .pose = "slump", .shake = 3, .talk = "off"}); a->key({.t = 0, .dur = 0, .face = "surprised", .pose = "relaxed", .gaze = vec2{-0.8, 0}}).key({.t = 1.0, .dur = 0.12, .ease = "back", .face = "smug", .tilt = 5, .pop = 0.7}).key({.t = 1.6, .dur = 0.14, .face = "laugh", .pose = "handOnHip"}); cop->live(*w); a->live(*w);
-  w->camera = cameraPath({{.t = 0, .p = {0.1, 1.5, 2.6}, .look = vec3{0.08, 1.42, -0.6}, .fov = 60, .creep = 0.15}}); return w;
+  w->camera = cameraPath({{.t = 0, .p = {-0.02, 1.5, 2.65}, .look = vec3{-0.04, 1.42, -0.6}, .fov = 60, .creep = 0.15}}); return w;
 }
 // ------------------------------------------------------------------ out of the back door, home
 W sneakShot() {
@@ -201,4 +209,4 @@ W fasterShot() {
   w->camera = cameraPath({{.t = 0, .p = {-0.5, 1.25, 4.2}, .look = vec3{0.18, 1.18, 0}, .fov = 66, .creep = 0.2}}); return w;
 }
 }  // namespace
-RK_SCENE(smokey) { return joinShots({{"blast", 3.4, blastShot}, {"grin", 2.2, grinShot}, {"arrive", 3.2, arriveShot}, {"car", 3.1, carShot}, {"burnout", 2.9, burnoutShot}, {"floor", 1.9, floorShot}, {"flat", 2.4, flatShot}, {"blue", 2.4, blueShot}, {"cell", 4.6, cellShot}, {"ask", 3.0, askShot}, {"answer", 2.2, answerShot}, {"stare", 1.0, stareShot}, {"fine", 2.6, fineShot}, {"mad", 2.6, madShot}, {"ban", 2.2, banShot}, {"sneak", 3.0, sneakShot}, {"legend", 2.2, legendShot}, {"prince", 2.0, princeShot}, {"faster", 2.8, fasterShot}}); }
+RK_SCENE(smokey) { return joinShots({{"hook", 0.95, hookShot}, {"blast", 3.4, blastShot}, {"grin", 2.2, grinShot}, {"arrive", 3.2, arriveShot}, {"car", 3.1, carShot}, {"burnout", 2.9, burnoutShot}, {"floor", 1.9, floorShot}, {"flat", 2.4, flatShot}, {"blue", 2.4, blueShot}, {"cell", 4.6, cellShot}, {"ask", 3.0, askShot}, {"answer", 2.2, answerShot}, {"stare", 1.0, stareShot}, {"fine", 2.6, fineShot}, {"mad", 2.6, madShot}, {"ban", 2.2, banShot}, {"sneak", 3.0, sneakShot}, {"legend", 2.2, legendShot}, {"prince", 2.0, princeShot}, {"faster", 2.8, fasterShot}}); }
