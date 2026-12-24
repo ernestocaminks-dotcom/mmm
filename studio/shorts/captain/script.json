@@ -5,15 +5,15 @@
   "lines": [
    [
     "hook",
-    "A shoemaker in a junk shop coat just arrested the mayor.",
+    "This junk shop coat just robbed an entire town hall.",
     0.05,
-    "A|shoemaker|in a|junk shop|coat|just|arrested|the mayor"
+    "This|junk shop|coat|just robbed|an entire|town hall"
    ],
    [
     "fake",
-    "He's not a captain. He's an ex-con in the wrong hat.",
+    "That's no captain in there. It's an ex-con, in the wrong hat.",
     0.08,
-    "He's not|a captain|He's an|ex-con|in the|wrong hat"
+    "That's|no captain|in there|It's an|ex-con,|in the|wrong hat"
    ],
    [
     "mock",
@@ -35,9 +35,9 @@
    ],
    [
     "phone",
-    "The mayor wants to phone Berlin. So he shuts the post office.",
+    "The mayor wants to phone Berlin. He already shut the post office.",
     0.12,
-    "The mayor|wants to|phone|Berlin|So he|shuts|the post|office"
+    "The mayor|wants to|phone|Berlin|He already|shut|the post|office"
    ],
    [
     "plan",
@@ -47,9 +47,9 @@
    ],
    [
     "see",
-    "You see, soldiers are trained to obey the coat. Nobody checks who's inside.",
+    "You see, a soldier obeys the coat, not the man. Nobody checks who's inside.",
     0.1,
-    "You see,|soldiers|are|trained|to obey|the coat|Nobody|checks|who's|inside"
+    "You see,|a soldier|obeys|the coat,|not|the man|Nobody|checks|who's|inside"
    ],
    [
     "cash",

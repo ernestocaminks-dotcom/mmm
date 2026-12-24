@@ -4,6 +4,7 @@ Each Short moves left to right. It only moves when the gate says so, and a faile
 
 | Station | Role (`.claude/agents/`) | Delivers | Gate |
 |---|---|---|---|
+| 0 What is popular | shorts-analyst | `board/popular.md` | nobody has made it, clear in one second |
 | 1 Topic | shorts-scout | `<film>/facts.md` | five beats, two sources a fact |
 | 2 Script | shorts-writer | `<film>/script.json` | `check.py` clean, critic 8+ |
 | 3 Shots | shorts-director | scene file, six stills | every still opened, critic 8+ |
@@ -12,10 +13,16 @@ Each Short moves left to right. It only moves when the gate says so, and a faile
 | 6 Hand-over | shorts-publisher | MP4 and `upload.md` | Ernesto watches and listens, then posts |
 | 7 Results | shorts-publisher | note in this file | 48 hour numbers decide the next film |
 
+## Direction since 24 December 2026
+
+Target 1M+. New format: [Who started this?](../who/README.md). The retold true stories (Otto) are parked: fake captain has all its shots, left shoes has script and voice.
+
 ## Films
 
 | Film | Station | Next |
 |---|---|---|
 | Supra | 7 Results | read the 48 hour numbers |
 | Lawn chair | 6 Hand-over | Ernesto watches, listens and posts |
-| Fake captain | 2 Script | critic, then voice and six stills |
+| **Who started this? 01, the donut** | 5 Quality | render, review, hand over |
+| Fake captain | parked | shots built, not rendered |
+| Left shoes | parked | script and voice only |
