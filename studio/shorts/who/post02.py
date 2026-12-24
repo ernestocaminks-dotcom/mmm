@@ -5,7 +5,7 @@ av = sys.argv; OUT = av[2] if len(av) > 2 else str(VO / "who_started_this_02.mp4
 start(av[1] if len(av) > 1 else "/home/user/bl/fr2", dict(sky=1.35, dinner=3.1, seesaw=2.75, sneeze=2.7, shutter=2.45, lastshake=4.2, again=3.35))
 play("sky", 2); play("dinner", hold=4); CAP.append((SEG["dinner"] + 1.2, now(), "WHO STARTED|*THIS?*", 1500, 128)); rew([("sky", 2, N["sky"]), ("dinner", 0, N["dinner"])], 20, 0, 8)
 prev = 8
-for s, nxt, cap, at, y, z in (("seesaw", 11, "*THE ELEPHANT?*", 1.45, 1480, 124), ("sneeze", 16, "*THE STRONGMAN?*", 1.95, 1480, 112), ("shutter", 21, "*THE WAITER?*", 1.4, 1480, 148)):
+for s, nxt, cap, at, y, z in (("seesaw", 11, "*THE*|*ELEPHANT?*", 1.45, 1450, 140), ("sneeze", 16, "*THE*|*STRONGMAN?*", 1.95, 1450, 128), ("shutter", 21, "*THE WAITER?*", 1.4, 1480, 148)):
     play(s, hold=4); CAP.append((SEG[s] + at, now(), cap, y, z)); rew([(s, 0, N[s])], 15, prev, nxt); prev = nxt
 play("lastshake"); CAP.append((SEG["lastshake"] + 3.28, now(), "*THE CHEF.*", 1440, 165))
 FF = now()
