@@ -87,7 +87,7 @@ def sound(L,K,ln,total):
     for i in range(3): at("end",.25+.42*i,"click",.2,.4)
     at("end",1.05,"chime",1.2,.35);at("end",1.3,"creak",.4,.25);at("end",1.35,"whoosh",1.1,.6);at("end",1.5,"pop",.14,.45)
     def rms(x): b=x[:len(x)//2400*2400].reshape(-1,2400);r=np.sqrt((b**2).mean(1));return np.sqrt((r[r>r.max()*.06]**2).mean())
-    m=music(T,K);s=s[:N];R=rms(v);m*=.5*R/rms(m);s*=.5*R/rms(s);cap=.7*np.abs(v).max();s=cap*np.tanh(s/cap);mix=v+s+m;sf.write(OUT/L/"raw.wav",mix/max(1,np.abs(mix).max()/.95),SR)
+    m=music(T,K);s=s[:N];R=rms(v);m*=.16*R/rms(m);s*=.5*R/rms(s);cap=.7*np.abs(v).max();s=cap*np.tanh(s/cap);mix=v+s+m;sf.write(OUT/L/"raw.wav",mix/max(1,np.abs(mix).max()/.95),SR)
 def make(L="en"):
     K,W,ln,G,total=plan(L);D=OUT/L;ev,ts=M.captions(W,total/FPS,L);a,b=K["up"]
     for f in range(a,b):                                        # altitude

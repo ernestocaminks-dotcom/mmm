@@ -1,5 +1,8 @@
 # Weekly Shorts (English + Spanish)
 
+**Start with [WORKFLOW.md](WORKFLOW.md)**: the rules every Short follows, and `check.py`, which tests a script and shot list against them.
+The engine copy also needs `engine/engine.patch` (`patch -p1` in the copied skill folder).
+
 Picture: the cartoon-shorts skill's engine. Voice: Kokoro (free). Cut, captions, dial, music and effects: `make.py`.
 
 1. `script.json`: per language the spoken lines `[shot, text, pause after, captions]`. Captions: `|` splits, `said>SHOWN`, `*` = yellow.
