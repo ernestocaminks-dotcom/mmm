@@ -201,19 +201,4 @@ def again():
         mo.put(t); f = ss(3.05, 3.8, t); cam(V((.5, GY + lerp(3.9, 3.35, ss(0, 3, t)), slope(GY + 3.5) + 1.35)) , V((-.1, GY, slope(GY) + 1.45)).lerp(V((-.1, GY - .3, slope(GY) + 1.1)), f), 31, 0, G @ V((0, 0, 1.5)), 11)
     return 3.9, pose
 SHOTS = dict(hill=hill, crash=crash, wedding=wedding, sign=sign, cabin=cabin, peck=peck, culprit=culprit, again=again)
-if __name__ == "__main__":
-    mode, name = sys.argv[1:3]; dur, pose = SHOTS[name](); s = bpy.context.scene
-    if mode == "still":
-        ts = [float(x) for x in sys.argv[3].split(",")]
-        for i, t in enumerate(ts): FR[0] = i + 1; pose(t); 
-        bake(); quality(int(os.environ.get("PCT", 30)), int(os.environ.get("SPP", 8)))
-        for i, t in enumerate(ts): s.frame_set(i + 1); s.render.filepath = f"/tmp/who/{name}_{t:.2f}.jpg"; bpy.ops.render.render(write_still=True)
-    else:
-        n = round(dur * FPS); a, b = (int(sys.argv[3]), int(sys.argv[4])) if len(sys.argv) > 4 else (0, n)
-        for f in range(-1, n + 1): FR[0] = f + 1; pose(max(0, f / FPS))
-        bake(); quality(int(os.environ.get("PCT", 67)), int(os.environ.get("SPP", 8))); s.render.use_motion_blur = 'NOBLUR' not in os.environ; s.render.motion_blur_shutter = .4; od = os.environ.get("OUT", "/home/user/bl/fr"); os.makedirs(f"{od}/{name}", exist_ok=True)
-        for f in range(a, b):
-            fp = f"{od}/{name}/{f:04d}.jpg"
-            if os.path.exists(fp) and os.path.getsize(fp) > 1000: continue
-            s.frame_set(f + 1); s.render.filepath = fp + ".tmp.jpg"; bpy.ops.render.render(write_still=True); os.replace(fp + ".tmp.jpg", fp)
-        print("DONE", name, n)
+if __name__ == "__main__": run(SHOTS, "/home/user/bl/fr")

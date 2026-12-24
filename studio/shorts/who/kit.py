@@ -1,5 +1,5 @@
 """Pin people and their town: a small Blender kit. Every object is moved by a matrix, once per frame."""
-import bpy, bmesh, math, random, os
+import bpy, bmesh, math, random, os, sys
 import numpy as np
 from mathutils import Matrix, Vector, Quaternion, Euler
 from PIL import Image, ImageDraw
@@ -194,7 +194,7 @@ class Pin:
             pz = .058 * s.e; lx, lz = look[0] * .045, look[1] * .06
             Pm = E @ T((lx * s.e, -.058 + .25 * (lx * lx + lz * lz) / .1, lz * s.e)); put(s.ep[i], Pm @ S(pz, .025, pz * 1.2 * min(1, z * 1.1)) if blink < .8 else ZERO)
             put(s.eg[i], Pm @ T((.02, -.02, .028)) @ S(.014) if blink < .5 else ZERO)
-            put(s.br[i], H @ T((sx * .10, -.245, .49 + brow[0] * .07 + .05 * (eye - 1))) @ R('Y', sx * (math.pi / 2 - .1 + brow[1] * .6)) @ T((0, 0, -.06)))
+            put(s.br[i], H @ T((sx * .10, -.245, .49 + brow[0] * .07 + .05 * (eye - 1))) @ R('Y', sx * (math.pi / 2 - .1 - brow[1] * .6)) @ T((0, 0, -.06)))
         put(s.nose, H @ T((0, -.235, .235)) @ R('X', math.pi / 2 + .12))
         mw, mh = mouth
         M = H @ T((0, -.205 + .02 * mh, .09 - .045 * mh))
@@ -448,3 +448,71 @@ def quality(pct=67, spp=16):
     c.denoising_quality = 'BALANCED'; c.denoising_prefilter = 'FAST'; r.use_persistent_data = True; r.image_settings.file_format = 'JPEG'; r.image_settings.quality = 96
 def shoot(path, pct=67, spp=16):
     quality(pct, spp); bpy.context.scene.render.filepath = path; bpy.context.scene.render.image_settings.file_format = 'PNG'; bpy.ops.render.render(write_still=True)
+def run(SHOTS, out):
+    """command line of a film: still SHOT sec,sec | render SHOT [first last]"""
+    mode, name = sys.argv[1:3]; dur, pose = SHOTS[name](); s = bpy.context.scene
+    if mode == "still":
+        ts = [float(x) for x in sys.argv[3].split(",")]
+        for i, t in enumerate(ts): FR[0] = i + 1; pose(t); 
+        bake(); quality(int(os.environ.get("PCT", 30)), int(os.environ.get("SPP", 8)))
+        for i, t in enumerate(ts): s.frame_set(i + 1); s.render.filepath = f"/tmp/who/{name}_{t:.2f}.jpg"; bpy.ops.render.render(write_still=True)
+    else:
+        n = round(dur * 24); a, b = (int(sys.argv[3]), int(sys.argv[4])) if len(sys.argv) > 4 else (0, n)
+        for f in range(-1, n + 1): FR[0] = f + 1; pose(max(0, f / 24))
+        bake(); quality(int(os.environ.get("PCT", 67)), int(os.environ.get("SPP", 8))); s.render.use_motion_blur = 'NOBLUR' not in os.environ; s.render.motion_blur_shutter = .4; od = os.environ.get("OUT", out); os.makedirs(f"{od}/{name}", exist_ok=True)
+        for f in range(a, b, int(os.environ.get("STEP", 1))):
+            fp = f"{od}/{name}/{f:04d}.jpg"
+            if os.path.exists(fp) and os.path.getsize(fp) > 1000: continue
+            s.frame_set(f + 1); s.render.filepath = fp + ".tmp.jpg"; bpy.ops.render.render(write_still=True); os.replace(fp + ".tmp.jpg", fp)
+        print("DONE", name, n)
+def area(p, at, size, power, col="#FFD9A0"):
+    l = bpy.data.lights.new("a", 'AREA'); l.size = size; l.energy = power; l.color = lin(col)[:3]; o = bpy.data.objects.new("a", l); bpy.context.scene.collection.objects.link(o); o.location = p; o.rotation_mode = 'QUATERNION'; o.rotation_quaternion = (V(at) - V(p)).to_track_quat('-Z', 'Y'); return o
+def pleats(key, r0, r1, z0, z1, k=22, amp=.07, n=176, m=8):
+    """skirt, tutu or curtain ring"""
+    vs = []
+    for i in range(m + 1):
+        q = i / m
+        for j in range(n): a = j / n * 2 * math.pi; r = r0 + (r1 - r0) * q; z = z0 + (z1 - z0) * q + amp * q * math.sin(k * a); vs.append((r * math.cos(a), r * math.sin(a), z))
+    return mesh(key, vs, [(i * n + j, i * n + (j + 1) % n, (i + 1) * n + (j + 1) % n, (i + 1) * n + j) for i in range(m) for j in range(n)])
+class Elephant:
+    """sits and stands upright like a plush toy. faces -Y, origin under the body"""
+    NT = 11
+    def __init__(s, c="#8DA8D6"):
+        a, dk, pk, w, k = mat(c, .55), mat("#7690C2", .55), mat("#F59BB6", .5), mat("#FFFFFF", .15, coat=.6), mat("#0B0B10", .1, coat=1.)
+        s.b = Prop([(sphere(64), a, T((0, 0, 1.02)) @ S(.95, .86, 1.05)), (sphere(), mat("#B9CBEA", .6), T((0, -.20, .95)) @ S(.68, .70, .82)), (pleats(("tutu",), .86, 1.42, .72, .62), mat("#FF5FA2", .6), S(1)), (pleats(("tutu2",), .86, 1.34, .66, .48, 19, .08), mat("#FF9CC6", .6), R('Z', .1)), (cyl(48), mat("#FFD23F", .3, metal=.5), T((0, 0, .76)) @ S(.95, .86, .10)), (capsule(.05, .5), dk, T((0, .8, .5)) @ R('X', -1.9))])
+        s.h = Prop([(sphere(64), a, S(.74, .68, .68)), (sphere(), a, T((.33, -.36, -.22)) @ S(.30, .27, .26)), (sphere(), a, T((-.33, -.36, -.22)) @ S(.30, .27, .26)), (sphere(), pk, T((.42, -.52, -.12)) @ S(.13, .07, .09)), (sphere(), pk, T((-.42, -.52, -.12)) @ S(.13, .07, .09))]
+                   + [(capsule(.06, .20), w, T((sx * .27, -.52, -.36)) @ R('X', 1.9)) for sx in (1, -1)] + [(cyl(40, .92), mat("#FFD23F", .2, metal=.7), T((0, -.08, .66)) @ S(.27, .27, .14)), (sphere(20), mat("#E3263A", .1, coat=1.), T((0, -.33, .67)) @ S(.07))]
+                   + [(sphere(24), mat(cc, .7), T((x, -.02, z)) @ R('Y', x * 2.2) @ S(.075, .055, .27)) for x, z, cc in ((0, 1.0, "#FF5FA2"), (.12, .95, "#FFFFFF"), (-.12, .95, "#FFFFFF"))])
+        s.ear = [Prop([(sphere(48), a, T((sx * .50, .02, 0)) @ S(.56, .07, .66)), (sphere(48), pk, T((sx * .52, -.035, -.02)) @ S(.42, .05, .50))]) for sx in (1, -1)]
+        s.ew = [add(sphere(), w) for _ in "12"]; s.ep = [add(sphere(24), k) for _ in "12"]; s.eg = [add(sphere(12), mat("#FFFFFF", .2, emit=1.)) for _ in "12"]; s.br = [add(capsule(.035, .20), mat("#4A5F8C", .6)) for _ in "12"]
+        s.mo = add(sphere(), mat("#4A0D18", .4)); s.tg = add(sphere(24), mat("#E8657A", .4))
+        s.tr = [(add(sphere(24), a), add(capsule(1., 1., 28), a)) for _ in range(s.NT)]
+        s.lb = [add(capsule(.23, .6), a) for _ in range(4)]; s.ft = [Prop([(cyl(40, .92), a, S(.27, .27, .20))] + [(sphere(16), mat("#F4ECD8", .4), T((x, -.23, -.06)) @ S(.075, .05, .06)) for x in (-.13, 0, .13)]) for _ in range(4)]
+    def pose(s, M, trunk=((0, -.95, -.25), (0, -1.05, -.9), (0, -1.35, -1.15)), head=(0, 0, 0), ears=.35, arms=((1.15, -.45, 1.05), (-1.15, -.45, 1.05)), legs=((.62, -.95, .20), (-.62, -.95, .20)), mouth=0, look=(0, 0), eye=1., blink=0, brow=(0, 0), sq=1., rt=.24):
+        """trunk: three bezier points in head space after its root"""
+        q = 1 / math.sqrt(sq); s.b.put(M @ S(q, q, sq)); H = M @ T((0, -.10, 2.35 * sq)) @ R('Z', head[0]) @ R('X', head[1]) @ R('Y', head[2]); s.H = H; s.h.put(H)
+        for i, sx in enumerate((1, -1)):
+            s.ear[i].put(H @ T((sx * .58, .08, .12)) @ R('Z', -sx * ears) @ R('Y', sx * .12)); E = H @ T((sx * .25, -.55, .20)); z = max(.07, 1 - blink) * eye; put(s.ew[i], E @ S(.17 * eye, .12, .22 * z))
+            lx, lz = look[0] * .08, look[1] * .10; P = E @ T((lx, -.095 + .9 * (lx * lx + lz * lz), lz)); put(s.ep[i], P @ S(.095, .04, .115 * min(1, z)) if blink < .8 else ZERO); put(s.eg[i], P @ T((.03, -.032, .045)) @ S(.024) if blink < .5 else ZERO)
+            put(s.br[i], H @ T((sx * .27, -.62, .46 + .06 * brow[0] + .08 * (eye - 1))) @ R('Y', sx * (math.pi / 2 - .1 - brow[1] * .6)) @ T((0, 0, -.10)))
+        p = [V((0, -.55, -.05))] + [V(x) for x in trunk]; P = []
+        for i in range(s.NT + 1): t = i / s.NT; u = 1 - t; P.append(H @ (p[0] * u ** 3 + p[1] * 3 * u * u * t + p[2] * 3 * u * t * t + p[3] * t ** 3))
+        for i, (o, c) in enumerate(s.tr):
+            r = rt * (1 - .52 * (i + .5) / s.NT); a, b = P[i], P[i + 1]; d = b - a; put(c, T(a) @ d.to_track_quat('Z', 'Y').to_matrix().to_4x4() @ S(r, r, max(d.length, 1e-4) / 1.0 * 1.)); 
+            put(o, T(b) @ d.to_track_quat('Z', 'Y').to_matrix().to_4x4() @ S(r * .985, r * .985, r * .985))
+        s.tip = T(P[-1]) @ (P[-1] - P[-2]).to_track_quat('Z', 'Y').to_matrix().to_4x4()
+        put(s.mo, H @ T((0, -.40, -.47 - .06 * mouth)) @ S(.17 + .08 * mouth, .16, .03 + .17 * mouth) if mouth > .03 else ZERO); put(s.tg, H @ T((0, -.46, -.52 - .14 * mouth)) @ S(.13, .13, .06) if mouth > .2 else ZERO)
+        for i, (a, b) in enumerate((((.66, -.20, 1.45 * sq), arms[0]), ((-.66, -.20, 1.45 * sq), arms[1]), ((.45, -.30, .34), legs[0]), ((-.45, -.30, .34), legs[1]))):
+            A, Bb = M @ V(a), M @ V(b); seg(s.lb[i], A, Bb, .6); d = (Bb - A).normalized(); s.ft[i].put(T(Bb + d * .12) @ (-d).to_track_quat('Z', 'Y').to_matrix().to_4x4() if i > 1 else T(Bb + d * .10) @ (-d).to_track_quat('Z', 'Y').to_matrix().to_4x4())
+def strongman():
+    s = Pin(0, cloth("leo", "#F2A93B", leopard), hair=[], nose=(.07, .10), sleeve=SKIN[0], legs=SKIN[0], shoe="#7A3C16", brow="#2A1710", eyes=.95); s.L1 = s.L2 = .50
+    for sx in (-1, 1): s.attach([(capsule(.034, .15), mat("#2A1710", .5), T((sx * .012, -.27, .175)) @ R('Y', sx * 1.75)), (capsule(.028, .08), mat("#2A1710", .5), T((sx * .16, -.27, .145)) @ R('Y', sx * .5))], "h")
+    s.attach([(sphere(), mat(SKIN[0], .5), T((sx * .27, 0, .82)) @ S(.13)) for sx in (1, -1)], "b"); return s
+def leopard(d):
+    r = random.Random(2)
+    for _ in range(150): x, y, z = r.randrange(2048), r.randrange(1024), r.randrange(16, 34); d.ellipse((x - z, y - z * .8, x + z, y + z * .8), fill="#7A3C16"); d.ellipse((x - z * .5, y - z * .4, x + z * .5, y + z * .4), fill="#F2A93B")
+    d.polygon([(0, 0), (2048, 0), (2048, 60), (1500, 60), (500, 330), (0, 330)], fill="#F2B38C")
+def chef(): 
+    t = mat("#FFFFFF", .6); p = Pin(3, cloth("chef", "#FFFFFF", lambda d: [d.ellipse((x, y, x + 34, y + 30), fill="#22242E") for x in (900, 1114) for y in (300, 430, 560)]), hair=hair_cap("#2A1710")[:0], nose=(.075, .16), sleeve="#FFFFFF", legs="#22242E", tash="#2A1710", brow="#2A1710")
+    p.attach([(cyl(48, 1.08), t, T((0, .03, .66)) @ S(.25, .25, .36))] + [(sphere(), t, T((.19 * math.cos(a), .03 + .19 * math.sin(a), .92)) @ S(.17)) for a in np.arange(0, 6.2, .9)] + [(sphere(), t, T((0, .03, 1.0)) @ S(.22))], "h"); p.attach([(sphere(20), mat("#E3263A", .5), T((sx * .06, -.19, 1.03)) @ R('Y', sx * -.5) @ S(.08, .035, .045)) for sx in (1, -1)], "b"); return p
+def waiter(): return Pin(4, cloth("wait", "#FFFFFF", lambda d: (d.rectangle((0, 180, 780, 1024), fill="#22242E"), d.rectangle((1268, 180, 2048, 1024), fill="#22242E"), d.polygon([(780, 180), (1024, 640), (1268, 180), (1268, 1024), (780, 1024)], fill="#22242E"))), hair=quiff("#1B1210"), nose=(.045, .19), sleeve="#FFFFFF", legs="#22242E", bow="#22242E", brow="#1B1210")

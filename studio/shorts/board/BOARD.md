@@ -24,5 +24,6 @@ Target 1M+. New format: [Who started this?](../who/README.md). The retold true s
 | Supra | 7 Results | read the 48 hour numbers |
 | Lawn chair | 6 Hand-over | Ernesto watches, listens and posts |
 | **Who started this? 01, the donut** | 6 Hand-over | Ernesto watches, listens and posts |
+| **Who started this? 02, the elephant** | 5 Quality | final render and check |
 | Fake captain | parked | shots built, not rendered |
 | Left shoes | parked | script and voice only |
