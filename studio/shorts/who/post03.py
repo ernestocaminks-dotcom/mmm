@@ -9,7 +9,7 @@ for s, nxt, cap, at, y, z in (("knights", 12, "*THE KNIGHT?*", 1.75, 1500, 142),
 play("tailbone"); CAP.append((SEG["tailbone"] + 2.55, now(), "*THE DOG.*", 1500, 175))
 FF = now()
 for s, a, b, sp in (("scare", 24, 44, 2.6), ("guardshot", 14, 40, 3.4), ("knights", 6, 44, 4), ("gala", 0, 26, 2.6)): play(s, a, b, 0, sp)
-FFE = now(); play("again"); CAP.append((SEG["again"] + 1.62, now(), "SO... WHOSE|*FAULT* IS IT?", 300, 120))
+FFE = now(); play("again"); CAP.append((SEG["again"] + 1.40, SEG["again"] + 2.46, "SO... WHOSE|*FAULT* IS IT?", 300, 120))
 hz = lambda m: 440 * 2 ** ((m - 69) / 12)
 def note(m, w=.35, k=14):
     """xylophone bar: bones are tuned"""
@@ -50,7 +50,7 @@ def sound(x):
     # guard
     g = SEG["guardshot"]; [p("guardshot", .02 + i * .15, "stamp", .1, .55) for i in range(3)]; put(g + .40, squeak(.98, 1500, 900), .32); put(g + .45, grd, .55); put(g + .45, slide(.95, 900, 1700), .12); put(g + 1.42, clank(40, .7), 1.1); p("guardshot", 1.42, "boom", .6, .9); p("guardshot", 1.62, "timp", .9, .7); [put(g + 1.66 + i * .13, note(91 + (i % 3) * 2, .3, 12), .13) for i in range(6)]; put(g + 1.6, creak(.6, 120, 240), .45); put(g + 2.32, clank(41, .55), .9); p("guardshot", 2.32, "crash", .5, .4); put(g + 1.5, xylo(1.25, 2), .28, m); put(g, band(.42, 176, 5, 0), .2, m)
     # janitor
-    j = SEG["scare"]; put(j + .02, whistle(((81, 1), (83, 1), (84, 1.4), (81, 1.2))), .34); [put(j + .1 + .14 * i, note(72 + i % 2 * 4, .15, 30), .16) for i in range(7)]; put(j + .78, inhale(.34, 300, 520), .35); p("scare", .8, "riser", .38, .3); put(j + 1.16, jan, .9); put(j + 1.24, clank(50, 1.2), .6); put(j + 1.30, splash(1.0), .7); p("scare", 1.5, "timp", .9, .75); put(j + 1.15, xylo(1.3, 3), .26, m)
+    j = SEG["scare"]; put(j + .02, whistle(((81, 1), (83, 1), (84, 1.4), (81, 1.2))), .34); [put(j + .1 + .14 * i, note(72 + i % 2 * 4, .15, 30), .16) for i in range(7)]; put(j + .78, inhale(.34, 300, 520), .35); p("scare", .8, "riser", .38, .3); put(j + 1.16, jan, .6); put(j + 1.24, clank(50, 1.2), .45); put(j + 1.30, splash(1.0), .5); p("scare", 1.5, "timp", .9, .75); put(j + 1.15, xylo(1.3, 3), .26, m)
     # the dog: almost silence
     c = SEG["tailbone"]; [put(c + .04 + i * .14, nm(bp(nz(.05), 700, 3500)) * np.exp(-tt(.05) * 70), .28) for i in range(4)]
     for u in (.62, .74, .86): put(c + u, nm(bp(nz(.09), 1200, 6000) * np.sin(np.pi * tt(.09) / .09) ** 2), .30)

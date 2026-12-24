@@ -25,5 +25,8 @@ Target 1M+. New format: [Who started this?](../who/README.md). The retold true s
 | Lawn chair | 6 Hand-over | Ernesto watches, listens and posts |
 | **Who started this? 01, the donut** | 6 Hand-over | Ernesto watches, listens and posts |
 | **Who started this? 02, the elephant** | 6 Hand-over | Ernesto watches, listens and posts |
+| **Who started this? 03, the dinosaur** | 6 Hand-over | Ernesto watches, listens and posts |
+| **Who started this? 04, the royal bubble** | 3 Shots | final render, mix, critic |
+| **Who started this? 05, the loudest candy** | 3 Shots | final render, mix, critic |
 | Fake captain | parked | shots built, not rendered |
 | Left shoes | parked | script and voice only |
