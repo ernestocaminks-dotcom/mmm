@@ -19,12 +19,12 @@ def captions(W,total,L):
     G=[];i=0
     for l in json.load(open(H/"script.json"))[L]["lines"]:
         for c in l[3].split("|"):
-            said,_,show=c.partition(">");k=len(said.replace("*","").split());G.append((W[i][0],(show or said).replace("*","").strip().rstrip(".,:").upper(),"*" in c));i+=k
+            said,_,show=c.partition(">");k=len(said.replace("*","").split());G.append((W[i][0],(show or said).replace("*","").strip().rstrip(".,:"),"*" in c));i+=k
     assert i==len(W),(L,i,len(W))
     ts=lambda s:f"{int(s//3600)}:{int(s//60)%60:02d}:{s%60:05.2f}";ev=[]
     for i,(a,x,hot) in enumerate(G):
         b=min(G[i+1][0]-.03 if i+1<len(G) else total,a+1.6)
-        ev.append(f"Dialogue: 1,{ts(max(0,a-.03))},{ts(b)},Cap,,0,0,0,,{{\\fscx82\\fscy82\\t(0,70,\\fscx108\\fscy108)\\t(70,130,\\fscx100\\fscy100){'\\c&H28D2FF&' if hot else ''}}}{x}")
+        ev.append(f"Dialogue: 1,{ts(max(0,a-.03))},{ts(b)},Cap,,0,0,0,,{{\\fscx90\\fscy90\\t(0,60,\\fscx100\\fscy100)}}{x}")
     return ev,ts
 HEAD="""[Script Info]
 PlayResX: 1080
@@ -32,7 +32,7 @@ PlayResY: 1920
 WrapStyle: 0
 [V4+ Styles]
 Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
-Style: Cap,Archivo Black,92,&H00FFFFFF,&H0,&H00181018,&H80000000,0,0,0,0,100,100,0,0,1,10,4,5,70,70,0,1
+Style: Cap,Archivo Black,96,&H00FFFFFF,&H0,&H00181018,&H80000000,0,0,0,0,100,100,0,0,1,10,4,5,70,70,0,1
 Style: Num,Archivo Black,250,&H0028D2FF,&H0,&H00181018,&H80000000,0,0,0,0,100,100,-4,0,1,14,6,5,40,40,0,1
 Style: Unit,Archivo Black,84,&H00FFFFFF,&H0,&H00181018,&H80000000,0,0,0,0,100,100,4,0,1,10,4,5,40,40,0,1
 [Events]
@@ -125,7 +125,7 @@ def make(L):
     a0=K["floor"][0]/FPS+.35;a1=K["flat"][1]/FPS;kx=[a0,*num,a1];ky=[q[1] for q in o];print(L,"dial",[round(x,2) for x in kx],ky);assert len(kx)==len(ky)
     for f in range(int(a0*FPS),K["flat"][1]):
         t=f/FPS;v=int(np.interp(t,kx,ky));j=int(6*np.sin(f*2.3));ev.append(f"Dialogue: 0,{ts(t)},{ts(t+1/FPS)},Num,,0,0,0,,{{\\pos({540+j},330)}}{v}");ev.append(f"Dialogue: 0,{ts(t)},{ts(t+1/FPS)},Unit,,0,0,0,,{{\\pos({540+j},480)}}{'MPH' if L=='en' else 'KM/H'}")
-    ev=[e.replace(",,{\\fscx82",",,{\\pos(540,1290)\\fscx82") for e in ev];(D/"subs.ass").write_text(HEAD+"\n".join(ev)+"\n")
+    ev=[e.replace(",,{\\fscx90",",,{\\pos(540,1345)\\fscx90") for e in ev];(D/"subs.ass").write_text(HEAD+"\n".join(ev)+"\n")
     sound(L,K,W,ln,total);subprocess.run(["ffmpeg","-y","-v","error","-i",D/"raw.wav","-af","loudnorm=I=-14:TP=-1.5:LRA=9","-ar",str(SR),D/"mix.wav"],check=True)
     shots=H/"out/smokey/shots";args=[];flt=[]
     for i,n in enumerate(ORDER):
@@ -133,5 +133,5 @@ def make(L):
     fonts=H.parent.parent/"assets";flt.append("".join(f"[v{i}]" for i in range(len(ORDER)))+f"concat=n={len(ORDER)}:v=1[c];[c]subtitles={D/'subs.ass'}:fontsdir={fonts},format=yuv420p[o]")
     out=OUT/f"smokey_{L}.mp4";subprocess.run(["ffmpeg","-y","-v","error",*map(str,args),"-i",str(D/"mix.wav"),"-filter_complex",";".join(flt),"-map","[o]","-map",f"{len(ORDER)}:a","-c:v","libx264","-crf","17","-preset","fast","-r",str(FPS),"-c:a","aac","-b:a","256k","-shortest","-movflags","+faststart",str(out)],check=True);print(out,total/FPS)
 if sys.argv[1]=="plan":
-    P=[plan(L)[0] for L in("en","es")];(H/"smokey_timing.txt").write_text("".join(f"{n:8} {max(p[n][1]-p[n][0] for p in P)/FPS+.034:.3f} 1\n" for n in ORDER));[print(n,*[round((p[n][1]-p[n][0])/FPS,2) for p in P]) for n in ORDER]
+    P=[plan(L)[0] for L in sys.argv[2:] or ("en","es")];(H/"smokey_timing.txt").write_text("".join(f"{n:8} {max(p[n][1]-p[n][0] for p in P)/FPS+.034:.3f} 1\n" for n in ORDER));[print(n,*[round((p[n][1]-p[n][0])/FPS,2) for p in P]) for n in ORDER]
 else: make(sys.argv[1])
