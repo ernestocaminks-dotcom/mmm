@@ -16,7 +16,7 @@ def phon(t):
         for k in sorted(MAP,key=len,reverse=True): p=p.replace(k,MAP[k])
         out.append((" " if out else "")+p.replace("^",""))
     return "".join(out)
-wm=WhisperModel("small",compute_type="int8",cpu_threads=4);n=lambda w:re.sub(r"[^\wáéíóúñ]","",w.lower());res=[]
+wm=WhisperModel("medium" if L=="en" and os.environ.get("WM") else "small",compute_type="int8",cpu_threads=4);n=lambda w:re.sub(r"[^\wáéíóúñ]","",w.lower());res=[]
 for name,text,gap,*_ in D["lines"]:
     ids=[vocab[c] for c in phon(text) if c in vocab]
     a=net.run(None,{"input_ids":np.array([[0,*ids,0]],dtype=np.int64),"style":style[len(ids)],"speed":np.array([D["speed"]],dtype=np.float32)})[0].squeeze()

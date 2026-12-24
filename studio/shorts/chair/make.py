@@ -2,12 +2,15 @@
 import sys,json,subprocess,pathlib,importlib.util,numpy as np,soundfile as sf,librosa
 H=pathlib.Path(__file__).parent;q=importlib.util.spec_from_file_location("base",H.parent/"smokey/make.py");M=importlib.util.module_from_spec(q);q.loader.exec_module(M);M.H=H
 OUT=H.parent.parent/"out/chair";SR=48000;FPS=60;fx0,nm,bp,nz,tt=M.fx,M.nm,M.bp,M.nz,M.tt
-ORDER="hook jet yard pack plan snap up cold radio desk shoot drop wires cops law fine why end".split()
+ORDER="hook yard plan snap up cold radio desk see shoot drop wires law give museum".split()
+SAME={"hook2":"hook","mock":"yard","address":"desk","end":"give"}                                # lines that play inside another shot
 def plan(L="en"):
-    T=json.load(open(OUT/L/"words.json"));t=0.;st={};W=[];ln={};G={}
+    T=json.load(open(OUT/L/"words.json"));t=0.;st={};W=[];ln={};G={n:[] for n in ORDER}
     for l in T:
-        n=l["shot"];st[n]=t;ln[n]=(t,l["len"]);G[n]=[(t+a,x) for a,x in l["words"]];W+=[(a,x,n) for a,x in G[n]];t+=l["len"]+l["gap"]
-        if n=="radio": st["desk"]=t;t+=.95                      # the man at the other end says nothing
+        n=l["shot"];s=SAME.get(n,n);st.setdefault(s,t);ln[n]=(t,l["len"]);w=[(t+a,x) for a,x in l["words"]];W+=[(a,x,s) for a,x in w];G[s]+=w
+        if n=="drop": st[n]=[a for a,x in w if x=="then"][0]-.04          # the first half of the line belongs to the shooting
+        if n=="end": st["museum"]=[a for a,x in w if x=="Now"][0]-.04
+        t+=l["len"]+l["gap"]
     k=[round(st[n]*FPS) for n in ORDER]+[round(t*FPS)];return {n:(a,b) for n,a,b in zip(ORDER,k,k[1:])},W,ln,G,k[-1]
 def fx(n,d):
     x=tt(d);e=np.minimum(1,x*40)*np.minimum(1,(d-x)*14)
@@ -36,11 +39,11 @@ def music(T,K):
     def pad(m,d): x=tt(d);return sum(np.sin(2*np.pi*hz(m)*c*x)+.3*np.sin(4*np.pi*hz(m)*c*x) for c in(.996,1,1.005))/3*np.minimum(1,x*3)*np.minimum(1,(d-x)*4)
     x=tt(.35);kick=np.sin(2*np.pi*(48*x+2.4*(1-np.exp(-x*30))))*np.exp(-x*10);x=tt(.2);clap=nm(bp(nz(.2),900,5000))*np.exp(-x*22);x=tt(.05);hat=nm(bp(nz(.05),6000,15000))*np.exp(-x*80)
     ch=[(48,[60,64,67]),(45,[57,60,64]),(41,[57,60,65]),(43,[59,62,67])];mel=[79,0,76,79,84,0,81,79,76,0,74,76,72,0,0,74,77,0,76,77,81,0,79,77,74,0,76,74,71,0,74,0]
-    gun=sec("drop")+.55;quiet=[(sec("snap")+.45,sec("snap")+.95),(sec("desk"),sec("shoot")),(gun,sec("wires")),(sec("wires")+1.95,sec("cops")),(sec("why")+.95,sec("end"))]
+    quiet=[(sec("hook")+3.5,sec("yard")),(sec("snap")+.3,sec("up")),(sec("desk")+.8,sec("see")),(sec("see")+3.62,sec("shoot")),(sec("drop")+.2,sec("wires")),(sec("wires")+1.7,sec("law")),(sec("law")+1.75,sec("give"))]   # the band stops for every joke
     for i in range(int(T/(B/2))+1):
         a=i*B/2;bar=(i//8)%4;r,c=ch[bar]
         if any(p<=a<q for p,q in quiet): continue
-        home=sec("yard")<=a<sec("up") or a>=sec("end");sky=a<sec("yard") or sec("up")<=a<sec("wires")
+        home=sec("yard")<=a<sec("up") or a>=sec("give");sky=a<sec("yard") or sec("up")<=a<sec("wires")
         if home:
             put(a,bass(r if i%4==0 else r+7,B*.4),.5 if i%2==0 else 0)
             if i%2: [put(a+.012*j,uke(m+12),.17) for j,m in enumerate(c)]
@@ -67,33 +70,39 @@ def sound(L,K,ln,total):
     def put(t,n,d,g): y=fx(n,d);i=max(0,int(t*SR));s[i:i+len(y)]+=g*y[:len(s)-i]
     def at(n,u,k,d,g):
         if u<dur(n): put(sec(n)+u,k,d,g)
-    for a,b in(("hook","yard"),("up","desk"),("shoot","wires")): put(sec(a),"wind",sec(b)-sec(a),.26)
-    at("hook",0,"boom",.8,.55);at("hook",.4,"whoosh",.8,.35);at("hook",.55,"jet",min(2.2,sec("yard")-sec("hook")-.55),.75);at("hook",1.0,"pop",.14,.4);at("jet",.85,"pop",.14,.45);at("jet",.95,"pop",.14,.4)
-    put(sec("yard"),"bird",dur("yard"),.07);at("yard",.5,"whoosh",1.0,.3);at("yard",1.5,"pop",.14,.35);at("yard",3.1,"chime",1.,.22)
-    for u in(.3,.95,1.48): at("pack",u,"pop",.14,.55)
-    at("pack",1.56,"click",.2,.6);at("pack",1.65,"chime",1.,.3)
-    for u in(.27,.93,1.43): at("plan",u,"paper",.22,.55);at("plan",u+.02,"stamp",.2,.35)
-    at("snap",0,"creak",.45,.4);at("snap",.45,"snap",.5,1.);at("snap",.49,"whoosh",.8,.7);at("snap",.53,"scratch",.35,.35);at("up",0,"riser",dur("up"),.35);at("up",.1,"whoosh",1.4,.55);at("up",.5,"pop",.14,.4)
-    at("cold",0,"shiver",1.6,.24);at("cold",1.75,"whoosh",.8,.3);at("cold",1.9,"jet",1.8,.7);at("cold",2.62,"pop",.14,.45)
-    at("radio",.3,"click",.2,.55);at("radio",.4,"static",.5,.2);at("radio",1.8,"static",.18,.16);at("radio",dur("radio")-.25,"static",.24,.22);put(sec("desk"),"static",.3,.16);put(sec("desk")+.2,"cricket",.75,.12)
-    for u in(.62,.92,1.2,1.42): at("shoot",u,"burst",.35,.95)
-    at("drop",.43,"pop",.14,.4);at("drop",.6,"fall",1.2,.32)
-    at("wires",0,"fall",.6,.3);at("wires",.62,"zap",1.0,.9);at("wires",.62,"boom",.8,.8);at("wires",.7,"creak",.7,.2);at("wires",1.85,"zap",.4,.6)
-    for i in range(7): at("wires",1.95+.09*i,"stamp",.2,.4)
-    at("wires",2.0,"down",1.2,.6);put(sec("cops"),"siren",dur("cops"),.2);at("cops",.6,"pop",.14,.4);at("law",.95,"stamp",.35,.8);at("law",2.95,"pop",.14,.45)
-    for i in range(7): at("law",2.15+.16*i,"paper",.16,.4)
-    at("fine",0,"whoosh",.25,.4);at("fine",.24,"stamp",.4,1.);at("fine",.5,"coins",.9,.3);put(sec("why"),"crowd",dur("why")+.2,.3)
-    for i in range(4): at("why",.18+.27*i,"click",.2,.6)
-    for i in range(3): at("end",.25+.42*i,"click",.2,.4)
-    at("end",1.05,"chime",1.2,.35);at("end",1.3,"creak",.4,.25);at("end",1.35,"whoosh",1.1,.6);at("end",1.5,"pop",.14,.45)
+    for a,b in(("hook","yard"),("up","desk"),("see","wires")): put(sec(a),"wind",sec(b)-sec(a),.24)
+    at("hook",0,"jet",1.9,.6);at("hook",.1,"whoosh",.8,.35);at("hook",.55,"pop",.14,.45);at("hook",.95,"pop",.14,.45);at("hook",1.25,"whoosh",.5,.45);at("hook",1.95,"paper",.16,.55);at("hook",2.1,"whoosh",.8,.4);at("hook",2.72,"pop",.14,.3);at("hook",3.2,"whoosh",.5,.35);at("hook",3.55,"scratch",.35,.4)
+    put(sec("yard"),"scratch",.35,.4);put(sec("yard"),"bird",dur("yard"),.06);at("yard",.45,"whoosh",1.0,.3);at("yard",1.15,"pop",.14,.35);at("yard",2.5,"chime",.9,.2);at("yard",2.8,"whoosh",.4,.4)
+    for u in(3.05,3.3,3.56,3.82,4.08): at("yard",u,"pop",.12,.2)
+    at("yard",5.35,"whoosh",.4,.35);at("yard",5.5,"pop",.14,.35)
+    at("plan",.82,"stamp",.25,.6);at("plan",1.44,"creak",.25,.25);at("plan",1.66,"stamp",.25,.6)
+    at("snap",0,"creak",.36,.45);at("snap",.36,"snap",.5,1.);at("snap",.4,"whoosh",.8,.7);at("up",0,"riser",dur("up"),.35);at("up",.1,"whoosh",1.4,.5)
+    for u in(.44,1.26,2.08): at("up",u,"stamp",.2,.4)
+    at("cold",0,"shiver",1.4,.22);at("cold",.62,"snap",.3,.4);at("cold",.66,"fall",.9,.22);at("cold",1.05,"whoosh",.5,.35);at("cold",1.75,"jet",1.7,.75);at("cold",2.5,"pop",.14,.4)
+    at("radio",.3,"click",.2,.55);at("radio",.4,"static",.3,.2);at("radio",.95,"static",.5,.12);at("radio",1.98,"pop",.14,.35);at("radio",dur("radio")-.2,"static",.2,.2);put(sec("desk"),"static",.25,.16);at("desk",.86,"cricket",.7,.16);at("desk",1.28,"pop",.14,.3)
+    at("see",.75,"creak",2.9,.3);at("see",.8,"riser",2.9,.32);at("see",3.72,"snap",.4,.6);at("see",3.72,"burst",.4,1.1);at("see",4.02,"chime",.6,.25)
+    at("shoot",.12,"whoosh",.25,.4);at("shoot",.22,"click",.2,.6)
+    for u in(.62,.80,.95,1.09,1.22,1.34,1.45): at("shoot",u,"burst",.3,.75)
+    at("drop",.14,"pop",.14,.4);at("drop",.28,"fall",1.1,.36)
+    at("wires",0,"fall",.6,.3);at("wires",.62,"zap",1.0,.9);at("wires",.62,"boom",.8,.8);at("wires",.7,"creak",.7,.2);at("wires",1.62,"zap",.4,.6)
+    for i in range(7): at("wires",1.72+.09*i,"stamp",.2,.4)
+    at("wires",1.76,"down",1.2,.6);at("law",.5,"stamp",.35,.8);at("law",1.8,"pop",.14,.45);at("law",1.98,"chime",.6,.16)
+    for i in range(7): at("law",1.15+.09*i,"paper",.16,.4)
+    at("give",.42,"scratch",.3,.35);at("give",1.0,"pop",.14,.45);at("museum",0,"whoosh",.5,.35);at("museum",.62,"stamp",.25,.8);at("museum",.72,"pop",.14,.45)
     def rms(x): b=x[:len(x)//2400*2400].reshape(-1,2400);r=np.sqrt((b**2).mean(1));return np.sqrt((r[r>r.max()*.06]**2).mean())
     m=music(T,K);s=s[:N];R=rms(v);m*=.16*R/rms(m);s*=.5*R/rms(s);cap=.7*np.abs(v).max();s=cap*np.tanh(s/cap);mix=v+s+m;sf.write(OUT/L/"raw.wav",mix/max(1,np.abs(mix).max()/.95),SR)
 def make(L="en"):
     K,W,ln,G,total=plan(L);D=OUT/L;ev,ts=M.captions(W,total/FPS,L);a,b=K["up"]
-    for f in range(a,b):                                        # altitude
-        u=(f-a)/(b-a);v=int(16000*u**1.7)//10*10 if f<b-6 else 16000;j=int(5*np.sin(f*1.3)*(1-u));t=f/FPS
-        for st,y,x in(("Num",300,f"{v:,}"),("Unit",440,"FEET")): ev.append(f"Dialogue: 0,{ts(t)},{ts(t+1/FPS)},{st},,0,0,0,,{{\\pos({540+j},{y}){chr(92)+'fs190' if st=='Num' else ''}}}{x}")
-    sc=lambda e:float(e.split(",")[1][5:])+60*int(e.split(",")[1][2:4]);inn=lambda e,n:K[n][0]/FPS-.05<=sc(e)<K[n][1]/FPS-.05;ev=[e.replace(",,{\\fscx90",f",,{{\\pos({'540,880' if inn(e,'shoot') else '370,1345' if inn(e,'plan') else '540,1345'})\\fscx90") for e in ev];(D/"subs.ass").write_text(M.HEAD+"\n".join(ev)+"\n")
+    sc=lambda e:float(e.split(",")[1][5:])+60*int(e.split(",")[1][2:4]);inn=lambda e,n,u=0:K[n][0]/FPS-.05+u<=sc(e)<K[n][1]/FPS-.05
+    where=lambda e:"540,260" if inn(e,"plan") else "540,850" if inn(e,"shoot",.7) else "540,500" if inn(e,"museum") else "540,1345"    # never on a face
+    ev=[e.replace(",,{\\fscx90",f",,{{\\pos({where(e)})\\fscx90") for e in ev if not inn(e,"up")]
+    step=[(.0,0),(.44,1000),(1.26,5000),(2.08,16000)]           # the altitude lands on every number he says; it replaces the captions here
+    for f in range(a,b):
+        x=(f-a)/FPS;i=max(k for k,(p,_) in enumerate(step) if p<=x);(p,v)=step[i];n=step[i+1] if i<3 else None
+        if n: k=max(0,(x-n[0]+.36)/.36) if i else x/n[0];v=int(v+(n[1]-v)*k**2)//10*10
+        big=int(190+34*np.exp(-9*(x-p))) if i else 190;j=int(4*np.sin(f*1.3)) if i<3 else 0;t=f/FPS
+        for st,y,z in(("Num",300,f"{{\\fs{big}}}{v:,}"),("Unit",440,"FEET")): ev.append(f"Dialogue: 0,{ts(t)},{ts(t+1/FPS)},{st},,0,0,0,,{{\\pos({540+j},{y})}}{z}")
+    (D/"subs.ass").write_text(M.HEAD+"\n".join(ev)+"\n")
     sound(L,K,ln,total)
     subprocess.run(["ffmpeg","-y","-v","error","-i",D/"raw.wav","-af","loudnorm=I=-14:TP=-1.5:LRA=9,volume=2.2dB,alimiter=limit=0.84:level=false","-ar",str(SR),D/"mix.wav"],check=True)
     shots=H/"out/chair/shots";args=[];flt=[]
