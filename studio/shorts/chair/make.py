@@ -94,8 +94,11 @@ def sound(L,K,ln,total):
 def make(L="en"):
     K,W,ln,G,total=plan(L);D=OUT/L;ev,ts=M.captions(W,total/FPS,L);a,b=K["up"]
     sc=lambda e:float(e.split(",")[1][5:])+60*int(e.split(",")[1][2:4]);inn=lambda e,n,u=0:K[n][0]/FPS-.05+u<=sc(e)<K[n][1]/FPS-.05
-    where=lambda e:"540,260" if inn(e,"plan") else "540,850" if inn(e,"shoot",.7) else "540,500" if inn(e,"museum") else "540,1345"    # never on a face
+    where=lambda e:"540,260" if inn(e,"plan") else "540,1010" if sc(e)<1.6 else "540,850" if inn(e,"shoot",.7) else "540,1470" if inn(e,"shoot") else "540,500" if inn(e,"museum") else "540,1345"    # never on a face
     ev=[e.replace(",,{\\fscx90",f",,{{\\pos({where(e)})\\fscx90") for e in ev if not inn(e,"up")]
+    def hold(e):                                                 # a caption never starts before the cut it belongs to
+        q=sc(e);c=[x/FPS for x,_ in K.values() if 0<x/FPS-q<.06];return e.replace(ts(q),ts(c[0]+.01),1) if c else e
+    ev=[hold(e) for e in ev]
     step=[(.0,0),(.44,1000),(1.26,5000),(2.08,16000)]           # the altitude lands on every number he says; it replaces the captions here
     for f in range(a,b):
         x=(f-a)/FPS;i=max(k for k,(p,_) in enumerate(step) if p<=x);(p,v)=step[i];n=step[i+1] if i<3 else None

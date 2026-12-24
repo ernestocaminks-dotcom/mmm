@@ -24,7 +24,7 @@ diff -ruN a/engine/src/kit/people.h b/engine/src/kit/people.h
  struct Actor {
 diff -ruN a/engine/src/kit/people_cast.cpp b/engine/src/kit/people_cast.cpp
 --- a/engine/src/kit/people_cast.cpp	2026-12-24 14:20:19.978174030 +0000
-+++ b/engine/src/kit/people_cast.cpp	2026-12-24 15:30:15.558720679 +0000
++++ b/engine/src/kit/people_cast.cpp	2026-12-24 17:15:11.731171324 +0000
 @@ -112,14 +112,60 @@
    }
  }
@@ -86,7 +86,7 @@ diff -ruN a/engine/src/kit/people_cast.cpp b/engine/src/kit/people_cast.cpp
 +    { Cast c; c.name = "leo"; c.body = {.wt = 58, .wm = 64, .wb = 66, .h = 186, .col = "#f3ead8"}; c.hair = curls(); c.legs = 260; c.cut = {{{2.2, 3}, {2.0, 20}, {1.6, 8}, {1.4, -30}, {0.8, 4}}}; c.outfit = stripedShirt; c.skin = "#8f5b3e"; c.nose = "#6f3f2a"; c.noseW = 18; c.noseH = 14; c.ears = true; add(c); }
 +    { Cast c; c.name = "smokey"; c.body = {.wt = 55, .wm = 61, .wb = 63, .h = 180, .col = "#26263a"}; c.hair = quiff(); c.hair.col = "#2b2836"; c.hair.dark = "#14121c"; c.hair.hi = "#5d5878"; c.legs = 236; c.outfit = raceJacket; c.skin = "#ffc58f"; c.nose = "#ff7a5c"; c.noseW = 17; c.noseH = 14; c.ears = true; c.cut = {{{5.5, 90}, {3.2, 90}, {1.0, 38}, {1.2, 12}, {0.6, -8}}}; add(c); }
 +    { Cast c; c.name = "cop"; c.body = {.wt = 66, .wm = 84, .wb = 86, .h = 196, .cr = 0.64, .ch = 0.18, .col = "#d6e52c"}; c.legs = 240; c.outfit = policeVest; c.extra = [](Canvas& k, double y, double p) { darkMoustache(k, y, p); policeCap(k, y, p); }; c.mouthY = 11; c.browTop = -22; c.skin = "#ffc9b0"; c.nose = "#ee7f6c"; c.noseW = 20; c.noseH = 17; c.ears = true; add(c); }
-+    { Cast c; c.name = "prince"; c.body = {.wt = 58, .wm = 72, .wb = 88, .h = 236, .cr = 0.8, .ch = 0.08, .col = "#7a4cc0"}; c.hair = bob(); c.hair.on = false; c.legs = 200; c.outfit = royalRobe; c.extra = [](Canvas& k, double y, double p) { crown(k, y, p); }; add(c); }
++    { Cast c; c.name = "prince"; c.skin = "#f0b48c"; c.nose = "#e8604a"; c.ears = true; c.body = {.wt = 58, .wm = 72, .wb = 88, .h = 236, .cr = 0.8, .ch = 0.08, .col = "#7a4cc0"}; c.hair = bob(); c.hair.on = false; c.legs = 200; c.outfit = royalRobe; c.extra = [](Canvas& k, double y, double p) { crown(k, y, p); }; add(c); }
      return m;
    }();
    return lib;
