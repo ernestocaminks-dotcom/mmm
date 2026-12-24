@@ -1,6 +1,6 @@
 # How we make an Otto Short
 
-Built on 24 December 2026 from two videos, read line by line from their full transcripts:
+Built on 24 December 2026 from two videos, read line by line from their full transcripts, with one small frame looked at about every 5 seconds:
 **A** = [EVERYONE IS LYING](https://youtu.be/JtFWx0ZAYkw) (Elves Work), **B** = [The No-BS Guide to AI Animations With Claude](https://youtu.be/BmPheKM-Jgc) (Baptiste O'Donovan).
 B's two skills are the tools for steps 1 and 7: [reverse-video](https://github.com/kelano86/reverse-video) and [style-short](https://github.com/kelano86/style-short).
 
@@ -30,7 +30,7 @@ Where A and B differ: A opens wide, B opens on a mid shot because a wide opening
 
 ## Our two Shorts against these rules
 
-Measured from the scripts, the shot lists and 50 frames rendered again from the code. The sound and the finished files were not checked here.
+Measured from the scripts, the shot lists and 50 frames rendered again from the code. The published Supra Short was also checked at one small frame a second. The sound was not checked.
 
 | Rule | Supra (published) | Lawn chair (not finished) |
 |---|---|---|
@@ -57,4 +57,4 @@ Measured from the scripts, the shot lists and 50 frames rendered again from the 
 
 - Engine: the cartoon-shorts C++ engine plus `engine/engine.patch`. Without a graphics card it took about 1.6 s a frame at full quality; style-short's own kit took about 15 s a frame (over 6 hours for one 54 s render), so here we use its method and not its renderer.
 - Cloud container: install `clang libegl-dev libopengl-dev zlib1g-dev` and set `EGL_PLATFORM=surfaceless`.
-- reverse-video installs from PyPI without `--torch-backend cpu` when download.pytorch.org is blocked. Its models need huggingface.co.
+- reverse-video installs from PyPI without `--torch-backend cpu` when download.pytorch.org is blocked. Its models need huggingface.co and us.aws.cdn.hf.co, with `HF_HUB_DISABLE_XET=1`. YouTube video files (googlevideo.com) are blocked here, so reference videos have to be uploaded as MP4.
