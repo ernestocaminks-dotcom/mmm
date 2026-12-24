@@ -134,6 +134,7 @@ def make(L):
         p=next(shots.glob(f"[0-9][0-9]_{n}.mp4"));args+=["-i",p];c=K[n][1]-K[n][0];flt.append(f"[{i}:v]trim=start_frame={OFF.get(n,0)}:end_frame={c+OFF.get(n,0)},setpts=PTS-STARTPTS{',hflip' if n in FLIP else ''}[v{i}]")
     fonts=H.parent.parent/"assets";flt.append("".join(f"[v{i}]" for i in range(len(ORDER)))+f"concat=n={len(ORDER)}:v=1[c];[c]subtitles={D/'subs.ass'}:fontsdir={fonts},format=yuv420p[o]")
     out=OUT/f"smokey_{L}.mp4";subprocess.run(["ffmpeg","-y","-v","error",*map(str,args),"-i",str(D/"mix.wav"),"-filter_complex",";".join(flt),"-map","[o]","-map",f"{len(ORDER)}:a","-c:v","libx264","-crf","17","-preset","fast","-r",str(FPS),"-c:a","aac","-b:a","256k","-shortest","-movflags","+faststart",str(out)],check=True);print(out,total/FPS)
-if sys.argv[1]=="plan":
+if __name__!="__main__": pass
+elif sys.argv[1]=="plan":
     P=[plan(L)[0] for L in sys.argv[2:] or ("en","es")];(H/"smokey_timing.txt").write_text("".join(f"{n:8} {max(p[n][1]-p[n][0] for p in P)/FPS+.034:.3f} 1\n" for n in ORDER));[print(n,*[round((p[n][1]-p[n][0])/FPS,2) for p in P]) for n in ORDER]
 else: make(sys.argv[1])

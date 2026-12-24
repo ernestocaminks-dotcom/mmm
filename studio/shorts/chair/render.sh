@@ -1,0 +1,1 @@
+IFS=: read i n <<<"$1"; D=shorts/chair/out; p=$D/chair/shots/$i\_$n.mp4; s=$(date +%s); mkdir -p $D/chair/shots; (cd $RK_ROOT; $D/.build/chair video chair $p --shot $n --fps 60 --crf 14 --scale 1.5 2>/tmp/rc_$n.log >/dev/null || tail -2 /tmp/rc_$n.log); echo $n $(( $(date +%s)-s ))s

@@ -1,0 +1,110 @@
+{
+ "en": {
+  "voice": "am_puck",
+  "speed": 1.16,
+  "lines": [
+   [
+    "hook",
+    "A pilot just reported a man in a lawn chair.",
+    0.05,
+    "A pilot|just reported|a man|in a lawn chair"
+   ],
+   [
+    "jet",
+    "At sixteen thousand feet.",
+    0.25,
+    "At|sixteen thousand feet.>16,000 feet"
+   ],
+   [
+    "yard",
+    "That morning, he tied forty-two weather balloons to it, in his girlfriend's backyard.",
+    0.1,
+    "That morning|he tied|forty-two>42|weather balloons|to it|in his girlfriend's|backyard"
+   ],
+   [
+    "pack",
+    "He packs sandwiches, a soda, and a pellet gun.",
+    0.15,
+    "He packs|sandwiches|a soda|and a|pellet gun"
+   ],
+   [
+    "plan",
+    "The plan? Float a little. Pop a few. Come home.",
+    0.2,
+    "The plan?|Float a little.|Pop a few.|Come home."
+   ],
+   [
+    "snap",
+    "Then the rope snaps.",
+    0.45,
+    "Then|the rope|snaps"
+   ],
+   [
+    "up",
+    "And he goes up like a rocket.",
+    0.9,
+    "And he|goes up|like a rocket"
+   ],
+   [
+    "cold",
+    "Now it's freezing, he can barely breathe, and he's sharing the sky with airplanes.",
+    0.15,
+    "Now it's|freezing|he can|barely breathe|and he's|sharing the sky|with airplanes"
+   ],
+   [
+    "radio",
+    "So he gets on the radio, and says: uh, this was an unauthorized balloon launch.",
+    0.35,
+    "So he gets|on the radio|and says:|uh,>uh...|this was an|unauthorized|balloon launch"
+   ],
+   [
+    "shoot",
+    "He starts popping balloons,",
+    0.55,
+    "He starts|popping|balloons"
+   ],
+   [
+    "drop",
+    "and drops the gun.",
+    0.9,
+    "and drops|the gun"
+   ],
+   [
+    "wires",
+    "He lands in the power lines, and knocks out the whole neighborhood.",
+    0.5,
+    "He lands|in the|power lines|and knocks out|the whole|neighborhood"
+   ],
+   [
+    "cops",
+    "The cops are already waiting.",
+    0.2,
+    "The cops|are already|waiting"
+   ],
+   [
+    "law",
+    "And the government says: he definitely broke the law. We just don't know which one yet.",
+    0.35,
+    "And the|government says:|he definitely|broke the law.|We just|don't know|which one|yet"
+   ],
+   [
+    "fine",
+    "They fine him fifteen hundred bucks.",
+    0.2,
+    "They fine him|fifteen hundred bucks.>$1,500"
+   ],
+   [
+    "why",
+    "And when they ask him why?",
+    0.25,
+    "And when|they ask him|why?"
+   ],
+   [
+    "end",
+    "A man can't just sit around.",
+    1.3,
+    "A man|can't just|sit around"
+   ]
+  ]
+ }
+}
