@@ -47,9 +47,9 @@
    ],
    [
     "burnout",
-    "They call him Smokey. This is why.",
+    "The road's empty. So first, this.",
     1.1,
-    "They call him|*Smokey|This is why"
+    "The road's|empty|So first|*this"
    ],
    [
     "floor",
@@ -77,9 +77,9 @@
    ],
    [
     "answer",
-    "And Smokey goes, Uh, one twenty?",
+    "And he says, Uh... one twenty?",
     1.0,
-    "And Smokey goes|Uh...|*one twenty?>120?"
+    "And he says|Uh...|*one twenty?>120?"
    ],
    [
     "fine",
@@ -113,9 +113,9 @@
    ],
    [
     "faster",
-    "And Smokey? He builds a faster one.",
+    "And him? He builds a faster one.",
     1.15,
-    "And Smokey?|He builds|*a faster one"
+    "And him?|He builds|*a faster one"
    ]
   ]
  },
@@ -149,9 +149,9 @@
    ],
    [
     "burnout",
-    "Le dicen Smokey. Y es por esto.",
+    "La carretera está vacía. Así que primero, esto.",
     1.1,
-    "Le dicen|*Smokey|Y es por esto"
+    "La carretera|está vacía|Así que|primero|*esto"
    ],
    [
     "floor",
@@ -179,9 +179,9 @@
    ],
    [
     "answer",
-    "Y Smokey dice: Eh, ¿a ciento noventa?",
+    "Y él dice: Eh, ¿a ciento noventa?",
     1.0,
-    "Y Smokey dice|Eh...|*¿a ciento noventa?>¿A 190?"
+    "Y él dice|Eh...|*¿a ciento noventa?>¿A 190?"
    ],
    [
     "fine",
@@ -215,13 +215,10 @@
    ],
    [
     "faster",
-    "¿Y Smokey? Se hace uno más rápido.",
+    "¿Y él? Se hace uno más rápido.",
     1.15,
-    "¿Y Smokey?|Se hace uno|*más rápido"
+    "¿Y él?|Se hace uno|*más rápido"
    ]
-  ],
-  "say": {
-   "Smokey": "Esmouki"
-  }
+  ]
  }
 }

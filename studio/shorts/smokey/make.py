@@ -116,8 +116,10 @@ def sound(L,K,W,ln,total):
         if q<dur("sneak"): put(sec("sneak")+q,fx("click",.2),.5)
     put(sec("sneak"),fx("whoosh",.35),.3);put(sec("legend"),fx("crowd",dur("legend")+.4),.32);put(sec("legend"),fx("chime",1.2),.3);put(sec("prince"),fx("coins",1.0),.42);put(sec("prince")+.55,fx("pop",.14),.4)
     g=sec("faster");put(g+.75,fx("whoosh",.3),.3);put(g+1.2,fx("pop",.14),.35);d=max(.3,dur("faster")-1.75);put(g+1.75,engine(d,1.5,8.2,.6),.5);put(g+1.75,fx("boom",.8),.8);put(g+1.75,fx("riser",d),.3)
-    env=np.convolve(np.abs(v),np.ones(4800)/4800,"same");duck=1-np.clip(env/.08,0,1);m=music(T,K)
-    mix=v+s[:N]*(.38+.42*duck)+m*(.13+.13*duck);sf.write(OUT/L/"raw.wav",mix/max(1,np.abs(mix).max()/.95),SR)
+    def rms(x): b=x[:len(x)//2400*2400].reshape(-1,2400);q=np.sqrt((b**2).mean(1));return np.sqrt((q[q>q.max()*.06]**2).mean())
+    m=music(T,K);s=s[:N];R=rms(v);m*=.5*R/rms(m);s*=.5*R/rms(s);cap=.7*np.abs(v).max();s=cap*np.tanh(s/cap)   # music and effects sit at half the voice, no ducking
+    print(L,"music %.1f dB, effects %.1f dB against the voice"%(20*np.log10(rms(m)/R),20*np.log10(rms(s)/R)));mix=v+s+m
+    sf.write(OUT/L/"raw.wav",mix/max(1,np.abs(mix).max()/.95),SR)
 def make(L):
     K,W,ln,total=plan(L);D=OUT/L;ev,ts=captions(W,total/FPS,L);fl=[a for a,x,n in W if n=="floor"];o=SPEED[L];wt=[a for a,x,n in W if n=="floor"];num=[a for a,x in ((a,x.lower()) for a,x,n in W if n=="floor") if re.match(r"hundred|fifty|ninety|sesenta|cuarenta|diez",x)]
     a0=K["floor"][0]/FPS+.35;a1=K["flat"][1]/FPS;kx=[a0,*num,a1];ky=[q[1] for q in o];print(L,"dial",[round(x,2) for x in kx],ky);assert len(kx)==len(ky)

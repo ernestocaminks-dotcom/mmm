@@ -1,13 +1,13 @@
-# Short 1: Smokey Nagata
+# Short 1: la multa de £155 (historia de Smokey Nagata; el video no lo nombra)
 
 ## English
 **Title:** His Punishment For 194 MPH Is Insulting 😭
-**Description:** Japan's wildest tuner, a 1,000 HP Supra and a British motorway at 4 a.m. True story, dramatized with animation.
+**Description:** A Japanese tuner, a 1,000 HP Supra and a British motorway at 4 a.m. True story, dramatized with animation.
 #shorts #cars #supra #jdm #animation
 
 ## Español
 **Título:** Iba a 312 km/h y su multa fue de risa 😭
-**Descripción:** El preparador más loco de Japón, un Supra de 1,000 HP y una autopista inglesa a las 4 a.m. Historia real, dramatizada con animación.
+**Descripción:** Un preparador japonés, un Supra de 1,000 HP y una autopista inglesa a las 4 a.m. Historia real, dramatizada con animación.
 #shorts #autos #supra #jdm #animacion
 
 ## Hechos y fuente
