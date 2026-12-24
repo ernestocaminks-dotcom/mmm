@@ -7,11 +7,13 @@ Study of [@RicksClips3000](https://www.youtube.com/@RicksClips3000), 24 December
 | Evidence | Coverage | Trust |
 |---|---|---|
 | Real 1080×1920 frames | 3 per video: all of the latest 20, plus the 15 before them (105 frames) | Measured |
-| Scripts | 14 videos, 10 of them in the latest 20, each checked against the caption words in its frames | Read in full; auto-transcribed, the last word or two is often missing |
+| Scripts | 14 videos, 10 of them in the latest 20, each checked against the caption words in its frames | Auto-transcribed, and several stop before the video does, so final lines can be missing |
 | Views, likes, length, fps | 19 of these 35 videos, 11 of them in the latest 20 | Read from YouTube |
-| Cutting, camera movement, sound | Third-party breakdowns only | **Not checked by me**: YouTube blocked the video files, so I saw stills and heard no audio |
+| Cutting, camera movement, sound | vidIQ's AI watched 10 full videos | AI descriptions with approximate timing. I saw stills and heard no audio, because YouTube blocked the video files |
 
-Items marked **(reported)** come from others. **(inferred)** means my reading of still frames.
+Items marked **(AI)** come from vidIQ's video analysis, and **(reported)** from other people.
+
+vidIQ was wrong in places, so treat its details as leads. It described coloured caption words that appear in none of the 105 real frames, its narration timing drifted in some videos, and it put his speech at 150–170 words per minute when the transcripts give about 205–240. I left out its decibel figures.
 
 ## The short version
 
@@ -83,7 +85,7 @@ The weak ones are useful too. "Every Memory Has a Price" (497K on 8 Nov, reporte
 | Spear vs Shield | Sold both to enemies | – | Neither king dares to test it |
 | Town Button | Nobody may press it | Friends' bet | Memory loop, 48th scratch |
 
-He bends facts for the story. The jar script never says "earthquake", and a [creator breakdown](https://sozai.app/transcript/make-videos-like-ricks-clips-claude-workflow/) says that omission drove the top comment thread. Check your own facts.
+Check your own facts, because he simplifies his. One point is unresolved: a [creator breakdown](https://sozai.app/transcript/make-videos-like-ricks-clips-claude-workflow/) says the Jar video never says "earthquake" and that this drove the top comment thread. vidIQ heard the word in the final line, and the transcript stops before that line. Listen to the last five seconds to settle it.
 
 **Read the full scripts:** [Jar](https://sozai.app/transcript/ancient-jar-warned-empire/) · [Railroads](https://sozai.app/transcript/perfect-railroads-dont-work/) · [Pink cell](https://sozai.app/transcript/pink-prison-cell-experiment/) · [Cart](https://sozai.app/transcript/cart-stopped-entire-army/) · [Spike](https://sozai.app/transcript/the-spike-effect/) · [Second draw](https://sozai.app/transcript/second-draw-always-wins/) · [Grave bell](https://sozai.app/transcript/grave-bell-really-meant/) · [Prison tunnel](https://sozai.app/transcript/prisoner-tunneled-into-bank/) · [Tree](https://sozai.app/transcript/strangest-tree-world-war-i/) · [Space toilet](https://sozai.app/transcript/astronauts-cant-flush-in-space/) · [Japan job](https://sozai.app/transcript/japan-job-nobody-wants/) · [Japan window](https://sozai.app/transcript/window-breaks-japan-gambling-law/) · [Spear](https://sozai.app/transcript/unstoppable-spear-vs-unbreakable-shield/) · [Button](https://sozai.app/transcript/town-built-around-button/)
 
@@ -126,14 +128,67 @@ Each scene has one dominant colour family and one accent that carries the story,
 - **Sets:** 3D rooms and landscapes with inked edges and readable props. Signs add jokes and context: "NO FLUSHING TONIGHT", "FIRST LINE IN GETS IT ALL!"
 - **The look evolved.** October videos resemble flat illustrated cartoons. From November the sets are clearly 3D, with textured rock, grass and real shadows.
 
-## Framing, movement, effects and cuts
+## Cuts and pace
 
-- **Shot sizes seen:** wide establishing, full body, two-shot, big close-up, through a windscreen, over the shoulder and top-down.
-- **Low camera and tilted horizons** are common in tense moments. Foreground objects such as a rifle or a head add depth.
-- **Cut rate:** 27 shots in 65 seconds for the Jar, about one every 2.4s **(reported)**. Another [breakdown](https://www.revid.ai/true-story-cartoon-shorts) describes a gliding camera with few hard cuts, so this needs checking on the real video.
-- **Camera always moving** **(reported)**: slow pushes and glides.
-- **Dissolves:** ghosted figures in the Spike Effect frames suggest overlapping transitions **(inferred)**.
-- **Effects seen:** splinters, explosions, energy aura, red glowing eyes, steam, sparkles, rain, X-ray body views, wireframe cutaways, split screen, magnifier.
+Shot counts are vidIQ's **(AI)**. The Jar count is close to a separate creator's count of 27.
+
+| Video | Shots | Length | Seconds per shot |
+|---|---|---|---|
+| Flying Thunder (Nov 17) | 37 | 59s | 1.6 |
+| Instinct That Makes You Crash (Nov 15) | 34 | 59s | 1.7 |
+| Spike Effect (Dec 7) | 29 | 60s | 2.1 |
+| One Cart (Nov 11) | 31 | 67s | 2.2 |
+| Japan Job (Oct) | 26 | 61s | 2.3 |
+| Storm Oil (Oct 30) | 27 | 65s | 2.4 |
+| Ancient Jar (Oct 19) | 26 | 65s | 2.5 |
+| Pink Cell (Nov 4) | 24 | 65s | 2.7 |
+| Cashiers (Oct 23) | 20 | 58s | 2.9 |
+| Perfect Railroads (Oct–Nov) | 53 | 65s | 1.2, probably over-counted |
+
+- **Aim for a new shot every 2–2.5 seconds.** That is 25–30 shots in a minute.
+- **Pace follows the story:** 1–2s shots for the hook, slower for the explanation, then fast again for the climax.
+- **Hard cuts do most of the work.** Whip pans mark a change of place, and dissolves mark time passing.
+- **Recent videos may be cut faster,** at 1.6–2.2s from 11 November against 2.3–2.9s for most earlier ones.
+
+### Why the newest get fewer views
+
+The Spike Effect and Flying Thunder use the same hook, mocker, reveal and climax as the hits. Nothing I found in their structure explains the drop. Topic, timing or YouTube's distribution could all be behind it, and only his private analytics would show which.
+
+## Camera and framing
+
+- **The camera rarely rests (AI).** The default is a slow push-in, even on a talking shot.
+- **Snap zoom** onto a face or object for a shock or punchline.
+- **Sideways tracking** beside anyone walking, running or driving.
+- **Aerial plunge** from a huge wide shot down to the characters, to show scale.
+- **Follow the object:** the camera chases the rolling bomb, the burning fuse, the rail.
+- **Screen shake** is saved for impacts, rage and explosions.
+- **Shot sizes seen in frames:** wide, full body, two-shot, big close-up, through a windscreen, over the shoulder, top-down. Tilted horizons and foreground objects add tension and depth.
+
+## Character animation (AI)
+
+- **Snap, then hold.** Characters jump between clear poses instead of moving smoothly.
+- **Small idle motion:** a bob, a blink, a slight sway, so nobody is frozen.
+- **Faces switch instantly** from smug to wide-eyed, with a sweat drop popping on.
+- **Laughing is a full-body bounce** with crescent eyes.
+- **The hero barely moves** while everyone around them panics. That contrast is the joke.
+
+## Effects
+
+| Moment | Effect |
+|---|---|
+| Impact | Dust puff, debris, screen shake |
+| Anger | Red eyes, purple face, steam from the ears, cracks in the floor |
+| Heat | Shimmer, glowing rail |
+| Night or storm | Rain, fog, lantern glow, lightning |
+| Reveal | Cutaway, exploded view or cross-section of the mechanism |
+| Counting | Flip numbers, calendar pages, stopwatch |
+| Finale | Giant wave, explosion or crash filling the frame |
+
+**The explanation is always shown as a picture:** the pendulum inside the jar, oil on a bowl of soup, the fuse wound on a spool.
+
+## How it ends
+
+Most of the 10 finish on their biggest image, then stop. vidIQ described nearly all of them as loops, which is generous. The clearest real one is Cashiers: its last shot repeats the framing of its first, with a new clerk at the same counter.
 
 ## Captions
 
@@ -142,11 +197,13 @@ Each scene has one dominant colour family and one accent that carries the story,
 - Heavy rounded sans, white, thick black outline, small shadow, sentence case with punctuation.
 - No coloured keywords, no emoji, no boxes in any of the 105 frames.
 
-## Sound (reported, not heard)
+## Sound (AI, not heard by me)
 
-- A single energetic narrator who also performs the quoted lines.
-- A sound effect on almost every cut: whoosh, clink, crowd laugh.
-- Music sits far under the voice. One recreation used about 22 dB lower.
+- **Voice:** one male narrator with a North American accent, fast and energetic, who mostly acts the quoted lines himself.
+- **A sound for nearly every action:** clang, slap, door, coin, ticking clock, sword snap. Each lands on the exact visual moment.
+- **Music changes with the story:** a light rhythmic bed, softer or stranger for the explanation, then a build to the climax.
+- **Silence is a tool.** Music drops out for a failed bomb, a vanished coworker, or right on the final crash.
+- **Laughter** marks the mocking beat.
 
 ## Titles
 
@@ -158,11 +215,13 @@ Short, a mystery, never the answer: "Why [people] [odd thing]", "The [person] Wh
 |---|---|
 | Format | 1080×1920, 30 fps, 58–65s |
 | Script | 210–230 words, hook under 14 words |
-| Shots | 22–28, each showing one new thing |
+| Shots | 25–30, each showing one new thing |
+| Camera | Slow push-in by default, snap zoom for shocks, shake for impacts only |
+| Sound | One effect per action, silence before the biggest moment |
 | Light | One visible source, warm key, blue-purple fill, real cast shadows |
 | Blacks | Dark plum, not `#000000` |
 | Captions | 1–2 words, y ≈ 1356, white with black outline |
-| Ending | Stop on the reveal |
+| Ending | Biggest image on the last line, then stop |
 
 ### Prompt
 
@@ -176,7 +235,7 @@ Story: [topic]
 5. "You see,": explain the mechanism using something the viewer has done.
 6. Payoff: one last fact that flips the story. Stop there. No moral, no call to action.
 Present tense, no dates, at most one name.
-Then list 22-28 shots: narration words, shot size, camera move, light source,
+Then list 25-30 shots: narration words, shot size, camera move, light source,
 dominant colour, accent colour, facial expression, sound effect.
 Look: original flat 2D characters with thick dark outlines inside lit 3D sets.
 Finish with a source for every factual claim.
