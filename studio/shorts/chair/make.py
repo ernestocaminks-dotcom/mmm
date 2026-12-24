@@ -93,7 +93,7 @@ def make(L="en"):
     for f in range(a,b):                                        # altitude
         u=(f-a)/(b-a);v=int(16000*u**1.7)//10*10 if f<b-6 else 16000;j=int(5*np.sin(f*1.3)*(1-u));t=f/FPS
         for st,y,x in(("Num",300,f"{v:,}"),("Unit",440,"FEET")): ev.append(f"Dialogue: 0,{ts(t)},{ts(t+1/FPS)},{st},,0,0,0,,{{\\pos({540+j},{y}){chr(92)+'fs190' if st=='Num' else ''}}}{x}")
-    ev=[e.replace(",,{\\fscx90",",,{\\pos(540,1345)\\fscx90") for e in ev];(D/"subs.ass").write_text(M.HEAD+"\n".join(ev)+"\n")
+    sc=lambda e:float(e.split(",")[1][5:])+60*int(e.split(",")[1][2:4]);inn=lambda e,n:K[n][0]/FPS-.05<=sc(e)<K[n][1]/FPS-.05;ev=[e.replace(",,{\\fscx90",f",,{{\\pos({'540,880' if inn(e,'shoot') else '370,1345' if inn(e,'plan') else '540,1345'})\\fscx90") for e in ev];(D/"subs.ass").write_text(M.HEAD+"\n".join(ev)+"\n")
     sound(L,K,ln,total)
     subprocess.run(["ffmpeg","-y","-v","error","-i",D/"raw.wav","-af","loudnorm=I=-14:TP=-1.5:LRA=9,volume=2.2dB,alimiter=limit=0.84:level=false","-ar",str(SR),D/"mix.wav"],check=True)
     shots=H/"out/chair/shots";args=[];flt=[]
