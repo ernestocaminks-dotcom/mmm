@@ -49,3 +49,14 @@ Checked 24 December 2026, ranked. No war, no cars. Read through a summarising to
 **You see:** the owner refused to sign a complaint, so the first time cost only $100. Weak: not a visual secret.
 **Twist:** the second time got him six months.
 **Disputed:** the original bet is unproven; the doubter was a customer, not a bartender. **Risks:** drunk flying, already viral, and too close to the lawn chair (a man in the sky over a city). Leave a long gap.
+
+## Who started this? next films
+
+**02 The elephant and the pepper** (closes on itself: the end causes the beginning)
+1. An elephant in a tutu falls through the roof of a fancy restaurant and lands on the best table. "Who started this?"
+2. Circus next door: the elephant stands on a seesaw and is shot into the sky. "The elephant?"
+3. The strongman holds a barbell over the other end of the seesaw. He sneezes and drops it. "The strongman?"
+4. A waiter opens the kitchen window and a grey cloud blows out to the circus. "The waiter?"
+5. The chef gives his perfect plate one extra shake of pepper. "The chef."
+6. The chef looks at the elephant on his plate. The pepper pot falls over, and the cloud goes out of the window again. "Whose fault is it?"
+Argue about: chef, waiter, strongman, or whoever put an elephant on a seesaw. Check with `popular.py` before building.

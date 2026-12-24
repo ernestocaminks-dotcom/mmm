@@ -19,7 +19,7 @@ def rew(parts, n, ago0, ago1):
     src = [(s, f) for s, a, b in parts for f in range(a, b)]; t0 = len(P) / FPS
     for i in range(n): k = 1 - (i + 1) / n; k = k ** .8; s, f = src[int(k * (len(src) - 1))]; P.append((s, f, "rew"))
     REW.append((t0, n / FPS, ago0, ago1))
-play("hill"); play("crash", hold=5); CAP.append((SEG["crash"] + 1.25, len(P) / FPS, "WHO STARTED|*THIS?*", 1430, 128)); rew([("hill", 0, N["hill"]), ("crash", 0, N["crash"])], 20, 0, 9)
+play("hill", 4); play("crash", hold=5); CAP.append((SEG["crash"] + 1.25, len(P) / FPS, "WHO STARTED|*THIS?*", 1430, 128)); rew([("hill", 4, N["hill"]), ("crash", 0, N["crash"])], 20, 0, 9)
 prev = 9
 for s, nxt, cap, at, y, z in (("wedding", 15, "*THE DONUT?*", 2.45, 1330, 150), ("sign", 18, "*THE CRANE?*", 1.35, 330, 150), ("cabin", 22, "*THE PIGEON?*", 1.35, 1500, 140), ("peck", 27, "*THE DOG?*", 1.95, 1470, 150)):
     play(s, hold=4); CAP.append((SEG[s] + at, len(P) / FPS, cap, y, z)); rew([(s, 0, N[s])], 15, prev, nxt); prev = nxt
@@ -63,6 +63,7 @@ def frame(i):
 RN = np.random.default_rng(3)
 def fx(n, d):
     x = tt(d); e = np.minimum(1, x * 60) * np.minimum(1, (d - x) * 14)
+    if n == "wind": return nm(bp(nz(d), 150, 900) * (1 + .5 * np.sin(2 * np.pi * .7 * x)) * e)
     if n == "roll": return nm(bp(nz(d), 30, 170) * (1 + .6 * np.sin(2 * np.pi * 5.2 * x)) * e + .25 * bp(nz(d), 200, 900) * e)
     if n == "crash":
         y = nm(bp(nz(d), 60, 7000)) * np.exp(-x * 3.2) + .9 * np.sin(2 * np.pi * (38 * x + 3 * (1 - np.exp(-x * 18)))) * np.exp(-x * 3)
@@ -153,7 +154,7 @@ def sound():
     put(FF, band(FFE - FF, 200, 2, 2), .42, m)
     for i, (z, nme, d) in enumerate((("peck", "bark", .2), ("cabin", "squawk", .2), ("sign", "clang", .5), ("wedding", "strike", .6), ("hill", "roll", .4), ("crash", "crash", 1.2))): put(FF + (FFE - FF) * (0, .16, .32, .5, .68, .84)[i], fx(nme, d), (.7, .5, .7, .9, .7, 1.1)[i])
     # again
-    a = SEG["again"]; p("again", 0, "wind", .7, .1) if False else None
+    a = SEG["again"]
     for i in range(7): p("again", .15 + .23 * i, "coin", .2, .05)
     put(a + .1, br2, .07); p("again", 0, "siren", 1.9, .07); p("again", 0, "wind", 1.9, .10); p("again", .8, "whoosh", .3, .15); p("again", 1.38, "pop", .08, .2); p("again", 1.95, "womp", 1.5, .42); p("again", 2.98, "bite", .3, .9); p("again", 3.2, "chew", .7, .35); p("again", 3.12, "tink", .4, .25); p("again", 3.2, "riser", .7, .5)
     for t0, d, *_ in REW:                                  # a rewind plays what was just heard, backwards
