@@ -1,0 +1,227 @@
+{
+ "shots": [
+  "blast",
+  "grin",
+  "arrive",
+  "car",
+  "burnout",
+  "floor",
+  "blue",
+  "cell",
+  "ask",
+  "answer",
+  "fine",
+  "mad",
+  "sneak",
+  "legend",
+  "prince",
+  "faster"
+ ],
+ "en": {
+  "voice": "am_puck",
+  "speed": 1.18,
+  "lines": [
+   [
+    "blast",
+    "This guy's about to do almost two hundred on a public highway,",
+    0,
+    "This guy's|about to do|*almost two hundred>ALMOST 200|on a public|highway"
+   ],
+   [
+    "grin",
+    "and his punishment is gonna make you furious.",
+    0.12,
+    "and his|punishment|is gonna|make you|*furious"
+   ],
+   [
+    "arrive",
+    "It's four a.m. in England. It's pouring.",
+    0.05,
+    "It's|four a.m.>4 A.M.|in England|It's pouring"
+   ],
+   [
+    "car",
+    "And he's brought a thousand horsepower Supra all the way from Japan.",
+    0.12,
+    "And he's brought|a *thousand horsepower>1,000 HP|Supra|all the way|from Japan"
+   ],
+   [
+    "burnout",
+    "They call him Smokey. This is why.",
+    1.1,
+    "They call him|*Smokey|This is why"
+   ],
+   [
+    "floor",
+    "Then he floors it. A hundred. One fifty. One ninety.",
+    0.7,
+    "Then he|floors it|A hundred.>100|One fifty.>150|*One ninety.>190!"
+   ],
+   [
+    "blue",
+    "And then, blue lights.",
+    0.7,
+    "And then|*blue lights"
+   ],
+   [
+    "cell",
+    "Now he's in a cell. He doesn't speak a word of English, and he's sure he's going to prison.",
+    0.1,
+    "Now he's|in a cell|He doesn't speak|a word|of English|and he's sure|he's going|to *prison"
+   ],
+   [
+    "ask",
+    "So they find him a translator, and ask how fast he was going.",
+    0.1,
+    "So they find him|a translator|and ask|how fast|he was going"
+   ],
+   [
+    "answer",
+    "And Smokey goes, Uh, one twenty?",
+    1.0,
+    "And Smokey goes|Uh...|*one twenty?>120?"
+   ],
+   [
+    "fine",
+    "The fine? A hundred and fifty five pounds.",
+    0.15,
+    "The fine?|A hundred and *fifty five pounds.>£155"
+   ],
+   [
+    "mad",
+    "That's less than a pound for every mile an hour.",
+    0.25,
+    "That's|less than|*a pound>£1|for every|mile an hour"
+   ],
+   [
+    "sneak",
+    "They ban him from the country for ten years, so he sneaks out the back door of his hotel,",
+    0,
+    "They ban him|from the country|for *ten years>10 YEARS|so he|sneaks out|the back door|of his hotel"
+   ],
+   [
+    "legend",
+    "and lands in Japan a legend.",
+    0.1,
+    "and lands|in Japan|*a legend"
+   ],
+   [
+    "prince",
+    "A prince buys the car.",
+    0.2,
+    "A prince|buys the car"
+   ],
+   [
+    "faster",
+    "And Smokey? He builds a faster one.",
+    1.15,
+    "And Smokey?|He builds|*a faster one"
+   ]
+  ]
+ },
+ "es": {
+  "voice": "em_alex",
+  "speed": 1.18,
+  "lines": [
+   [
+    "blast",
+    "Este tipo va a ir a más de trescientos por una autopista pública,",
+    0,
+    "Este tipo|va a ir|a *más de trescientos>A MÁS DE 300|por una|autopista|pública"
+   ],
+   [
+    "grin",
+    "y su castigo te va a dar coraje.",
+    0.12,
+    "y su castigo|te va a dar|*coraje"
+   ],
+   [
+    "arrive",
+    "Son las cuatro de la mañana en Inglaterra. Llueve a cántaros.",
+    0.05,
+    "Son las cuatro>4 A.M.|de la mañana>4 A.M.|en Inglaterra|Llueve|a cántaros"
+   ],
+   [
+    "car",
+    "Y se trajo desde Japón un Supra de mil caballos.",
+    0.12,
+    "Y se trajo|desde Japón|un Supra|de *mil caballos>DE 1,000 HP"
+   ],
+   [
+    "burnout",
+    "Le dicen Smokey. Y es por esto.",
+    1.1,
+    "Le dicen|*Smokey|Y es por esto"
+   ],
+   [
+    "floor",
+    "Entonces pisa a fondo. Ciento sesenta. Doscientos cuarenta. Trescientos diez.",
+    0.7,
+    "Entonces|pisa a fondo|Ciento sesenta.>160|Doscientos cuarenta.>240|*Trescientos diez.>310!"
+   ],
+   [
+    "blue",
+    "Y de repente, luces azules.",
+    0.7,
+    "Y de repente|*luces azules"
+   ],
+   [
+    "cell",
+    "Ahora está en una celda. No habla ni una palabra de inglés, y jura que va a ir a prisión.",
+    0.1,
+    "Ahora está|en una celda|No habla|ni una palabra|de inglés|y jura|que va a ir|a *prisión"
+   ],
+   [
+    "ask",
+    "Le traen un traductor, y le preguntan a cuánto iba.",
+    0.1,
+    "Le traen|un traductor|y le preguntan|a cuánto iba"
+   ],
+   [
+    "answer",
+    "Y Smokey dice: Eh, ¿a ciento noventa?",
+    1.0,
+    "Y Smokey dice|Eh...|*¿a ciento noventa?>¿A 190?"
+   ],
+   [
+    "fine",
+    "¿La multa? Ciento cincuenta y cinco libras.",
+    0.15,
+    "¿La multa?|Ciento *cincuenta y cinco libras.>£155"
+   ],
+   [
+    "mad",
+    "Menos de media libra por cada kilómetro por hora.",
+    0.25,
+    "Menos de|*media libra|por cada|kilómetro|por hora"
+   ],
+   [
+    "sneak",
+    "Lo vetan del país por diez años, así que se escapa por la puerta de atrás del hotel,",
+    0,
+    "Lo vetan|del país|por *diez años>10 AÑOS|así que|se escapa|por la puerta|de atrás|del hotel"
+   ],
+   [
+    "legend",
+    "y vuelve a Japón convertido en leyenda.",
+    0.1,
+    "y vuelve|a Japón|convertido|en *leyenda"
+   ],
+   [
+    "prince",
+    "Un príncipe le compra el auto.",
+    0.2,
+    "Un príncipe|le compra|el auto"
+   ],
+   [
+    "faster",
+    "¿Y Smokey? Se hace uno más rápido.",
+    1.15,
+    "¿Y Smokey?|Se hace uno|*más rápido"
+   ]
+  ],
+  "say": {
+   "Smokey": "Esmouki"
+  }
+ }
+}
