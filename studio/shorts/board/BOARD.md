@@ -17,4 +17,5 @@ Each Short moves left to right. It only moves when the gate says so, and a faile
 | Film | Station | Next |
 |---|---|---|
 | Supra | 7 Results | read the 48 hour numbers |
-| Lawn chair | 2 Script | rewrite with mockery and the secret |
+| Lawn chair | 6 Hand-over | Ernesto watches, listens and posts |
+| Fake captain | 2 Script | critic, then voice and six stills |
