@@ -69,17 +69,17 @@ def splats(seed, n, t0, area_, sz=.35):
     return f
 def lens(seed, n, t0):
     """gum on the glass, sliding down"""
-    r = random.Random(seed); a = [(add(puff(i % 5), gum()), (1 if i % 2 else -1) * r.uniform(.21, .30), r.uniform(-.30, .50), r.uniform(.018, .036), r.uniform(0, .10)) for i in range(n)]
+    r = random.Random(seed); a = [(add(puff(i % 5), gum()), (1 if i % 2 else -1) * r.uniform(.17, .30), r.uniform(.36, .50) if i % 3 else r.uniform(-.48, -.38), r.uniform(.018, .036), r.uniform(0, .10)) for i in range(n)]
     def f(t, eye, at, ln):
         M = T(eye) @ (V(at) - V(eye)).to_track_quat('-Z', 'Y').to_matrix().to_4x4()
-        for o, x, y, z, d in a: u = t - t0 - d; put(o, ZERO if u < 0 else M @ T((x * 30 / ln, (y - .10 * u * u * (z * 18)) * 30 / ln, -1.0)) @ S(z * out(0, .08, u), z * (1 + .8 * u) * out(0, .08, u), .012))
+        for o, x, y, z, d in a: u = t - t0 - d; put(o, ZERO if u < 0 else M @ T((x * 30 / ln, (y - .02 * u) * 30 / ln, -1.0)) @ S(z * out(0, .08, u), z * (1 + .5 * u) * out(0, .08, u), .012))
     return f
 # 1 ------------------------------------------------------------------------------------------
 def float_():
     scene(sun=SUN, sky=DAY); fontset(); cr = palace(); tp, k, gd = bandman(0), king(), rguard(); tb = Tuba(); o_ = add(sphere(64), bubble()); H = .92; r = random.Random(6); g = mat("#E2A93B", .2, metal=.7)
     group([(cyl(24, .7), g, T((0, 0, 4.4)) @ S(.09, .09, 8.8)), (cyl(20, .02), g, T((0, 0, 9.2)) @ S(.17, .17, .8)), (sphere(), g, T((0, 0, 8.8)) @ S(.2)), (box(.9, .9, .6, .05), mat("#FFFDF5", .6), T((0, 0, .3)))], T((3.05, 1.6, 0)))
     goo = [Goo(i, 1.1) for i in range(3)]; bt = [Bits(puff(i), gum(), 34, 9 + i, H, (0, .8, 9.6), (0, -1.0, 2.0), (4.2, 3.0, 3.4), 9, .25, floor=.04, spreadp=1.6, jit=.05, sz=.17) for i in range(2)]; sh = [(add(puff(i % 5), bubble()), V((r.gauss(0, 1), r.gauss(0, 1), r.gauss(0, 1))).normalized()) for i in range(18)]; sp = splats(3, 26, H + .75, ((-2.6, 2.6), (-5.0, .5))); ln = lens(4, 7, H + .28); pf = Puffs((0, -1.4, .2), 22, 2, H + .82, 6, .4, "#F3E6CF", .8, .8)
-    pile = [(V((0, -1.2, 0)), 0), (V((-1.15, -1.5, 0)), .25), (V((1.15, -1.5, 0)), -.25)]
+    pile = [(V((0, -1.2, 0)), 0), (V((-1.02, -1.5, 0)), .25), (V((1.02, -1.5, 0)), -.25)]
     def pose(t):
         w = t * 13; hit = t >= H; u = t - H; Rb = 2.45 + .05 * math.sin(9 * t); C = V((lerp(-.35, .55, cl(t / H)), .9, lerp(9.3, 9.95, cl(t / H)))); bp_ = C + V((.05 * math.sin(3 * t), -.35, -Rb * .97)); L = 1.0
         land = .80; f = cl(u / land)
@@ -93,7 +93,7 @@ def float_():
         tb.put(tp); cr(t, 0, 0 if t < 1.6 else 1);
         put(o_, T(C) @ S(Rb, Rb, Rb * (1 + .03 * math.sin(11 * t))) if not hit else ZERO)
         for i, (o, d) in enumerate(sh): put(o, ZERO if not hit or u > .42 else T(C + d * (Rb + 9 * u) - V((0, 0, 5 * u * u))) @ d.to_track_quat('Z', 'Y').to_matrix().to_4x4() @ S(.95 * (1 - u / .42) + .02, .95 * (1 - u / .42) + .02, .10))
-        [b.put(t) for b in bt]; sp(t); pf.put(t); k2 = ss(H + .02, H + .85, t); e = V((-.9, -13.4, 1.9)).lerp(V((0, -8.0, 1.75)), k2); a = V((.12, .4, 6.1)).lerp(V((0, -1, 1.55)), k2) + f1.shake(t, H, .25, 6) + f1.shake(t, H + land, .2, 5); l_ = lerp(26, 33, k2); cam(e, a, l_, .03 * math.sin(2 * t) * (1 - k2)); ln(t, e, a, l_)
+        [b.put(t) for b in bt]; sp(t); pf.put(t); k2 = ss(H + .02, H + .85, t); e = V((-.9, -12.2, 1.9)).lerp(V((0, -8.0, 1.75)), k2); a = V((.12, .4, 5.95)).lerp(V((0, -1, 1.55)), k2) + f1.shake(t, H, .25, 6) + f1.shake(t, H + land, .2, 5); l_ = lerp(27, 33, k2); cam(e, a, l_, .03 * math.sin(2 * t) * (1 - k2)); ln(t, e, a, l_)
     return 3.5, pose
 # 2 ------------------------------------------------------------------------------------------
 def tuba():
@@ -105,7 +105,7 @@ def tuba():
         for i, (P, q) in enumerate(zip(B2, tr)): sx = 1 if i else -1; al = ss(1.15, 1.35, t); P.pose((sx * 1.05, y0 + 1.5 if go else .9, abs(math.sin(w + 1)) * .06 * go), 0, arms=((.16, -.46, 1.10), (-.12, -.44, 1.12)) if al < .5 else ((.5, -.3, .8), (-.5, -.2, .5)), feet=((.16, -.26 * max(0, math.sin(w)), .30 * max(0, math.sin(w))), (-.16, -.26 * max(0, -math.sin(w)), .30 * max(0, -math.sin(w)))) if go else None, mouth=(.6, al * .9), eye=1 + .3 * al, look=(0, al), brow=(al, -.6 * al), head=(0, -.35 * al, 0)); q.put(P.H @ T((sx * .02, -.27, .08)) @ R('Z', sx * .75) @ R('X', .25) if al < .5 else P.QL @ R('X', 1.2))
         g_ = ss(1.55, 2.05, t); gr = t > 2.05; kp = V((2.9, -1.5, 0)).lerp(V((.05, -.75, 0)), g_); up = z - 1.62 if gr else 0; w2 = t * 19
         k.pose((kp.x, kp.y + .15 * gr, max(0, up)), lerp(-1.2, .0, ss(1.9, 2.1, t)), lean=(.2 * (1 - gr), .06 * math.sin(7 * t)), arms=((.30, -.05, 1.80), (-.30, -.05, 1.80)) if t > 1.95 else flail(t, 1, 4), feet=((.15, -.3 * math.sin(w2), .1), (-.15, .3 * math.sin(w2), .1)), mouth=(.8, 1), eye=1.3, brow=(1, -.7), look=(0, .9), head=(0, -.2, 0)); cr(t, 1.2)
-        q = ss(1.15, 2.4, t); cam(V((-.35, -6.6, 1.35)).lerp(V((-.5, -9.6, 1.2)), q), V((0, 0, 2.15)).lerp(V((0, 0, 4.7)), q), lerp(31, 27, q), .03 * math.sin(3 * t))
+        q = ss(.80, 1.9, t); cam(V((-.35, -6.6, 1.35)).lerp(V((-.5, -9.6, 1.2)), q), V((0, 0, 2.15)).lerp(V((0, 0, 4.7)), q), lerp(31, 27, q), .03 * math.sin(3 * t))
     return 2.85, pose
 # 3 ------------------------------------------------------------------------------------------
 def drum():
@@ -115,7 +115,7 @@ def drum():
         w = t * 9.5; m1 = max(0, math.sin(w)); al = ss(1.75, 1.95, t); bt = lambda u: max(0, 1 - abs(t - u) / .12)
         d.pose((0, -.3, .04 * abs(math.sin(w))), .06 * math.sin(w), feet=((.16, -.22 * m1, .26 * m1), (-.16, -.22 * max(0, -math.sin(w)), .26 * max(0, -math.sin(w)))), arms=((lerp(.42, .22, 0), -.42, 1.55 - .75 * max(bt(H), bt(.0)) if t > .2 else .9), (-.42, -.42, 1.0 + .5 * ss(.6, 1.0, t) - .72 * bt(H + .02))) if 0 else ((.40, -.40, lerp(.98, 1.62, ss(.62, 1.0, t)) - .66 * out(H - .08, H, t) + .3 * ss(H + .05, H + .3, t)), (-.40, -.40, lerp(.98, 1.62, ss(.62, 1.0, t)) - .66 * out(H - .08, H, t) + .3 * ss(H + .05, H + .3, t))), blink=1 if .15 < t < H + .15 else 0, smile=1, mouth=(.6, .5 * ss(.7, 1.0, t) * (t < 1.5)), head=(.12 * math.sin(w / 2), -.18 * ss(.6, 1.0, t) + .22 * out(H - .08, H, t) * (1 - ss(1.3, 1.5, t)) - .25 * al, .10 * math.sin(w / 2)), look=(0, .8 * ss(1.3, 1.5, t)), eye=1 + .25 * al, brow=(.2 + .8 * al, 0))
         D = d.B @ T((0, -.80, .62)) @ R('X', .12); vb = spring(t - H, 6, 5); dr.put(D); put(hd, D @ T((0, 0, .262 - .04 * vb)) @ S(.55, .55, .02))
-        for i, (q, Q) in enumerate(zip(st, (d.QL, d.QR))): sx = 1 if i == 0 else -1; tip = D @ V((sx * .22, .02, .30)); hnd = Q.translation; up = 1 - out(H - .08, H, t); tg = tip.lerp(hnd + V((-sx * .25, -.15, .55)), max(up * ss(.5, .9, t), ss(H + .05, H + .3, t))); q.put(track(hnd, tg))
+        for i, (q, Q) in enumerate(zip(st, (d.QL, d.QR))): sx = 1 if i == 0 else -1; tip = D @ V((sx * .22, .02, .30)); hnd = Q.translation; up = 1 - out(H - .08, H, t); tg = tip.lerp(hnd + V((sx * .24, -.10, .52)), max(up * ss(.5, .9, t), ss(H + .05, H + .3, t))); q.put(track(hnd, tg))
         tp.pose((.95, 1.5, .05 * abs(math.sin(w))), -.1, arms=hold(.02 * math.sin(w)), feet=((.16, -.22 * m1, .26 * m1), (-.16, -.22 * max(0, -math.sin(w)), .26 * max(0, -math.sin(w)))), smile=1, blink=1 if t > 1.2 and t < 1.95 else 0, eye=1 + .2 * al, mouth=(0, .06), look=(0, al)); tb.put(tp); top = D @ V((0, -.12, .30)); bell = tb.M @ V((0, 0, .45)); T2 = 2.02
         if t < .34: k = t / .34; p = V((-1.9, -1.9, 3.5)).lerp(top, k) + V((0, 0, .5 * 4 * k * (1 - k))); q = S(.11, .11, .12)
         elif t < H: h = t - .34; k_ = spring(h, 4, 6); p = top; q = S(.21 + .05 * k_, .21 + .05 * k_, .08 - .02 * k_)
@@ -144,17 +144,17 @@ def guard():
     return 2.95, pose
 # 5 ------------------------------------------------------------------------------------------
 def royal():
-    scene(sun=SUN, sky=DAY); fontset(); cr = palace(); k = king(); gm = add(puff(1), gum()); sg = [add(sphere(12), gum()) for _ in range(9)]; gu = [rguard(), rguard()]; F = 2.02; spk = Bits(sphere(8), mat("#FFFFFF", .4, emit=2.), 8, 3, F, (.3, -1.0, 1.6), (0, 0, 1), (1, .5, 1), 4, life=.35, spreadp=.02, jit=.01, sz=.02)
+    scene(sun=SUN, sky=DAY); fontset(); cr = palace(); k = king(); gm = add(puff(1), gum()); sg = [add(sphere(12), gum()) for _ in range(9)]; gu = [rguard(), rguard()]; F = 2.02
     def pose(t):
-        ch = math.sin(16 * t); chew = (1 - ss(1.0, 1.1, t)); sl = ss(.55, .7, t) * (1 - ss(1.05, 1.15, t)); tk = ss(1.0, 1.2, t); pl = ss(1.25, 1.6, t); aim = ss(1.62, 1.85, t); fk = out(F - .03, F + .05, t); inn_ = ss(F + .30, F + .55, t); wv = math.sin(9 * t); lk = ss(3.0, 3.15, t)
+        ch = math.sin(16 * t); chew = (1 - ss(1.0, 1.1, t)); sl = ss(.55, .7, t) * (1 - ss(1.05, 1.15, t)); tk = ss(1.0, 1.2, t); pl = ss(1.25, 1.6, t); aim = ss(1.62, 1.85, t); fk = out(F - .03, F + .05, t); inn_ = ss(F + .30, F + .55, t); wv = math.sin(9 * t); lk = ss(2.8, 2.92, t)
         L0 = V((.52, -.30, 1.48 + .03 * wv)); mth = V((.05, -.46, 1.18)); pul = V((.34, -.66, 1.10)); ai = V((.42, -.50, 1.18)); fl = V((.58, -.52, 1.45)); L = L0.lerp(mth, tk).lerp(pul, pl).lerp(ai, aim).lerp(fl, fk).lerp(V((.30, -.44, .62)), inn_); Rr = V((-.52, -.30, 1.45 - .05 * wv)).lerp(V((-.40, -.30, .55)), ss(.4, .6, t)).lerp(V((-.24, -.46, .62)), inn_)
-        k.pose((0, -.4, 0), .06 * math.sin(3 * t) * (1 - tk), lean=(.03 * fk, 0), arms=(L, Rr), head=(.45 * math.sin(7.5 * (t - .55)) * sl + .28 * inn_ * (1 - lk) * math.cos(2 * t), -.04 - .10 * inn_ * (1 - lk), .04 * ch * chew), look=(.9 * math.sin(7.5 * (t - .55)) * sl + (.9 if F + .5 < t < 3.0 else 0) - .6 * aim * (1 - inn_), .7 * inn_ * (1 - lk) + .5 * aim * (1 - inn_)), brow=(.3 + .4 * sl + .3 * inn_, .5 * sl + .5 * aim * (1 - inn_)), mouth=(.05, .10 + .06 * ch) if chew > .5 else (.25, .30 * (1 - pl)) if t < 1.6 else (.0, .10) if F + .5 < t < 3.0 else (0, 0), smile=1, blink=1 if .3 < t < .4 else 0, eye=1 + .1 * lk)
+        k.pose((0, -.4, 0), .06 * math.sin(3 * t) * (1 - tk), lean=(.03 * fk, 0), arms=(L, Rr), head=(.45 * math.sin(7.5 * (t - .55)) * sl + .28 * inn_ * (1 - lk) * math.cos(2 * t), -.04 - .10 * inn_ * (1 - lk), .04 * ch * chew), look=(.9 * math.sin(7.5 * (t - .55)) * sl + (.9 if F + .5 < t < 2.8 else 0) - .6 * aim * (1 - inn_), .7 * inn_ * (1 - lk) + .5 * aim * (1 - inn_)), brow=(.3 + .4 * sl + .3 * inn_, .5 * sl + .5 * aim * (1 - inn_)), mouth=(.05, .10 + .06 * ch) if chew > .5 else (.25, .30 * (1 - pl)) if t < 1.6 else (.0, .10) if F + .5 < t < 2.8 else (0, 0), smile=1, blink=1 if .3 < t < .4 else 0, eye=1 + .1 * lk)
         hd = k.QL @ V((0, -.04, .16)); mo = k.H @ V((0, -.24, .06)); st = tk > .6 and t < F
         put(gm, T(hd) @ S(.085, .085, .095) if st else T(fly(hd, (-2.4, -3.4, 5.4), t - F, 8)) @ R('X', 9 * t) @ S(.10) if t >= F else ZERO)
         for i, o in enumerate(sg): q = (i + 1) / 10; ok = st and t < 1.66; p = mo.lerp(hd, q); p.z -= .16 * 4 * q * (1 - q) * pl; put(o, T(p) @ S(.030 * (1 - .75 * pl) + .03 * abs(q - .5) * 1.2) if ok else ZERO)
         for P, x in zip(gu, (-1.35, 1.35)): P.pose((x, .9, 0), 0, arms=((.40, -.12, .42), (-.40, -.12, .42)), smile=-1, look=(-.8 * (x > 0) + .8 * (x < 0), 0) if t > F + .3 else (0, 0), blink=1 if 1.5 < t < 1.6 else 0)
-        cr(t, 9); spk.put(t); z = ss(.8, 1.5, t); z2 = ss(F + .2, F + .8, t); e = V((-.1, lerp(-5.6, -3.55, z) - .25 * z2, 1.75)); cam(e, V((.10 * z * (1 - z2), 0, lerp(1.45, 1.82, z))), 33, .02 * math.sin(3 * t), V((0, -.7, 1.8)), 5)
-    return 3.9, pose
+        cr(t, 9); z = ss(.8, 1.5, t); z2 = ss(F + .2, F + .8, t); e = V((-.1, lerp(-5.6, -3.55, z) - .25 * z2, 1.75)); cam(e, V((.10 * z * (1 - z2), 0, lerp(1.45, 1.82, z))), 33, .02 * math.sin(3 * t), V((0, -.7, 1.8)), 5)
+    return 3.3, pose
 # 6 ------------------------------------------------------------------------------------------
 def again():
     scene(sun=SUN, sky=DAY); fontset(); cr = palace(); tp, k, gd = bandman(0), king(), rguard(); d = bandman(1); tb = Tuba(); goo = [Goo(i, 1.1) for i in range(4)]; sp = splats(3, 26, -2, ((-2.6, 2.6), (-5.0, .5))); gm = add(puff(1), gum()); F = 2.62; sg = [add(sphere(12), gum()) for _ in range(9)]
