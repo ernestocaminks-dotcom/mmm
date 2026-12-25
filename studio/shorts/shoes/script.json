@@ -1,0 +1,20 @@
+{
+ "en": {
+  "voice": "am_puck",
+  "speed": 1.12,
+  "lines": [
+   ["hook", "This thief only steals left shoes. Never the right one.", 0.06, "This thief|only|steals|left shoes|Never|the right one"],
+   ["mock", "The owner can't stop laughing. What's he gonna do, hop?", 0.08, "The owner|can't stop|laughing|What's he|gonna do,|hop?"],
+   ["shop", "That's why shops put out one shoe. Nobody steals half a pair.", 0.10, "That's why|shops|put out|one shoe|Nobody|steals|half a pair"],
+   ["seven", "But he's back. Seven designer shoes. All left.", 0.10, "But|he's back|Seven>7|designer|shoes|All left"],
+   ["cops", "Now the cops are hunting a guy with two left feet.", 0.12, "Now|the cops|are hunting|a guy|with|two left|feet"],
+   ["bridge", "And he's driving over a bridge, to Denmark.", 0.12, "And he's|driving|over|a bridge,|to Denmark"],
+   ["see", "You see, in Sweden, shops put out the left shoe. In Denmark, they put out the right.", 0.10, "You see,|in Sweden,|shops|put out|the left|shoe|In Denmark,|they|put out|the right"],
+   ["pair", "Same shoe, other foot. Click. Free pair.", 0.12, "Same shoe,|other foot|Click|Free pair"],
+   ["back", "Genius. Until he goes back to the same shop, the same day.", 0.10, "Genius|Until|he goes|back|to the|same shop,|the same|day"],
+   ["caught", "They check his car. Seven shoes. Zero pairs.", 0.12, "They check|his car|Seven>7|shoes|Zero>0|pairs"],
+   ["peru", "Then in Peru, three guys steal two hundred shoes. All right feet.", 0.10, "Then|in Peru,|three>3|guys|steal|two hundred>200|shoes|All|right feet"],
+   ["end", "So if anyone needs a match,", 0.0, "So if|anyone|needs|a match"]
+  ]
+ }
+}

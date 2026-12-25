@@ -1,0 +1,104 @@
+{
+ "en": {
+  "voice": "am_puck",
+  "speed": 1.12,
+  "lines": [
+   [
+    "hook",
+    "An airline pilot just spotted a guy with a sandwich in a lawn chair.",
+    0.1,
+    "An airline|pilot|just|spotted|a guy|with a|sandwich|in a|lawn chair"
+   ],
+   [
+    "hook2",
+    "That was not the plan.",
+    0.44,
+    "That was|not|the plan"
+   ],
+   [
+    "yard",
+    "Rewind. He's got forty-two weather balloons, tied to that chair.",
+    0.05,
+    "Rewind.|He's got|forty-two>42|weather|balloons,|tied to|that chair"
+   ],
+   [
+    "mock",
+    "His neighbor's crying laughing. How high's it go, buddy, the roof?",
+    0.08,
+    "His|neighbor's|crying|laughing|How high's|it go,|buddy,|the roof?"
+   ],
+   [
+    "plan",
+    "Nope. First stop, a hundred feet, on a rope.",
+    0.12,
+    "Nope.|First|stop,|a hundred feet,>100 FEET|on a|rope"
+   ],
+   [
+    "snap",
+    "The rope snaps.",
+    0.1,
+    "The rope|snaps"
+   ],
+   [
+    "up",
+    "A thousand feet. Five thousand. Sixteen thousand.",
+    0.08,
+    "A thousand feet.>1,000 FEET|Five thousand.>5,000|Sixteen thousand.>16,000"
+   ],
+   [
+    "cold",
+    "Now he's got no glasses, no seatbelt, and jets for neighbors.",
+    0.06,
+    "Now|he's got|no|glasses,|no|seatbelt,|and jets|for|neighbors"
+   ],
+   [
+    "radio",
+    "So he radios in, and they ask what airport he took off from.",
+    0.06,
+    "So he|radios in,|and they|ask|what|airport|he took|off from"
+   ],
+   [
+    "address",
+    "He tells them a street address.",
+    0.15,
+    "He tells|them|a street|address"
+   ],
+   [
+    "see",
+    "You see, these balloons swell as they climb, so he's not stopping until something pops.",
+    0.1,
+    "You see,|these|balloons|swell|as they|climb,|so he's|not|stopping|until|something|pops"
+   ],
+   [
+    "shoot",
+    "So, pellet gun.",
+    0.1,
+    "So,|pellet gun"
+   ],
+   [
+    "drop",
+    "He pops seven, then drops it.",
+    0.3,
+    "He pops|seven,>7|then|drops it"
+   ],
+   [
+    "wires",
+    "Then he sinks into power lines and blacks out the neighborhood.",
+    0.15,
+    "Then he|sinks|into|power|lines|and|blacks out|the|neighborhood"
+   ],
+   [
+    "law",
+    "The feds know he broke some law. They just can't say which.",
+    0.06,
+    "The feds|know|he broke|some law|They just|can't say|which"
+   ],
+   [
+    "end",
+    "The chair? He gave it to some kid. Now it's in the Smithsonian.",
+    0,
+    "The|chair?|He gave|it to|some kid|Now|it's in|the|Smithsonian"
+   ]
+  ]
+ }
+}
