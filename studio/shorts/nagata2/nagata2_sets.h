@@ -63,9 +63,9 @@ inline N page(bool front) { N g = group(); g->add(box({0.31, 0.0016, 0.40}, {0.1
 
 // ------------------------------------------------------------------ inside the gold Supra. Wheel on the right (+z). Car space: nose +x
 struct Cabin { N node = group(), wheel = group(), rear = group(); vec3 hipR{-0.26, 0.40, 0.36}, hipL{-0.26, 0.40, -0.36}, wheelAt{0.36, 0.83, 0.36}; };
-struct CabinOpt { bool roof = true, seats = true; bool low = false; };   // low: seen from in front of the car, the dash steps down so that hands and faces show
+struct CabinOpt { bool roof = true, seats = true; bool low = false; const char* paint = "#cc9530"; };   // low: seen from in front of the car, the dash steps down so that hands and faces show
 inline std::shared_ptr<Cabin> cabin(CabinOpt o = {}) {
-  auto c = std::make_shared<Cabin>(); Mat dash = L("#23273a", 0, 0.8), soft = L("#343a52", 0, 0.85), trim = L("#1a1d2b"), gold = L("#cc9530", 0, 0.26, 0.24), seat = L("#a3282c", 0, 0.9), seat2 = L("#1f2230", 0, 0.9), lin = L("#5b617a"), silver = L("#aeb6c8", 0, 0.4, 0.3), glow1 = L("#ff9a3c", 1.4), glow2 = L("#ffe6b8", 1.0), carpet = L("#20222f"); N s = group();
+  auto c = std::make_shared<Cabin>(); Mat dash = L("#23273a", 0, 0.8), soft = L("#343a52", 0, 0.85), trim = L("#1a1d2b"), gold = L(o.paint, 0, 0.26, 0.24), seat = L("#a3282c", 0, 0.9), seat2 = L("#1f2230", 0, 0.9), lin = L("#5b617a"), silver = L("#aeb6c8", 0, 0.4, 0.3), glow1 = L("#ff9a3c", 1.4), glow2 = L("#ffe6b8", 1.0), carpet = L("#20222f"); N s = group();
   // dash: one soft wave across the car, hood over the dials
   Shape p({{0.95, 0.93}, {0.62, 0.945}, {0.55, 0.90}, {0.53, 0.80}, {0.58, 0.66}, {0.66, 0.55}, {0.95, 0.50}}); s->add(mesh(extrudeGeo(p, {.depth = 1.46, .bevel = 0.02}), dash, {0, o.low ? -0.17 : 0., -0.73})); s->add(box({0.05, 0.02, 1.42}, {0.545, o.low ? 0.63 : 0.80, 0}, soft, {.r = 0.008}));
   Shape hood({{0.66, 0.93}, {0.50, 0.985}, {0.47, 0.975}, {0.50, 0.955}, {0.52, 0.80}, {0.62, 0.80}}); if (!o.low) s->add(mesh(extrudeGeo(hood, {.depth = 0.44, .bevel = 0.012}), dash, {0, 0, 0.14}));
