@@ -205,3 +205,7 @@ Read again today: the V12 Supra page (full text), Top Gear, Option, CAR (stored 
 The three rewrites were used up. The coordinator, not Ernesto, chose to make the two line changes, because they are easy to undo. Line 12 now has the Researcher's exact replacement ("attempt"), cleared in advance, so accuracy is a PASS. The Retention Editor passed the draft with "run"; the single word was not sent back. Ernesto has not approved the script.
 
 Kept as they were: line 9 with its spoken caveat, and 194 on the line 4 sign.
+
+## Script approval, Ernesto, 2026-12-25
+
+Chose "Approve, if Max Power text matches" on the approval card for the fifth draft. `script_approved` stays empty until the Researcher has compared F1, F3, F16, F17 and F45 with the article text. If they match, write the date there. If they do not, the changed lines go back to Ernesto.

@@ -5,7 +5,7 @@ series: "Smokey Nagata"
 stage: "5 Script approval"
 owner: "Orchestrator"
 waiting_on: "Ernesto"
-next_step: "Approve the script; paste the Max Power text so the hook can be checked"
+next_step: "Approved if the Max Power text matches: paste the text so it can be checked"
 rejections: 5
 retention_pass: 2026-12-25
 accuracy_pass: 2026-12-25
