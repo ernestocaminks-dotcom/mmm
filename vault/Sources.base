@@ -1,0 +1,28 @@
+filters:
+  and:
+    - 'type == "source"'
+    - '!file.inFolder("Templates")'
+properties:
+  note.kind:
+    displayName: Type
+  note.speaker:
+    displayName: Author or speaker
+  note.published:
+    displayName: Published
+  note.limits:
+    displayName: Limits
+views:
+  - type: table
+    name: All sources
+    order:
+      - file.name
+      - url
+      - kind
+      - speaker
+      - published
+      - language
+      - supports
+      - limits
+    sort:
+      - property: file.name
+        direction: ASC

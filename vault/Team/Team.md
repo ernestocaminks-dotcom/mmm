@@ -1,0 +1,20 @@
+---
+type: team
+---
+# Team
+
+The instructions of each agent live in the repository, in `.claude/agents/`. This note says who hands what to whom.
+
+| Agent | Writes | Who checks it |
+|---|---|---|
+| Trend Scout | Topic candidates, [[What passes 1M]] | Researcher: is there enough evidence? |
+| Researcher | `<episode> Research`, `Sources/` | Quality Controller opens the links again |
+| Scriptwriter | `<episode> Script` | Retention Editor, then Researcher for accuracy |
+| Retention Editor | `<episode> Feedback` | Orchestrator, against [[Script rules]] |
+| Producer | `<episode> Production`, the video | Quality Controller |
+| Quality Controller | `<episode> Feedback` | Ernesto watches and listens |
+| Publisher | `<episode> Publishing`, [[What the numbers say]] | Ernesto |
+
+- Nobody passes their own work.
+- A reviewer gets the work and the rules, not the author's explanation.
+- Only the [[Orchestrator]] changes the stage, asks Ernesto and publishes.

@@ -1,3 +1,6 @@
+---
+type: lessons
+---
 # What passes 1M right now (read 24 December 2026)
 
 Public numbers from YouTube pages, read with `popular.py`. They change every day: run it again before choosing a topic.

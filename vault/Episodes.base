@@ -1,0 +1,83 @@
+filters:
+  and:
+    - 'type == "episode"'
+    - '!file.inFolder("Templates")'
+formulas:
+  views_label: 'if(views, views.toString() + if(views_note, " (" + views_note + ")", ""), "")'
+  subs_per_1000: 'if(engaged_views, (subs_gained / engaged_views * 1000).toFixed(1), "")'
+properties:
+  note.stage:
+    displayName: Stage
+  note.owner:
+    displayName: Owner
+  note.waiting_on:
+    displayName: Waiting on
+  note.next_step:
+    displayName: Next step
+  note.rejections:
+    displayName: Sent back
+  note.script_approved:
+    displayName: Script approved
+  note.video_approved:
+    displayName: Video approved
+  note.published:
+    displayName: Published
+  note.video_url:
+    displayName: Video
+  note.stayed_pct:
+    displayName: "Stayed to watch %"
+  note.avg_viewed_pct:
+    displayName: "Average viewed %"
+  note.subs_gained:
+    displayName: Subscribers
+  formula.views_label:
+    displayName: Views
+  formula.subs_per_1000:
+    displayName: "Subscribers per 1,000 engaged"
+views:
+  - type: kanban
+    name: Board
+    groupBy:
+      property: note.stage
+      direction: ASC
+    order:
+      - file.name
+      - owner
+      - waiting_on
+      - next_step
+  - type: table
+    name: Waiting on Ernesto
+    filters:
+      and:
+        - 'waiting_on == "Ernesto"'
+    order:
+      - file.name
+      - stage
+      - next_step
+  - type: table
+    name: Every episode
+    order:
+      - file.name
+      - stage
+      - owner
+      - next_step
+      - rejections
+      - script_approved
+      - video_approved
+    sort:
+      - property: stage
+        direction: ASC
+  - type: table
+    name: Published
+    filters:
+      and:
+        - 'stage == "9 Published"'
+    order:
+      - file.name
+      - published
+      - video_url
+      - formula.views_label
+      - stayed_pct
+      - avg_viewed_pct
+      - subs_gained
+      - formula.subs_per_1000

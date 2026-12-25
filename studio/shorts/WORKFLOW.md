@@ -1,4 +1,6 @@
-# How we make an Otto Short
+# How we made an Otto Short
+
+> **Older format.** Car history films follow the vault: `vault/Team/Orchestrator.md` for the procedure and `vault/Channel/` for the rules. "Machine notes" at the end still apply. `check.py` tests the Otto story formula, so do not run it on history scripts.
 
 Built on 24 December 2026 from two videos, read line by line from their full transcripts, with one small frame looked at about every 5 seconds:
 **A** = [EVERYONE IS LYING](https://youtu.be/JtFWx0ZAYkw) (Elves Work), **B** = [The No-BS Guide to AI Animations With Claude](https://youtu.be/BmPheKM-Jgc) (Baptiste O'Donovan).
