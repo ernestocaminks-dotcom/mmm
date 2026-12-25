@@ -5,7 +5,7 @@ series: "Smokey Nagata"
 stage: "1 Topic"
 owner: "Trend Scout"
 waiting_on: "Orchestrator"
-next_step: "Starts after Nagata 2 has an approved script"
+next_step: "Can start: Nagata 2 has an approved script"
 rejections: 0
 retention_pass:
 accuracy_pass:

@@ -2,18 +2,18 @@
 type: "episode"
 title: "The Secret Two Men Kept"
 series: "Smokey Nagata"
-stage: "6 Production"
-owner: "Producer"
-waiting_on: "Producer"
-next_step: "Cinematic re-render is running in the Nagata thread"
+stage: "9 Published"
+owner: "Publisher"
+waiting_on: "Publisher"
+next_step: "Note results after 48 hours (27 December) and 7 days (1 January)"
 rejections: 0
 retention_pass:
 accuracy_pass:
 script_approved: 2026-12-25
 quality_pass:
-video_approved:
-published:
-video_url:
+video_approved: 2026-12-25
+published: 2026-12-25
+video_url: "https://www.youtube.com/shorts/dKdeLeOPMBU"
 views:
 views_note:
 engaged_views:
@@ -29,4 +29,4 @@ updated: 2026-12-25
 
 How Kazuhiko "Smokey" Nagata ran a tuning business in secret inside Trust, and where the name TOP SECRET comes from.
 
-Made before this team existed, so the earlier gates do not apply (`legacy: true`). The quality check and video approval do.
+Made before this team existed, so the earlier gates do not apply (`legacy: true`). Ernesto posted the film on 2026-12-25. The Quality Controller did not check it: `quality_pass` stays empty.
