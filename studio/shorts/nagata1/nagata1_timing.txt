@@ -1,0 +1,26 @@
+# name seconds speed. Cut to the words of the voice.
+open        6.0000 1
+catch       2.2667 1
+farm        3.9333 1
+fork        3.1667 1
+dealer      3.3333 1
+school      2.5333 1
+gate        2.3667 1
+dealership  2.7000 1
+trust       3.3000 1
+boxes       1.9667 1
+after       1.8333 1
+stop        2.4667 1
+notice      1.4000 1
+office      3.1333 1
+handover    1.4000 1
+own         1.5000 1
+blind       1.8333 1
+double      4.1333 1
+know        2.7333 1
+name        6.3667 1
+gtr         4.3333 1
+supra       2.2000 1
+map         1.6000 1
+court       1.3000 1
+teaser      2.8000 1
