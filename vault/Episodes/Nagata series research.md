@@ -9,6 +9,8 @@ Shared by [[Nagata 1]], [[Nagata 2]] and [[Nagata 3]]. Copied on 2026-12-25 from
 
 **Yes, it works as three episodes.** Part 1 turned out stronger than expected, because Japanese interviews contain details the English articles leave out. Part 2 has the best twist, but it needs one more document before scripting. Part 3 only works if it is about one failure and one lesson, not a list of cars.
 
+Update, 2026-12-25: the Part 2 script is approved and locked, see [[Nagata 2 Script]]. The original Max Power article is still missing.
+
 | Question | Answer |
 |---|---|
 | Strong evidence | The November 1998 run in the RB26 Supra, the arrest, £155 plus £35 costs and 28 days off the road; 358.22 km/h at Nardò in 2008; the 2004 D1 title with driver Ryuji Miki; the VR32 GT-R and its 2017 award |
@@ -35,7 +37,7 @@ Shared by [[Nagata 1]], [[Nagata 2]] and [[Nagata 3]]. Copied on 2026-12-25 from
 | Trust and the name | His account, consistent core | After-hours tuning that management agreed to keep quiet. Best version: [GT-R Magazine](https://www.automesseweb.jp/2022/10/26/1158187) |
 | Founded in 1991 | Company record | [Company history](https://topsecret-jpn.com/about/). His ages in interviews (27 to 28) fit |
 | 1993 Tokyo Auto Salon | Company record | First exhibit was in 1993. Motor Fan names the car as the green R32 “ZEEK-R” but gives no year |
-| 1998 British incident | Confirmed | 4 November 1998. Some English articles wrongly say 1999 |
+| 1998 British incident | Confirmed | November 1998. Top Gear and Option say the 4th, but Option's order of events could make it the 5th. Some English articles wrongly say 1999 |
 | 194 mph, 317 and 340 km/h | Disputed | See the speed table in Part 2 |
 | Legal consequences | Corroborated, except the 10-year ban | £155, £35 costs, 28 days |
 | V12 Supra specifications | Company record | 4,996 cc 1GZ-FE, 850 PS, or 943 PS with nitrous. [Full sheet](https://topsecret-jpn.com/projects-archive/ts8012v-supra/) |
@@ -49,8 +51,8 @@ Shared by [[Nagata 1]], [[Nagata 2]] and [[Nagata 3]]. Copied on 2026-12-25 from
 
 |  | Part 1 | Part 2 | Part 3 |
 |---|---|---|---|
-| Working title | The secret two men kept | What the court never heard | The apology at 222 mph |
-| Central question | How do you start a company inside your boss’s company? | If the dashboard said 194, why did the court hear 130? | Why is a man who just did 222 mph saying sorry? |
+| Working title | The secret two men kept | 310 km/h on the Display, 130 mph in Court (final) | The apology at 222 mph |
+| Central question | How do you start a company inside your boss’s company? | If the dashboard read 310 km/h, why did the court hear 130 mph? | Why is a man who just did 222 mph saying sorry? |
 | Feeling | Mischief, then admiration | Tension, absurdity, relief | Pride, disappointment, respect |
 | Payoff | You learn what the name “Top Secret” means | A £155 fine, and the number nobody could agree on | 377 km/h, five years after the failure |
 | Kept out of it | England, the V12, all top speeds | Childhood, Trust, the V12 | The arrest, the fine, the school |
@@ -65,6 +67,9 @@ Shared by [[Nagata 1]], [[Nagata 2]] and [[Nagata 3]]. Copied on 2026-12-25 from
 
 ### Part 2: the run
 
+> [!warning] Superseded as a plan
+> The approved script is [[Nagata 2 Script]], and its facts are in [[Nagata 2 Research]]. The ideas below are kept as history. The speed table and the wording note under it are current.
+
 - **Open on:** the dashboard and the courtroom side by side. Max Power’s writers say they pressed recall and read 310 km/h, while police told the court they stopped him at 130 mph. Evidence: a [2002 transcription of the Max Power article](https://speedguide.net/forums/viewtopic.php?t=94772).
 - **Then:** a motorway section opened only the month before, one-degree cold, a bonnet lifting at speed and taped back down, three police Volvos, a policewoman in the Supra’s passenger seat, and an interpreter who has to be found.
 - **Payoff:** the fine, then the honest answer about the speed.
@@ -73,14 +78,15 @@ Shared by [[Nagata 1]], [[Nagata 2]] and [[Nagata 3]]. Copied on 2026-12-25 from
 
 | Figure | Where it comes from | How to treat it |
 |---|---|---|
-| 194 mph | Max Power, reading the car’s display as 310 km/h | 310 km/h is really 192.6 mph, so the magazine’s own numbers do not match |
-| 197 mph | [Ben Barry, ex-Max Power](https://www.carmagazine.co.uk/features/opinion/ben-barry/japans-nutter-gene-tuning-drifting-and-speeding/), and the company’s 317 km/h logger figure (197.0 mph) | The best-supported peak, though the log itself has not been seen |
+| 310 km/h (about 193 mph, our conversion) | Max Power, reading the car’s display; it prints 194 mph beside it | Dashboard reading only, not a verified speed |
+| 194 mph | Top Gear’s reported figure | Disputed. Never as the dashboard reading |
+| 197 mph | [Ben Barry, ex-Max Power](https://www.carmagazine.co.uk/features/opinion/ben-barry/japans-nutter-gene-tuning-drifting-and-speeding/), and the company’s 317 km/h logger figure (197.0 mph) | CAR’s reported figure, disputed and not independently verified. The log itself has not been seen |
 | 340 km/h (211 mph) | Company history, beside the 317 km/h logger figure | Do not use as fact |
 | About 330 km/h | [His memory in Option](https://motor-fan.jp/article/157447/) | His recollection |
 | 130 mph | Police account in court, per Max Power | What the court heard |
 | 120 mph | What he says he admitted, per Top Gear | Conflicts with 130 |
 
-Safe wording for the narration: “somewhere between 192 and 197”. The target was 200 mph.
+Wording in the locked script: 310 km/h is Max Power's dashboard reading, about 193 mph by our conversion. 194 is credited to Top Gear and 197 to CAR, both as disputed reports. The target was 200 mph.
 
 ### Part 3: the engineering and the legacy
 
@@ -129,12 +135,12 @@ Evidence: **A** = independent sources or a record. **B** = one good source, or t
 |---|---|---|
 | Banned from Britain for 10 years | The ten-year figure comes only from his Top Gear interview. The Max Power court account lists a 28-day driving ban. He told [Speedhunters](https://www.speedhunters.com/2010/04/interview_gt_gt_smoky_nagata/) there had been a ban, but that he returned after eight years with no trouble. He told [Option](https://motor-fan.jp/article/157447/) he first returned in 2009, after eleven | No |
 | A court could have banned him from the country | A court can only recommend deportation for offences punishable with prison ([Immigration Act, s.6](https://www.legislation.gov.uk/ukpga/1971/77/section/6)). Speeding is punished by a fine ([Schedule 2](https://www.legislation.gov.uk/ukpga/1988/53/schedule/2)). This is our reading, and the exact charge is unknown | No |
-| Deported | No source seen shows a deportation. Ben Barry says the outcome depended on him leaving the next day | No |
-| The police caught him at 194 mph | Max Power’s court report has police finding him parked with hazard lights on, then stopping him at 130. He remembers slowing down when they appeared behind him | No. Say he was stopped at a much lower speed |
+| Deported | Car Throttle says he was deported, but names no source, and no better source supports it. Ben Barry says the outcome depended on him leaving the next day | No |
+| The police caught him at 194 mph | Max Power’s court report has police finding him parked with hazard lights on, then stopping him at 130. The line that he remembers slowing down when they appeared is withdrawn: no source we opened supports it (F48 in [[Nagata 2 Research]]) | No. Say he was stopped at a much lower speed |
 | It was the V12 Supra | It was a different, RB26-engined Supra. The V12 car appeared in 2007. Top Gear (2017), The Drive and Carscoops all mix them up | No |
-| It happened in 1999 | 4 November 1998 | No |
+| It happened in 1999 | November 1998. Top Gear and Option say the 4th, but Option's order of events could make it the 5th | No |
 | It was pouring | Top Gear says rain. Max Power and Ben Barry describe frost, about 1°C | Show cold, not a downpour |
-| Police could not play the tape | He says the Japanese format did not play easily. Max Power confirms only that the tape was seized | “He says” |
+| Police could not play the tape | Option says the Japanese format could not easily be checked in Britain. Max Power confirms only that the tape was seized | “Option says” |
 | A Dubai prince bought the car | Top Gear only | No, or “he says” |
 | He founded Top Secret in 1978 | He was 15 in 1978. Wikipedia and Autoblog repeat it | No |
 | 370 km/h in the Aqua-Line tunnel | Top Gear only, with no log | No |
@@ -156,4 +162,4 @@ His father’s influence beyond one Top Gear quote, any family anecdote, his fee
 6. Where is the RB26 Supra now? A Miami dealer [claimed to have it in 2022](https://www.autoevolution.com/news/watch-legendary-smokey-nagatas-highway-rb26-powered-toyota-supra-take-to-the-streets-198211.html).
 7. Your research dossier did not arrive as a file. Its source links should be compared with these.
 
-**Part 1 can be scripted now** if it says “he says” where needed. Part 3 can too, without naming a driver for 2013. Part 2 can be drafted, but its opening should not be locked until item 1 or 2 is found.
+**Part 1 can be scripted now** if it says “he says” where needed. Part 3 can too, without naming a driver for 2013. Part 2 was approved and locked by Ernesto on 2026-12-25, with its opening credited to Max Power. Items 1 and 2 are still missing.
