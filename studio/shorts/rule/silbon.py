@@ -152,16 +152,18 @@ class Bones:
             f = V((c.x, c.y, 0)) + V((r * cos(a + 5.2 * t) * 1.25, r * sin(a + 5.2 * t), h)); k = ss(0, .55, u); p = mo.lerp(f, k); M = T(p) @ R('Z', w * t) @ R('X', w * .7 * t + a) @ S(1.1, 1.1, .6); put(o, mixM(M, tg[i], ss(d * .55 + q * .5, d * .95 + q * .5, u)))
 def hold(tr, n, B):
     return [B @ V((sx * .98 * K, 1.55 * K, .72 * K)) for sx in (1, -1)]
-def monster():
+def monster(close=False):
     night(moon=(0, 46, 25), moon_r=11, sun=(0, -.7, -.65), fogd=.012); llano(palms=((-7, 8, 6.5), (7.5, 10, 7.), (-11, 18, 6.), (11, 20, 7.)), fence=False, y0=-4); tr = Truck(chili=True, cone=False); n = Nico(); d = Pulga(); bb = bubble(); s = Silbon(); bn = Bones(); fill(HOT, 620, (-4.5, -7, 5.0), (0, -1, 6.4), 2.); fill("#FF5A2A", 300, (4, -6, .6), (0, 0, 6), 1.5); fill(ICE, 500, (5, 6, 9), (0, 0, 6), 2.); du = Dust(26, "#5C7C7E", .30, 2.2, 1., 2., .3, seed=5); T0 = .85
     def pose(t):
-        rs = ss(T0 + .3, 3.4, t); br = .05 * sin(5 * t); rg = ss(3.55, 3.75, t); B = T((.05 * sin(3 * t), -2.9, 2.0 + .45 * rs + .06 * sin(2.3 * t))) @ R('Y', .12 * sin(2.1 * t)) @ R('X', .34 + .05 * sin(3.3 * t)); tr.put(B @ S(K), spin=20 * t * (t < 1.4) + 28); hs = hold(tr, n, B)
+        t0_ = t; t = t + 3.5 * close; rs = ss(T0 + .3, 3.4, t); br = .05 * sin(5 * t); rg = ss(3.55, 3.75, t); B = T((.05 * sin(3 * t), -2.9, 2.0 - .9 * close + .45 * rs + .06 * sin(2.3 * t))) @ R('Y', .12 * sin(2.1 * t)) @ R('X', .34 + .05 * sin(3.3 * t)); tr.put(B @ S(K), spin=20 * t * (t < 1.4) + 28); hs = hold(tr, n, B)
         z = 3.75 + .15 * rs; hd = V((.25 * sin(1.4 * t) * (1 - rs), -.95, z + 3.0 + .25 * rs)); hr = R('Z', .15 * sin(1.4 * t)) @ R('Y', .25 * sin(1.8 * t) * (1 - rg)) @ R('X', lerp(.40, .14, ss(1.2, 2.2, t)) - .10 * rg)
-        loc(s, S(1), (0, .2, z), (0, 0, z + 2. + br * .5), hd, hr, hs, ((.75, 0, 0), (-.75, 0, 0)), open=.30 + .5 * ss(1.2, 1.6, t) * (1 - ss(2.9, 3.2, t)) + 1.15 * rg + .08 * sin(31 * t) * rg, smile=1., wide=.6 + .4 * rg, eye=1.15 + .5 * rg + .3 * ss(1.4, 1.8, t), lid=.28 - .2 * rs, look=(0, -.5), curl=(.6, .6), elbow=((1, .5, .3), (-1, .5, .3)))
+        loc(s, S(1), (0, .2, z), (0, 0, z + 2. + br * .5), hd, hr, hs, ((.75, 0, 0), (-.75, 0, 0)), open=.35 * rg * close + .30 + .5 * ss(1.2, 1.6, t) * (1 - ss(2.9, 3.2, t)) + 1.15 * rg + .08 * sin(31 * t) * rg, smile=1., wide=.6 + .4 * rg, eye=1.15 + .5 * rg + .3 * ss(1.4, 1.8, t), lid=.28 - .2 * rs, look=(0, -.5), curl=(.6, .6), elbow=((1, .5, .3), (-1, .5, .3)))
         e2 = [(2.9 + .15 * sin(2 * t), -1.4, lerp(4, 7.6, rs) + .2 * sin(3 * t)), (-2.9 - .15 * sin(2 * t), -1.4, lerp(4, 7.7, rs) + .2 * sin(3 * t + 1))]; bn.put(t, s, e2, T0)
         drive(n, B, head=(-1.3 * ss(.3, .5, t), -.2, .06 * sin(26 * t))); n.face(open=.6 + .4 * rg, wide=.4, brow=(1.2, -1.2), look=(-.7, .5), eye=1.5, lid=0); d.pose(DASH(B), curl=1, blink=1); snore(bb, d, t)
-        du.put(t, lambda i, q: (T0 + i * .08, (q.x * .8, 1. + q.y * .3, .5 + i * .2), (2.5 * cos(i * 1.7), 2.5 * sin(i * 1.7), 1.2))); c = ss(0, 5., t); pu = ss(3.45, 4.0, t); q = shake(t, 3.55, .16, 2.2); cam(V((lerp(-2.6, 1.3, c), lerp(-9.8, -8.6, c) + .6 * pu, lerp(1.2, 2.4, c) + .8 * pu)) + q, V((0, 0, lerp(4.3, 5.3, ss(.5, 3, t)) + .55 * pu)) + q, 26 + 4 * pu, .05 * sin(t))
-    return 4.9, pose
+        du.put(t, lambda i, q: None if close else (T0 + i * .08, (q.x * .8, 1. + q.y * .3, .5 + i * .2), (2.5 * cos(i * 1.7), 2.5 * sin(i * 1.7), 1.2))); c = ss(0, 5., t); pu = ss(3.45, 4.0, t); q = shake(t, 3.55, .16, 2.2); cam(V((lerp(-2.6, 1.3, c), lerp(-9.8, -8.6, c) + .6 * pu, lerp(1.2, 2.4, c) + .8 * pu)) + q, V((0, 0, lerp(4.3, 5.3, ss(.5, 3, t)) + .55 * pu)) + q, 26 + 4 * pu, .05 * sin(t))
+        if close: z_ = ss(0, 1.4, t0_); cam(V((-.55, lerp(-4.7, -3.7, z_), 5.75)) + q * .5, V((0, -.6, lerp(6.72, 6.80, z_))) + q * .5, 30, -.05 + .015 * sin(47 * t))
+    if close: fill(HOT, 260, (-2.6, -5, 5.2), (0, -1, 6.8), 1.); return 1.4, pose
+    return 3.5, pose
 # 13 --- the only one who slept through it --------------------------------------------------
 def wake():
     night(moon=(-10, 60, 24)); hills(); tr = Truck(cone=False, lamp=0.); n = Nico(); d = Pulga(); bb = bubble(); s = Silbon(); fill(HOT, 40, (-1.9, -2.6, 2.4), (0, .4, 1.7), 1.); fill(ICE, 50, (3, .2, 2.6), (.3, .5, 1.7), 1.); PO = 1.12
@@ -245,7 +247,7 @@ def quiet():
         for o, _ in s2.hair.p: put(o, ZERO)
         c = ss(0, 6., t); q = shake(t, E + .1, .05, 5); cam((lerp(-.30, -.17, c) + q.x, lerp(-2.75, -2.1, c) - .85 * out(E, E + .14, t), 1.98 + q.z), (lerp(.02, -.02, c), .4, lerp(1.86, 1.90, c)), 32, .012 * sin(2 * t))
     return 6.7, pose
-SHOTS = dict(hook=hook, cab=cab, far=far, stall=stall, trunks=trunks, bone=bone, reveal=reveal, scream=scream, key=key, chase=chase, grab=grab, monster=monster, wake=wake, bark=bark, pour=pour, burn=burn, land=land, quiet=quiet)
+SHOTS = dict(hook=hook, cab=cab, far=far, stall=stall, trunks=trunks, bone=bone, reveal=reveal, scream=scream, key=key, chase=chase, grab=grab, monster=monster, roar=lambda: monster(True), wake=wake, bark=bark, pour=pour, burn=burn, land=land, quiet=quiet)
 def run(out="/home/user/bl/silbon"):
     mode, name = sys.argv[1:3]; dur, pose = SHOTS[name](); s = bpy.context.scene; E = os.environ.get
     ts = [float(x) for x in sys.argv[3].split(",")] if mode == "still" else None; n = round(dur * 24)
