@@ -29,9 +29,19 @@ The main Claude in a project thread runs this. It assigns work, moves files betw
 
 - Copy the reviewer's faults to the agent that made the work, never a softened version.
 - A wrong or unsupported fact goes to the Researcher. A weak line goes to the Scriptwriter. A picture or sound fault goes to the Producer.
-- Add 1 to `rejections` each time. After three failed rounds on one stage, stop and ask Ernesto.
+- Add 1 to `rejections` each time. A piece of work may be rewritten three times. If it still fails after the third rewrite, stop and ask Ernesto.
 - A changed line is reviewed again for accuracy, even when only the style changed.
 - If the Quality Controller finds a false fact in the video, the script goes back too, and Ernesto approves the new wording.
+
+## Starting an agent
+
+Start each one with a fresh memory, by its name (`shorts-researcher`). If the name is not found, start a general agent and tell it to read and follow `.claude/agents/<name>.md`. Name the files it may read and the one it may change. Start agents whose files do not overlap at the same time.
+
+## Refreshing the Mac copy
+
+1. Compare the Mac folder with `.sync/vault.tar.gz` inside it, which is the copy as it was last delivered. Anything different is Ernesto's edit: bring it into the repository first.
+2. Copy the new vault over it and replace `.sync/vault.tar.gz`.
+3. The Mac must be on with the Claude app open. If it is not, say the copy is out of date.
 
 ## Keeping the record
 

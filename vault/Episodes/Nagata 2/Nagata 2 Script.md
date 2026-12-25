@@ -4,20 +4,51 @@ episode: "[[Nagata 2]]"
 ---
 # Nagata 2 Script
 
-Draft of 2026-12-25, not reviewed. 227 words.
+Fourth draft, 2026-12-25, after round 3. Not reviewed. 216 written words, 244 with every figure counted as spoken words: 70 seconds at 3.5 words a second. The hook's second number ends at about 4.9 seconds.
 
 | # | Narration | Facts | Picture | Camera | On-screen text | Sound |
 |---|---|---|---|---|---|---|
-| 1 | This Supra's own display showed 192 miles an hour. The court heard 130. |  | Dashboard display in the dark, the recall button is pressed, 310 km/h lights up. The number rolls over into 130 on a sheet of court paper. | Macro on the display, one move into the paper | 192 MPH / 130 MPH. Stamp: REPORTED | Button click, hum, one paper hit |
-| 2 | November 1998. A British magazine called Max Power has Smokey Nagata and his gold Supra in England. He says going really fast was their idea. |  | Gold Supra under show lights, photographers. Then the same car alone on a wet black road. | Orbit, then cut to low front | NOVEMBER 1998. Stamp: HIS WORDS | Crowd, then silence |
-| 3 | The road is the A1(M). This stretch had opened only the month before. |  | Map line from London north, four empty lanes roll out like a carpet. | Flies up the road | A1(M). Stamp: ON RECORD | Tarmac hiss |
-| 4 | It's about four in the morning, close to freezing. The target is 200. |  | Breath in the cold, frost on a sign with no name, a needle gauge with 200 marked in gold. | Push on the gauge | TARGET: 200 | Wind, idle |
-| 5 | On one run, the engine runs too lean. On another, the bonnet starts lifting. So they tape it down, and he goes again. |  | The engine coughs. The bonnet shakes at the edge. Hands stretch silver tape over gold paint. Taillights shrink. | Three fast close shots, then a long lens | TAPE. Stamp: REPORTED | Misfire, rattle, tape rip, engine pulling away |
-| 6 | How fast? Reports say 192, 194, 197. He remembers more. Nobody can prove 200. |  | Three numbers flip like a scoreboard, the 200 stays dark. | Locked, slow push | 192 / 194 / 197 / 200? Stamp: DISPUTED | Flip board, music stops |
-| 7 | Then, blue lights. Three police cars. He's arrested, and he says he drove to the station with a policewoman in the passenger seat. |  | Mirror fills with blue. Three cars close in. Gold Supra at walking pace, officer in the passenger seat, both looking straight ahead. | Mirror close-up, high shot, two-shot through the windscreen | THREE POLICE CARS. Stamp: HIS WORDS on the drive | Sirens far off, then a very quiet car |
-| 8 | In a freezing cell, waiting for an interpreter, he pictures years in prison. |  | Small concrete room, one window, he sits in his jacket. A tiny workshop sign on the wall fades from view: his own picture of losing the company. | Slow pull back | Stamp: HIS WORDS | Door, silence |
-| 9 | Police have the tape from the car. He says it recorded more than 300 kilometres an hour, but the Japanese format wouldn't easily play in Britain. |  | A tape is held in front of a machine it doesn't suit. Snow on the screen. | From tape to screen | THE TAPE. Stamp: HIS WORDS | Tape click, static |
-| 10 | That afternoon, the magazine reports, the court hears 130. A hundred and ninety pounds, and 28 days off the road. |  | Courtroom from part 1. The paper from the opening lands on the rail: 130. A calendar tears 28 pages. | The same angle as the end of part 1, then push | £190 / 28 DAYS. Stamp: REPORTED | Paper hit from the opening, page flutter |
-| 11 | You may have heard ten years. He once said that too. The court report says 28 days. |  | 10 YEARS is stamped, then crossed out by hand. 28 DAYS stays. | Locked | Stamp: DISPUTED | Pen stroke |
-| 12 | Today he calls it morally wrong. |  | He looks at the dark car, does not smile. | Slow push | Stamp: HIS WORDS | Music out |
-| 13 | Ten years later, he goes after a bigger number, on a test track. It ends with an apology. That's part three. |  | A V12-shaped shadow under a cover, a huge ring of tarmac from above, a temperature needle climbing. | Rise to a top view of the ring | PART 3 | Low engine note, stops on the last word |
+| 1 | About 192 miles an hour on this Supra's display, 130 in court, according to Max Power magazine. | F1, F2, F3 | A finger presses the recall button on a dark dashboard and 310 lights up. Straight from the display to a printed magazine page that reads 130. | Macro on the display, one move into the page | 310 KM/H, large. Under it: ABOUT 192 MPH, OUR CONVERSION. Then 130 MPH. Stamp: REPORTED, MAX POWER | Button click, hum, one page slap on "130" |
+| 2 | About four in the morning, on a British motorway. Smokey Nagata is aiming for 200. He says going really fast was the magazine's idea. | F4, F7, F8, F10, F12 | The gold Supra pulls away hard down an empty, dry, frost-edged motorway. Inside, his hands on the wheel. | Low front, then alongside the car | Road sign: NOVEMBER 1998, A1(M). TARGET: 200 MPH. Stamp on the last sentence: HIS WORDS | Engine pulling hard from the first word |
+| 3 | Reportedly, one run gives the engine too little fuel, and on another the bonnet starts lifting. It's taped down, the magazine says, and he goes again. | F13, F14, F15, F16, F17 | A mixture gauge reads LEAN while the car keeps moving. Hard cut to a separate run: the front edge of the bonnet shakes. Hands stretch silver tape over gold paint. Taillights shrink into the dark. | Two fast close shots with a clear cut between them, close on the tape, then a long lens | LEAN on the gauge. Stamp on the two runs: REPORTED, TOP GEAR. Stamp on the tape: REPORTED, MAX POWER. No run numbers | Steady engine, cut, metal rattle, tape rip, engine pulling away |
+| 4 | Reports disagree on his top speed: 194, or 197. He remembers more. We found no proof of 200. | F18, F19, F20, F21 | Road markings blur past. 194 and 197 flip like a scoreboard. The 200 beside them stays dark. | Locked on the numbers, slow push | TOP SPEED: 194 / 197 / 200? Stamp: DISPUTED | Engine held under the numbers, cut dead on "200" |
+| 5 | Then three police cars surround him, Option magazine reports. He's arrested. | F22, F23 | The mirror fills with blue. Three cars close in around the Supra. | Mirror close-up, then a high shot | THREE POLICE CARS. Stamp: REPORTED, OPTION | Silence, then sirens |
+| 6 | And he drives himself to the station, he says, with a policewoman in the passenger seat. | F24 | The gold Supra at a gentle pace, an officer in the passenger seat, both looking straight ahead. | Two-shot through the windscreen | Stamp: HIS WORDS | A very quiet car |
+| 7 | Option says police took the camera tape, in a Japanese format Britain couldn't easily check. He says it showed over 186 miles an hour. | F30, F31, F32 | A small camera in the cabin, a gloved hand lifts out the tape. The tape is held beside a machine with a different slot. Nobody reacts and no speed paper is in the shot. | From the camera to the tape, hold on the tape for the speed | First sentence: stamp REPORTED, OPTION. Second sentence: 300+ KM/H = 186+ MPH, stamp HIS WORDS | Tape click, soft static |
+| 8 | In a near-freezing cell, he says, he wondered how many years he'd get. | F25, F27 | Small concrete room, he sits in his jacket. The shadow of the window bars becomes a row of tally marks. | Slow pull back | HOW MANY YEARS? Stamp: HIS WORDS | Door, silence |
+| 9 | In court, police said they stopped him at 130, Max Power reports. That's not necessarily his fastest. We found no court record. | F3, F45, F50 | The courtroom from part 1. The magazine page from the opening fills the front of the frame: 130. Then an empty folder falls open. | The same angle as the end of part 1, then push to the folder | 130 MPH, WHEN STOPPED. Stamp: REPORTED, MAX POWER. On the folder: COURT RECORD NOT FOUND | The page slap from the opening, then everything drops out |
+| 10 | The penalty? 190 pounds, with costs. And 28 days off the road. | F34, F35, F36, F37 | Notes and coins land on a counter. A calendar sheds 28 pages past a parked car. | Top view, then a slide to the calendar | £155 + £35 = £190. 28-DAY DRIVING BAN | Coins, page flutter |
+| 11 | He has since called that drive morally wrong. | F40 | An older Nagata beside the covered car, face neutral. | Slow push | "I know it's morally wrong, but it is what it is." TOP GEAR, 2020. Stamp: HIS WORDS | One low note |
+| 12 | Almost ten years after the arrest, he's on a test track, chasing a bigger number. By one report, he apologises. What for? That's part three. | F41, F42, F44 | A V12-shaped shadow under a cover. The cover slides, and a huge ring of tarmac opens from above. A temperature needle climbs, then stops. | Rise to a top view of the ring, hold on the needle | 2008, then WHAT FOR? and PART 3. Stamp on the apology: REPORTED | Low engine note, stops on "What for?" |
+
+## Hooks considered
+
+1. **Chosen:** "About 192 miles an hour on this Supra's display, 130 in court, according to Max Power magazine." Both numbers arrive in the same unit before the credit, and the credit stays in the same sentence.
+2. "About 192 miles an hour on this Supra's display. 130 in court. Both numbers come from Max Power magazine." The editor's version. Not exact: the magazine's number is 310 km/h, and 192 is our conversion.
+3. "He says he drove himself to the police station, with a policewoman in the passenger seat." A strong picture, but it gives away the best turn and does not ask the question of this episode.
+
+## Open doubts
+
+- **Episode title, for the Orchestrator:** use "192 on the Display, 130 in Court". The accuracy review cleared it with the reported stamp, so it needs REPORTED, MAX POWER wherever viewers see it. "What the Court Never Heard" was marked NOT SUPPORTED.
+- F1, F3, F16, F17 and F45 rest on one transcription of Max Power that refuses automated reading. The hook and line 9 stand on it. Opening that page in a browser, or finding the printed article, is the most useful check before approval.
+- The gap between 192 and 130 is not solved (F51). Line 9 gives a partial answer: 130 is the reported speed when stopped, not necessarily his fastest. No picture may add an explanation.
+- 192 and 186 are our conversions of 310 and 300 km/h. No source found prints 192. The magazine turns the same 310 into 194.
+- He says he admitted to 120 mph (F29), against the 130 the magazine reports. The voice does not mention it; the pinned comment does.
+- Line 2 gives his version of whose idea it was. CAR calls it his plan (F7).
+- Line 7 follows Option on the tape. Car Throttle says tapes were hidden from police (F30).
+- Line 12 promises that part three says what the apology was for. F44 has the answer: he missed his target and apologised to his crew.
+
+## Answers to round 3
+
+Every correction is applied, and no fault is disputed. The Researcher's voice wording is used in full, except one trim in line 12. Lines 1, 2, 4, 6, 8, 10 and 11 are word for word as they passed.
+
+| Line | Answer |
+|---|---|
+| 1 | Voice unchanged. The court paper is now a printed magazine page. 310 KM/H and OUR CONVERSION stay on the sign. |
+| 3 | Voice replaced. The gauge reads LEAN. The cough, the loss of pace and the misfire sound are gone. |
+| 5 | Voice replaced. Stamp: REPORTED, OPTION. |
+| 7 | Voice replaced. REPORTED, OPTION on the first sentence, HIS WORDS on the second, with the speed. |
+| 9 | Voice replaced. The magazine page from line 1, not a court paper. Sign: 130 MPH, WHEN STOPPED. Stamp: REPORTED, MAX POWER. F45 and F50 added. |
+| 12 | Opening is now "Almost ten years after the arrest". "He ends up apologising" is now "he apologises": the full wording made 246 spoken words, over the 70-second limit. "By one report" stays. |
+| Publishing | Pinned comment replaced as asked. Titles, description and hashtags unchanged. |
+| Episode title | New proposal at the top of Open doubts. The episode's main note is not mine to change. |

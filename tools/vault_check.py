@@ -92,7 +92,7 @@ def check(vault):
         for i, r in facts.items():
             if r.get("Label") not in LABELS:
                 errors.append(f"{name} {i}: label '{r.get('Label')}' is not one of {sorted(LABELS)}")
-            if r.get("Label") != "unknown" and "http" not in r.get("Sources", "") and "[[" not in r.get("Sources", ""):
+            if r.get("Label") != "unknown" and not re.search(r"http|\[\[|\bF\d+\b", r.get("Sources", "")):   # a calculation cites its input fact
                 errors.append(f"{name} {i}: no source link")
         if stage < 4:
             continue
