@@ -4,7 +4,7 @@ episode: "[[Nagata 2]]"
 ---
 # Nagata 2 Publishing
 
-Draft texts, matched to the fourth script draft of 2026-12-25.
+Draft texts, matched to the fifth script draft of 2026-12-25.
 
 **Title (recommended):** Reported: 310 km/h on His Supra's Display, 130 mph in Court
 

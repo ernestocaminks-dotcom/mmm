@@ -133,3 +133,75 @@ Fixed since round 2: both hook numbers arrive in about five seconds, the action 
 **Verdict:** PASS for the fourth draft. All Round 3 corrections are in and nothing unsupported was added. Any new wording needs a new accuracy check.
 
 Still open: F1, F3, F16, F17 and F45 rest on one [Max Power transcription](https://speedguide.net/forums/viewtopic.php?t=94772) that the team could not open. A person should open it before the script is approved.
+
+## Round 5, Retention Editor, 2026-12-25
+
+**Verdict:** PASS on retention, fifth draft. Nothing blocks. The new wording in lines 4 and 12 still needs its accuracy check.
+
+| Hook | Clarity | Escalation | Payoff | Reason to watch the next one |
+|---|---|---|---|---|
+| 8 | 8 | 8 | 8 | 8 |
+
+Times count figures as spoken words at 3.5 a second: 239 words, 68.3 seconds. Where viewers would swipe is my judgement, not a measurement. Lines 4 and 12 use wording I proposed in round 4, so I am partly judging my own rewrites.
+
+Remaining faults, worst first.
+
+| Where | Blocks? | Problem | Fix | Goes to |
+|---|---|---|---|---|
+| Line 9, 0:46.0 to 0:53.1 | No | My likeliest swipe is here, at about 0:50. "That's not necessarily his fastest" and "We found no court record" are two caveats in a row, just when I want the sentence. | If the Researcher agrees, cut the last sentence from the voice: "In court, police said they stopped him at 130, Max Power reports. That's not necessarily his fastest." Keep COURT RECORD NOT FOUND on the folder. It saves about 1.4 seconds. | Researcher |
+| Line 4 sign, 0:21.4 to 0:26.6 | No | The voice now climbs from 192 to 197, but the scoreboard has 194 already lit. A viewer who reads it still meets a number nobody explains. | If the Researcher agrees that the dispute stays fairly shown, use 197 / 200? with DISPUTED, and put 194 in the pinned comment. | Researcher, then Scriptwriter |
+
+Line by line:
+
+| Line | Starts | Swipe? |
+|---|---|---|
+| 1 | 0:00.0 | No. Two numbers that do not match, in about five seconds |
+| 2 | 0:06.9 | Small risk: hour and road come before the target. The car is already moving, so it holds |
+| 3 | 0:14.0 | No. A new problem every few seconds |
+| 4 | 0:21.4 | No. Round 4 fault fixed in the voice; the sign is noted above |
+| 5 | 0:26.6 | No |
+| 6 | 0:29.7 | No. The oddest turn in the story |
+| 7 | 0:34.3 | Small risk: eight seconds on a tape. The speed at the end earns it |
+| 8 | 0:42.3 | No |
+| 9 | 0:46.0 | Likeliest place, see above |
+| 10 | 0:53.1 | No. The fear of years in prison is paid off |
+| 11 | 0:57.7 | No. It is short |
+| 12 | 1:00.0 | No. Round 4 fault fixed: the apology belongs to the test-track run, so "What for?" is an open question |
+
+## Round 5, Researcher, accuracy, 2026-12-25
+
+**Verdict:** SEND BACK, for one word in line 12. Every other line passes. The replacement below is already cleared: if it goes in exactly as written and nothing else changes, accuracy is a PASS without another check.
+
+Read again today: the V12 Supra page (full text), Top Gear, Option, CAR (stored copy), Car Throttle and the company history (all as extracts). Not opened: the [Max Power transcription](https://speedguide.net/forums/viewtopic.php?t=94772), which refuses automated reading again.
+
+| Line | Verdict | Facts | Exact replacement or reason |
+|---|---|---|---|
+| 1 | TRUE AS WORDED | F1, F2, F3 | Unchanged. Still rests on the unopened transcription |
+| 2 | TRUE AS WORDED | F4, F7, F8, F10, F12 | Unchanged |
+| 3 | TRUE AS WORDED | F13 to F17 | Unchanged |
+| 4 | TRUE AS WORDED | F18 to F21 | CAR and Car Throttle print 197, so "another report" is right after Max Power. Option quotes him at about 330 km/h, so "he remembers more" is right. Only 197 aloud is fair because the sign shows 194 and DISPUTED, and the hook gives the display figure. DISPUTED must be up from the moment 194 is lit, or the board can look like one car's speed climbing |
+| 5 | TRUE AS WORDED | F22, F23 | Unchanged |
+| 6 | TRUE AS WORDED | F24 | Unchanged |
+| 7 | TRUE AS WORDED | F30, F31, F32 | Unchanged |
+| 8 | TRUE AS WORDED | F25, F27 | Unchanged |
+| 9 | TRUE AS WORDED | F3, F45, F50 | Unchanged. "Not necessarily his fastest" still fits line 4 |
+| 10 | TRUE AS WORDED | F34 to F37 | Unchanged |
+| 11 | TRUE AS WORDED | F40 | Unchanged. The new line 12 no longer lets the apology attach to this drive |
+| 12 | NEEDS WORDING | F41, F42, F44 | The link to the test track is supported, "that run" is not. The page lists five timed passes in a two-hour session. The apology comes after the session, for missing the record. Elsewhere in this script "run" means one pass. Voice: "Almost ten years after the arrest, he's on a test track, chasing a bigger number. By one report, that attempt ends with him apologising. What for? That's part three." Picture, sign and REPORTED stamp stay. The needle is supported: the page reports overheating |
+
+### Publishing
+
+- Pinned comment: TRUE AS WORDED. Neither change affects it.
+- Description and titles: TRUE AS WORDED. "Reported top speeds differ" should stay, now that the voice no longer says so.
+- Housekeeping: the note says the texts match the fourth draft. Update that label when line 12 is fixed.
+
+### The two optional suggestions of the Retention Editor
+
+- **Line 9, caveat on the sign only: allowed, with conditions.** The voice still credits Max Power, and "not necessarily his fastest" stays. The sign must change to WE FOUND NO COURT RECORD, because COURT RECORD NOT FOUND alone can suggest the record is lost. It must stay up long enough to read, with REPORTED, MAX POWER. If the voice keeps the sentence, the present sign is fine.
+- **Line 4, 194 off the sign: not allowed.** 194 is Top Gear's stated top speed, and the rules ask for both versions of a disputed figure. With 194 out of the voice, the sign is its only place in the video. A pinned comment does not replace it.
+
+## Round 5, Orchestrator, 2026-12-25
+
+The three rewrites were used up. The coordinator, not Ernesto, chose to make the two line changes, because they are easy to undo. Line 12 now has the Researcher's exact replacement ("attempt"), cleared in advance, so accuracy is a PASS. The Retention Editor passed the draft with "run"; the single word was not sent back. Ernesto has not approved the script.
+
+Kept as they were: line 9 with its spoken caveat, and 194 on the line 4 sign.

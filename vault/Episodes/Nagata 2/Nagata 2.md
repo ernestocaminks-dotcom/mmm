@@ -2,12 +2,12 @@
 type: "episode"
 title: "192 on the Display, 130 in Court"
 series: "Smokey Nagata"
-stage: "4 Script review"
+stage: "5 Script approval"
 owner: "Orchestrator"
 waiting_on: "Ernesto"
-next_step: "Decide on the two line changes the Retention Editor still wants"
-rejections: 4
-retention_pass:
+next_step: "Approve the script; paste the Max Power text so the hook can be checked"
+rejections: 5
+retention_pass: 2026-12-25
 accuracy_pass: 2026-12-25
 script_approved:
 quality_pass:
