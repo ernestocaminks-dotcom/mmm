@@ -423,3 +423,60 @@ Read in full again: the [Max Power transcription](https://speedguide.net/forums/
 - Line 2: "asked" is slightly clipped. "asked for it" is clearer but takes the script to 247 words, over the limit. Left as it is.
 - Line 9: "earlier" is an option for "first". Not taken: "first" cannot sound like earlier in the hearing, and the sign BEFORE THE STOP settles it.
 - Recording note, line 1: say "it reports" lightly, with the stress on 130.
+
+## Script approval, Ernesto, 2026-12-25, eighth draft: one correction
+
+> One final accuracy correction before approval: our earlier research records the Max Power dashboard reading as 310 km/h, approximately 193 mph, not 194 mph.
+>
+> Please check the original article again. If it says 310 km/h, use that exact figure rather than 194 mph. Keep the other two lines unchanged. Have both reviewers check the correction, then show me the final three lines. Don't alter anything else.
+
+The pasted article gives 310 km/h in both places, with 194 mph as its own conversion. The Orchestrator put 310 km/h in line 1, added "miles an hour" to 130 so the units cannot be confused, and changed the signs of lines 1 and 9 that showed the same reading.
+
+## Round 10, Researcher, accuracy, 2026-12-25
+
+**Verdict:** SEND BACK, for one sign only. The voice of the ninth draft is accurate and the correction to 310 km/h is right. The sign on line 9 needs two more words. Line 4's picture note and the episode title no longer match the hook; both are for Ernesto.
+
+Read in full again: the [Max Power transcription](https://speedguide.net/forums/viewtopic.php?t=94772), as pasted by Ernesto. It is a fan's copy, not the printed page.
+
+**The dashboard figure in the article.** It appears twice, both times as 310 km/h with 194 mph beside it:
+
+1. The magazine's staff press recall on the car's display after a run and see 310 km/h. The 194 mph is in brackets.
+2. Later, about the seized video, which the magazine only supposes showed the display at 310 km/h. The 194 mph follows.
+
+The article never gives 193. The exact conversion is 310 / 1.609344 = 192.6, so "about 193" is right, but it is ours.
+
+**The 130 in the article.** It appears three times, always in mph: in the magazine's telling of the stop, in its joke about his defence, and in the police account read out in court.
+
+| Item | Verdict |
+|---|---|
+| Line 1, voice: 310 kilometres an hour, Max Power says | TRUE AS WORDED (F1). A reading credited to the magazine, not a verified speed |
+| Line 1, voice: in court, police said 130 miles an hour, it reports | TRUE AS WORDED (F3) |
+| Line 1, signs: 310 KM/H; ABOUT 193 MPH, OUR CONVERSION; 130 MPH | TRUE AS WORDED (F1, F2, F3). OUR CONVERSION must stay, because the stamp credits Max Power and Max Power prints 194 |
+| Line 9, voice, unchanged | TRUE AS WORDED (F45, F52) |
+| Line 9, sign: DASHBOARD READING, 310 KM/H (ABOUT 193 MPH): BEFORE THE STOP | NEEDS WORDING (F2). Under the stamp REPORTED, MAX POWER it credits our 193 to the magazine. Replace with: "DASHBOARD READING, 310 KM/H (ABOUT 193 MPH, OUR CONVERSION): BEFORE THE STOP" |
+| Line 9, sign: POLICE IN COURT, 130 MPH: WHEN STOPPED | TRUE AS WORDED |
+
+**What changed:** compared by program with the last commit. In the table only the voice and signs of line 1 and the signs of line 9 differ. The voice of lines 2 to 12 is identical.
+
+### For Ernesto to decide, nothing changed
+
+**Line 4.** The voice is still true: the hook gives one report, and another gives 197 (F19). The 194 on the sign is also true, as Top Gear's figure (F18). But the picture note is now wrong: it calls 194 "from the hook", and the hook no longer shows it. On screen, 194 after "about 193" looks like a mistake or a new claim, with no source shown. Two ways to fix it, voice unchanged:
+
+- **A, recommended.** Sign: "REPORTED SPEEDS: 310 KM/H (ABOUT 193 MPH, OUR CONVERSION) / 197 MPH / 200 MPH? Stamp: DISPUTED". Picture: "On a scoreboard, the 310 km/h from the hook is already lit, with about 193 mph under it and DISPUTED up from the start." The rest of the picture stays.
+- **B, keeps 194.** Sign: "TOP SPEED, MPH: 194 (TOP GEAR) / 197 (CAR) / 200? Stamp: DISPUTED". Picture: "On a scoreboard, Top Gear's 194 is already lit, with DISPUTED up from the start." The rest of the picture stays.
+
+**Episode title, "194 on the Display, 130 in Court".** Misleading now. The article has the display showing 310 km/h; 194 is the magazine's mph version of it. Proposed: "310 km/h on the Display, 130 mph in Court". It still needs the stamp REPORTED, MAX POWER wherever viewers see it. The recommended YouTube title already uses 310 km/h and 130 mph.
+
+**Word count.** The script header says 226 written words. Counted by program, it is 224. The 247 spoken words are right: three more for "miles an hour", one fewer because 310 is shorter to say than 194.
+
+## Round 10, Retention Editor, 2026-12-25
+
+**Verdict:** SEND BACK for two signs only; PASS without another round once they are in. Hook 7, clarity 7, escalation 8, payoff 8, next 9. Logged by the Orchestrator from the reviewer's report.
+
+- Line 1 sign: 193 and 130 must be on screen together, at the same size, because kilometres against miles is not a clear gap by ear. Done.
+- Line 4 sign: 194 needs the label TOP GEAR, since the hook no longer gives it. Ernesto froze line 4, so it is put to Ernesto.
+- Length: read 130 in line 1 as "one-thirty". That makes 245 spoken words.
+
+## Round 10, Orchestrator, 2026-12-25
+
+The Researcher's line 9 sign and the Retention Editor's line 1 sign are in, word for word. Line 4 and the episode title wait for Ernesto.

@@ -5,8 +5,8 @@ series: "Smokey Nagata"
 stage: "5 Script approval"
 owner: "Orchestrator"
 waiting_on: "Ernesto"
-next_step: "Approve the eighth draft: lines 1, 2 and 9 rewritten to Ernesto's rules"
-rejections: 8
+next_step: "Approve the ninth draft, and say whether the line 4 sign and the title may follow the correction"
+rejections: 9
 retention_pass: 2026-12-25
 accuracy_pass: 2026-12-25
 script_approved:
