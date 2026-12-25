@@ -69,6 +69,8 @@ def fade(y,a=.08,b=.15): x=np.arange(len(y))/SR;d=len(y)/SR;return y*np.minimum(
 def engine(d,r0,r1,curve=1.,cyl=6):
     x=tt(d);r=r0+(r1-r0)*(x/d)**curve;f=r*1000/60*cyl/2*(1+.012*bp(nz(d),1,12)/.05*.1);p=2*np.pi*np.cumsum(f)/SR
     y=sum(a*np.sin(h*p+q) for h,a,q in((.5,.7,0),(1,1,.4),(1.5,.45,1),(2,.55,2),(3,.35,.7),(4,.22,1.3)));y=np.tanh(1.8*y+.25*bp(nz(d),80,900)/.1*.3);return nm(bp(y,60,3000))
+ENG=1.35   # loudness of the real engine
+real=lambda n:nm(librosa.load(H/"sound"/f"rb26_{n}.flac",sr=SR)[0])   # a real RB26, see sound/CREDITS.md
 def fx(n,d):
     x=tt(d);e=np.minimum(1,x*40)*np.minimum(1,(d-x)*14);ex=np.exp
     if n=="whoosh": return nm(bp(nz(d),250,2800)*np.sin(np.pi*x/d)**2)
@@ -171,9 +173,9 @@ def sound():
     P("know",.86,.62,"clunk",.35);P("know",.87,.32,"low",1.0)
     P("name",.9,.24,"riser",1.82);P("name",2.75,.55,"boom",1.0);P("name",3.85,.42,"shutter",.95);P("name",4.75,.48,"clunk",.3);P("name",4.2,.22,"bell",1.4)
     P("gtr",.1,.25,"paper",.35);P("gtr",2.0,.18,"whoosh",.6);P("gtr",3.34,.50,"thud",.25)
-    P("supra",.05,.46,"cloth",.6);P("supra",.95,.30,"click",.12);put(at("supra",.95),fade(engine(1.25,1.0,3.6,.45)*np.exp(-tt(1.25)*.7),.03,.3),.36)
+    P("supra",.05,.46,"cloth",.6);P("supra",.95,.30,"click",.12);put(at("supra",.90),fade(real("rev"),.06,.5),ENG*1.05)
     P("map",.05,.30,"whoosh",1.4);P("map",1.38,.32,"thud",.2);P("court",0,.42,"thud",.35);P("court",.02,.24,"low",1.0)
-    P("teaser",1.85,.36,"clunk",.25);put(at("teaser",1.88),fade(engine(T-at("teaser",1.88),.9,1.1),.1,.2),.16)
+    P("teaser",1.85,.36,"clunk",.25);put(at("teaser",1.80),fade(real("pull")[:int((T-at("teaser",1.80))*SR)],.08,.25),ENG*.6)
     def rms(x): b=x[:len(x)//2400*2400].reshape(-1,2400);q=np.sqrt((b**2).mean(1));return np.sqrt((q[q>q.max()*.06]**2).mean())
     m=music();s=s[:N];R=rms(v);env=np.convolve(np.abs(v),np.ones(4800)/4800,"same");duck=1-.45*np.clip(env/(.6*R),0,1)    # music and effects step back a little under every word
     m*=.24*R/rms(m);s*=.30*R/rms(s);cap=.55*np.abs(v).max();s=cap*np.tanh(s/cap);m*=duck;s*=1-.35*(1-duck)/.45
