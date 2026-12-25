@@ -171,7 +171,7 @@ def sound():
     P("double",.45,.42,"card",.16);P("double",1.42,.42,"whoosh",.7)
     for q in(2.3,2.75,3.2): P("double",q,.22,"ratchet",.15)
     P("know",.86,.62,"clunk",.35);P("know",.87,.32,"low",1.0)
-    P("name",.9,.24,"riser",1.82);P("name",2.75,.55,"boom",1.0);P("name",3.85,.42,"shutter",.95);P("name",4.75,.48,"clunk",.3);P("name",4.2,.22,"bell",1.4)
+    P("name",.9,.24,"riser",1.82);P("name",2.75,.38,"boom",1.0);P("name",3.85,.42,"shutter",.95);P("name",4.75,.48,"clunk",.3);P("name",4.2,.22,"bell",1.4)
     P("gtr",.1,.25,"paper",.35);P("gtr",2.0,.18,"whoosh",.6);P("gtr",3.34,.50,"thud",.25)
     P("supra",.05,.46,"cloth",.6);P("supra",.95,.30,"click",.12);put(at("supra",.90),fade(real("rev"),.06,.5),ENG*1.05)
     P("map",.05,.30,"whoosh",1.4);P("map",1.38,.32,"thud",.2);P("court",0,.42,"thud",.35);P("court",.02,.24,"low",1.0)
