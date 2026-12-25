@@ -261,6 +261,6 @@ def run(out="/home/user/bl/silbon"):
     for f in range(0, n, int(E("STEP", 1))):
         p = f"{od}/{name}/{f:04d}.jpg"
         if os.path.exists(p): continue
-        s.frame_set(f + 1); s.render.filepath = p[:-4] + ".tmp.jpg"; bpy.ops.render.render(write_still=True); os.replace(p[:-4] + ".tmp.jpg", p)
+        t_ = __import__('time').time(); s.frame_set(f + 1); s.render.filepath = p[:-4] + ".tmp.jpg"; bpy.ops.render.render(write_still=True); os.replace(p[:-4] + ".tmp.jpg", p); 'TIME' in os.environ and print('T', f, round(__import__('time').time() - t_, 1), flush=True)
     print("DONE", name)
 if __name__ == "__main__": run()

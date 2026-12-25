@@ -6,7 +6,7 @@ av = sys.argv; FRM = av[1] if len(av) > 1 else "/home/user/bl/silbon"; OUT = av[
 LEN = dict(hook=4.2, cab=4.4, far=2.6, stall=3.6, trunks=5.4, bone=3.2, reveal=3.8, scream=1.15, key=2.8, chase=4.6, grab=2.6, monster=4.9, wake=2.6, bark=2.7, pour=1.9, burn=4.4, land=3.3, quiet=6.7)
 start(FRM, LEN); [play(s) for s in LEN]; TOT = now(); g = SEG
 def cap(s, a, b, txt, y, z): CAP.append((g[s] + a, g[s] + b, txt, y, z))
-cap("hook", .10, 2.05, "LOUD WHISTLE?|*HE'S FAR.*", 440, 122); cap("hook", 2.15, 4.2, "QUIET WHISTLE?|*HE'S BEHIND YOU.*", 440, 104)
+cap("hook", .10, 2.05, "LOUD WHISTLE?|*HE'S FAR.*", 440, 112); cap("hook", 2.15, 4.2, "QUIET WHISTLE?|*HE'S BEHIND YOU.*", 440, 104)
 cap("far", .35, 2.6, "LOUD. *SAFE.*", 1470, 128); cap("trunks", .45, 2.3, "QUIETER...", 1450, 112); cap("trunks", 2.75, 5.4, "*QUIETER...*", 1450, 100)
 cap("quiet", 1.0, 2.75, "LOUD. *SAFE.*", 1370, 128); cap("quiet", 3.55, 5.85, "CAN YOU|*STILL HEAR HIM?*", 1380, 112)
 # the whistle: (shot, second, loudness on the meter 0..7, gain, closeness)

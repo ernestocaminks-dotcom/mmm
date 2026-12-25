@@ -243,7 +243,7 @@ class Nico(Pin):
     def pose(s, *a, sq=1., **k): super().pose(*a, sq=.74 * sq, **k)
     def face(s, open=0, wide=0, smile=0, small=0, brow=(0, 0), look=(0, 0), blink=0, eye=1., lid=.12, cap=None):
         """brow: (height, angry + / worried -)"""
-        H = s.H; [put(o, ZERO) for o in s.off + s.ew + s.ep + s.eg]; J = s.f.put(H, open, wide, smile, small); s.tup.put(H @ S(1 + .2 * wide - .35 * small, 1, 1)); s.ton.put(J); s.hs.put(H); s.cap.put(cap or H)
+        H = s.H; [put(o, ZERO) for o in s.off + s.ew + s.ep + s.eg]; J = s.f.put(H, open, wide, smile, small); th = ss(.12, .30, open); s.tup.put(H @ T((0, .03 * (1 - th), .012 * (1 - th))) @ S(1 + .2 * wide - .35 * small, 1, 1) if th > .01 else ZERO); s.ton.put(J); s.hs.put(H); s.cap.put(cap or H)
         for i, sx in enumerate((1, -1)):
             E = H @ T((sx * .092, -.183, .315)); e = .077 * (1 + .16 * (eye - 1)); put(s.ew[i], E @ S(e * 1.02, e, e * (1 + .22 * (eye - 1)) * 1.08)); lx, lz = look[0] * .55, look[1] * .45; D = E @ R('Z', lx) @ R('X', -lz)
             put(s.ir[i], D @ T((0, -e * .80, 0)) @ S(.036 / (eye ** .5), .021, .038 / (eye ** .5))); put(s.ep[i], D @ T((0, -e * .955, 0)) @ S(.020 / eye, .010, .022 / eye)); put(s.eg[i], D @ T((.014, -e * 1.05, .017)) @ S(.0085))
