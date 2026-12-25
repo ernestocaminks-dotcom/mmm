@@ -20,6 +20,8 @@ November 1998: Japanese tuner Kazuhiko "Smokey" Nagata takes a gold Supra onto t
 
 Part 2 of 3. Reported top speeds differ, and much of the arrest is Nagata's own account. Scenes are animated reconstructions, not archive footage.
 
+Engine sound: "Nissan Skyline GT-R R34 V-Spec - Raw Sound 4K" by Matteo Torrisi Officina Del Pilota (https://www.youtube.com/watch?v=GWgYGT9IM4E), CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), trimmed, stretched and mixed.
+
 #SmokeyNagata #Supra #JDM #TopSecret #CarHistory
 
 **Pinned comment:**

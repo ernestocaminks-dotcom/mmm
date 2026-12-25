@@ -551,3 +551,75 @@ Asked for by Ernesto before merging. No spoken word, sign, stamp or picture chan
 Also changed: the series research. Removed from the script note, still in git: the unused hooks and the answers to Ernesto. The YouTube title is now the episode title Ernesto chose.
 
 **Independent check, Researcher, 2026-12-25.** All seven files read against the locked script. Title, description and pinned comment: true as worded, sentence by sentence, against the fact table. Eleven must-fix and eight optional points in the notes, all applied in the Researcher's words. With those in, accuracy is a PASS. The web sources were not opened again.
+
+## Quality check 1, Quality Controller, 2026-12-25
+
+**Verdict:** SEND BACK, for two picture faults in line 12 (1:01 to 1:09). Voice, captions, signs, stamps, texts and file pass. Nobody has listened to the film: a person has to.
+
+Checked: `nagata_part2.mp4`, 61,670,150 bytes, against the locked script. The maker's notes were read only after this pass.
+
+### Must fix
+
+| # | Time | Fault | Fix | Who |
+|---|---|---|---|---|
+| 1 | 1:02.0 to 1:05.1 and 1:07.8 to 1:09.3 | The 2008 car is shown uncovered and black, in full daylight on the ring and again on the end card. The page cited for F41, F42 and F44 calls that car gold: [Option report on the company site](https://topsecret-jpn.com/projects-archive/ts8012v-supra/), 「金色の戦闘機」; [Motor Fan](https://motor-fan.jp/article/1278836/) carries the same report. The picture states a false detail. The locked script asks only for a V12-shaped shadow under a cover | Make the 2008 car gold in all three shots, with a body that is not the 1998 one, or never uncover it: covered in the first shot, no readable car on the ring, a backlit outline with no visible paint on the end card. No black bodywork | Producer. Researcher adds a fact row for the colour |
+| 2 | 1:05.1 to 1:07.8 | The temperature needle climbs over the British motorway of line 3: same night road, gantries, barrier and frosted bushes behind the gauge. The voice says "that attempt", the 2008 one, which the report puts on the Italian ring at 6 in the morning. The picture places it on the A1(M) | Render the shot again with the ring road and its fields in dawn light behind the gauge, or with nothing readable behind it. Keep the REPORTED stamp as it is | Producer |
+
+### Optional
+
+| # | Time | Point | Fix | Who |
+|---|---|---|---|---|
+| 3 | 0:45.0 to 0:46.6 | Captions sit on Nagata's chin in the cell. Eyes and mouth stay clear | Frame him higher at the start of the pull-back | Producer |
+| 4 | 1:01.0 to 1:02.4 | Thin slivers of the car poke through the cover | Lift the cover off the body slightly | Producer |
+| 5 | 0:57.2 to 0:58.6 | Large blank calendar pages hide the car and the calendar. The final 28 is clear only from 0:58.6 | Smaller pages, falling to the side | Producer |
+| 6 | 0:53.2 to 0:54.6 | WE FOUND NO COURT RECORD is up for 1.4 s, and shares the first 0.5 s with the four-line sign | Take the other sign down as the folder opens | Producer |
+| 7 | 0:08 to 0:21 | The engine is close under the voice: voice about 2 to 5 dB above everything else, against 7 to 13 dB in the other lines. An estimate, from matching the voice takes to the mix. Recognition still got every word | Lower the engine 2 to 3 dB under the voice if a listener finds it hard | Producer, after someone listens |
+
+### Signs and stamps, line by line
+
+Read at 10 frames a second around every cut. Spelling matches the locked script in all twelve lines, and no caption covers a sign. Stamps fade in within about 0.3 s of their shot, as the claim starts.
+
+| Line | On screen | Result |
+|---|---|---|
+| 1 | REPORTED, MAX POWER from the first frame to 0:07.9. SUPRA DASHBOARD READING: 310 KM/H, ABOUT 193 MPH, OUR CONVERSION from 0:00.3. POLICE IN COURT: 130 MPH from 0:05.6, all together to 0:07.9. 193 and 130 have the same height, 57 pixels, one above the other | Pass |
+| 2 | Road sign NOVEMBER 1998, A1(M), about 0:09.0 to 0:10.1. TARGET: 200 MPH, by 0:10.6 to 0:11.9. HIS WORDS 0:12.1 to 0:14.8. REPORTED, MAX POWER 0:15.0 to 0:16.9 | Pass |
+| 3 | LEAN on the gauge. REPORTED, TOP GEAR 0:17.1 to 0:21.3. REPORTED, MAX POWER 0:21.5 to 0:23.7. No run numbers | Pass |
+| 4 | REPORTED TOP SPEEDS, MPH, 194 TOP GEAR from 0:23.8, DISPUTED from 0:23.9 to 0:28.6, 197 CAR as the voice says it, 200? dark throughout | Pass |
+| 5 | REPORTED, OPTION AND MAX POWER 0:29.0 to 0:33.0, THREE POLICE CARS from 0:29.7 | Pass |
+| 6 | HIS WORDS 0:33.2 to 0:37.1 | Pass |
+| 7 | REPORTED, OPTION 0:37.3 to 0:41.9. HIS WORDS 0:42.1 to 0:44.7, 300+ KM/H = 186+ MPH from 0:42.9 | Pass |
+| 8 | HIS WORDS 0:45.0 to 0:48.0, HOW MANY YEARS? 0:46.6 to 0:48.0 | Pass |
+| 9 | REPORTED, MAX POWER 0:48.3 to 0:53.6. DASHBOARD READING, 310 KM/H (ABOUT 193 MPH, OUR CONVERSION): BEFORE THE STOP from 0:49.0. POLICE IN COURT, 130 MPH: WHEN STOPPED from 0:50.1. WE FOUND NO COURT RECORD 0:53.2 to 0:54.6 | Pass, see 6 |
+| 10 | £155 + £35 = £190, 0:55.0 to 0:56.5. The money drawn is nine 20s and ten 1s, which is 190. 28-DAY DRIVING BAN 0:57.0 to 0:58.7 | Pass |
+| 11 | "I know it's morally wrong, but it is what it is." TOP GEAR, 2020, 0:59.4 to 1:00.8, word for word as on the page. HIS WORDS 0:58.9 to 1:00.8 | Pass |
+| 12 | 2008, 1:01.1 to 1:02.6. REPORTED 1:05.2 to 1:07.6. WHAT FOR? from 1:07.8, PART 3 from 1:08.3 | Signs pass, picture fails: 1 and 2 |
+
+### Limits for the Producer
+
+- The finger in line 1 has no sleeve, smear or face that ties it to Nagata.
+- Nagata is alone in court. No officer testifies, and no picture explains the gap.
+- The stop shows three cars closing in, under the stamp naming both magazines. No hard shoulder, hazard lights or speed is shown. The mirror shot is the locked one.
+- No paper or speed is on the tape itself. Nobody reacts.
+- Nagata's face, hair and smear match part 1, grey hair in 2020. The gold Supra and the courtroom angle match part 1. He sits on the right of the car, as in a Japanese one.
+- No mirrored or false text, black film or frozen frames found. No logos or number plates seen.
+
+### Speech, sound, file
+
+- **Speech:** faster-whisper medium.en on the final mix returned all 12 lines, 224 written words, with no word missing or added. With digits blocked it wrote "one-thirty" in lines 1 and 9, "three hundred and ten kilometers an hour", "one ninety-seven", "one hundred eighty-six miles an hour" and "one hundred and ninety pounds".
+- **Captions:** the captions file is the script word for word, compared by program. The burned-in captions match too, except "What for?", which is on the sign instead.
+- **Sound:** -14.2 LUFS, true peak -1.4 dB, range 2.4 LU. Full silence 0:53.5 to 0:54.6, on purpose, on the folder. The last word ends about 1:08.8, then a quiet tail near -36 dB to the end.
+- **File:** 1080x1920, 30 frames a second, 69.3 s, 2,079 frames, H.264 High, AAC 48 kHz mono, 61.7 MB. Pass.
+
+### Accuracy
+
+- Opened again: Top Gear, Option, CAR (stored copy), company history, and the Option report on 2008. They support the 194, 197, £155 and £35, £190, 28 days, three police cars, tape, video format, 300+ km/h, policewoman, cell, years in prison, quote and apology as the film gives them.
+- Title, description and pinned comment in `upload.md` match [[Nagata 2 Publishing]] word for word. The only addition is the engine credit, the same as for part 1 with "stretched" added. The Orchestrator should add it to the publishing note. Description and pinned comment still need Ernesto's yes.
+
+### Not checked
+
+- Nobody heard it. A person must listen for "read" said as "red" in line 1, the light "it reports", "Nagata", the engine against the voice from 0:08 to 0:21, and the last line.
+- The Max Power page refuses automated reading, so 310, 130, the taping and the order of events rest on the research note.
+- The engine recording's YouTube page could not be opened: the page reader's limit was reached twice. Its title and licence were not confirmed today.
+- Sources and licences of the music and other effects. The film on a real phone.
+
+After fixes 1 and 2, only 1:01 to the end needs a new check, plus loudness and file.

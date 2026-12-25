@@ -66,6 +66,7 @@ Checked 2026-12-25. “Lines” are the lines of the locked script that cite the
 | F52 | The 310 km/h reading came before the last attempt, on which he was stopped at 130 mph | unverified | [Max Power transcription](https://speedguide.net/forums/viewtopic.php?t=94772). This is the order of its story, by people waiting at a bridge | “It says the dashboard reading came first.” Never without the magazine | 9 |
 | F53 | The bonnet lifted at about 190 mph that night | unverified | [Top Gear](https://www.topgear.com/car-news/modified/meet-man-who-attempted-200mph-a-british-motorway), his words: “at 190-odd”. [Max Power transcription](https://speedguide.net/forums/viewtopic.php?t=94772) mentions 190 only for an earlier incident, before a car show, so it does not support this | Do not use | none |
 | F54 | He pleaded guilty | unverified | [Max Power transcription](https://speedguide.net/forums/viewtopic.php?t=94772). The charge is not named | Not in the voice | none |
+| F55 | The V12 Supra that ran at Nardò in 2008 was gold | unverified | [Option report on the company site](https://topsecret-jpn.com/projects-archive/ts8012v-supra/): 金色の戦闘機. One report, found in quality check 1 | Picture only, line 12: draw it gold or keep it covered | none |
 
 ### How far the voice can go on 310 km/h against 130 mph
 

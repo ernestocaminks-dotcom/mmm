@@ -2,11 +2,11 @@
 type: "episode"
 title: "310 km/h on the Display, 130 mph in Court"
 series: "Smokey Nagata"
-stage: "6 Production"
+stage: "7 Quality check"
 owner: "Producer"
 waiting_on: "Producer"
-next_step: "Animate from the locked script, in the Nagata thread; then the quality check and Ernesto's yes"
-rejections: 9
+next_step: "Fix two pictures in line 12, then check the changed shots again"
+rejections: 10
 retention_pass: 2026-12-25
 accuracy_pass: 2026-12-25
 script_approved: 2026-12-25
