@@ -64,6 +64,17 @@ static Hair parted(const char* col, const char* dark, const char* hi, double bac
   h.line = {{-175, 60}, {-130, 54}, {-104, 40}, {-90, 24}, {-78, 14}, {-70, -20 - back}, {-52, -52 - back}, {-34, -66 - back, 1}, {0, -56 - back}, {34, -52 - back}, {58, -40 - back}, {70, -14}, {78, 14}, {90, 24}, {104, 40}, {130, 54}, {175, 60}};
   h.strands = {{{-34, -100, 0}, {-34, -82, 0}, {-34, -68, 0}}, {{-10, -104, 0}, {6, -84, 0}, {28, -62, 0}}, {{20, -100, 0}, {40, -78, 0}, {56, -52, 0}}, {{-84, -20, 0}, {-88, 4, 0}, {-90, 18, 0}}, {{84, -20, 0}, {88, 4, 0}, {90, 18, 0}}}; return h;
 }
+/** Policewoman of part 2: a plain dark bowler with a pale band. No badge, no chequers. */
+static void bowler(Canvas& c, double yaw, double pitch) {
+  const Rgba ink(INK), navy("#20283f"); const double x = clamp(yaw, -1.2, 1.2) * 14, y = -58 + pitch * 24;
+  piece(c, [&] { curve(c, {{x * 0.4 - 78, y - 2, 1}, {x * 0.4 - 80, y - 46}, {x * 0.4 - 44, y - 74}, {x * 0.4, y - 80}, {x * 0.4 + 44, y - 74}, {x * 0.4 + 80, y - 46}, {x * 0.4 + 78, y - 2, 1}, {x * 0.4, y + 10}}); }, navy, ink, 5, 8);
+  piece(c, [&] { curve(c, {{x * 0.4 - 79, y - 26, 1}, {x * 0.4, y - 15}, {x * 0.4 + 79, y - 26, 1}, {x * 0.4 + 78, y - 6, 1}, {x * 0.4, y + 6}, {x * 0.4 - 78, y - 6, 1}}); }, Rgba("#dfe5ee"), ink, 2.5, 3.5);
+  piece(c, [&] { curve(c, {{x * 0.6 - 108, y - 6, 1}, {x * 0.6 - 60, y + 9}, {x * 0.6, y + 14}, {x * 0.6 + 60, y + 9}, {x * 0.6 + 108, y - 6, 1}, {x * 0.6 + 92, y + 12}, {x * 0.6, y + 28}, {x * 0.6 - 92, y + 12}}); }, Rgba("#161c30"), ink, 4, 6);
+}
+/** Nagata today: the same mark on the cheek, and the lines that came with the years. */
+static void years(Canvas& c, double yaw, double pitch) {
+  oil(c, yaw, pitch); for (int s : {-1, 1}) { vec3 p = onHead(s * 31, 16, yaw, pitch), q = onHead(s * 52, 2, yaw, pitch); if (p.z > 12) line(c, {{p.x - 13, p.y}, {p.x, p.y + 5}, {p.x + 13, p.y}}, rgba(Rgba("#a8683f"), 0.75), 3); if (q.z > 12) for (int k : {-1, 1}) line(c, {{q.x, q.y + k * 2}, {q.x + s * 11, q.y + k * 7}}, rgba(Rgba("#a8683f"), 0.75), 2.6); }
+}
 //---ROWS---
     auto nagata = [&](const char* name, double hair, const char* col, void (*fit)(Canvas&, const Body&, double)) { Cast c; c.name = name; c.body = {.wt = 54, .wm = 60, .wb = 62, .h = 182, .col = col}; c.hair = nagataHair(hair); c.legs = 240; c.outfit = fit; c.extra = oil; c.skin = "#f6c79a"; c.nose = "#e59a6c"; c.noseW = 12; c.noseH = 9; c.ears = true; c.eyeX = 30; c.cut = {{{2.2, 90}, {2.6, 90}, {1.0, 38}, {1.2, 12}, {0.6, -8}}}; return c; };
     { Cast c = nagata("nagata_farm", 0.55, "#5f7d3c", farmJacket); c.body.wt = 50; c.body.wm = 57; c.legs = 226; add(c); }
@@ -77,3 +88,5 @@ static Hair parted(const char* col, const char* dark, const char* hi, double bac
     { Cast c; c.name = "senior_a"; c.body = {.wt = 60, .wm = 64, .wb = 66, .h = 204, .col = "#2c3650"}; c.hair = parted("#8f94a6", "#5b6076", "#c3c8d6", 12); c.legs = 258; c.h = 1.04; c.outfit = suitNavy; c.extra = [](Canvas& k, double y, double p) { hidden(k, y); }; c.skin = "#d9a987"; c.nose = "#b9805e"; c.noseW = 13; c.noseH = 13; c.ears = true; add(c); }
     { Cast c; c.name = "senior_b"; c.body = {.wt = 66, .wm = 86, .wb = 88, .h = 196, .cr = 0.64, .ch = 0.18, .col = "#4d3b30"}; c.hair = parted("#2d2a33", "#16141c", "#55526a", 0); c.legs = 216; c.h = 0.95; c.outfit = suitBrown; c.extra = [](Canvas& k, double y, double p) { hidden(k, y); }; c.skin = "#e0b08c"; c.nose = "#c08862"; c.noseW = 18; c.noseH = 12; c.ears = true; add(c); }
     { Cast c; c.name = "dealer"; c.body = {.wt = 60, .wm = 72, .wb = 76, .h = 190, .col = "#eef2f8"}; c.hair = parted("#3a3038", "#1c171d", "#665866", 6); c.legs = 236; c.outfit = shirtTie; c.glasses.on = true; c.skin = "#f1bd92"; c.nose = "#dd9068"; c.noseW = 17; c.noseH = 13; c.ears = true; c.eyeX = 32; add(c); }
+    { Cast c = nagata("nagata_2020", 0.8, "#23242e", raceJacket); c.hair.col = "#6f717e"; c.hair.dark = "#3b3c48"; c.hair.hi = "#b9bcc8"; c.body.wm = 68; c.body.wb = 70; c.extra = years; add(c); }
+    { Cast c; c.name = "wpc"; c.body = {.wt = 50, .wm = 60, .wb = 66, .h = 184, .col = "#d6e52c"}; c.hair = bob(); c.hair.col = "#8a5a34"; c.hair.dark = "#5a361e"; c.hair.hi = "#b98250"; c.browTop = -33; c.legs = 226; c.outfit = policeVest; c.extra = bowler; c.skin = "#f6cdb0"; c.nose = "#e2957a"; c.noseW = 11; c.noseH = 9; add(c); }

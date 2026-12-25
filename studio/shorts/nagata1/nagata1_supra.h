@@ -1,10 +1,11 @@
 // The gold Supra: a fourth-generation shape drawn from general proportions (long nose, round cabin, hoop wing, round lamps). No badge, no plate text.
 #pragma once
 #include "nagata1_props.h"
-struct Supra { N node = group(); std::vector<N> wheels, front; Mat lamp = uniqueMat("#fff3d2", {.emit = 0.1, .local = true}), lens = uniqueMat("#1d2233", {.rough = 0.3, .emit = 0, .local = true, .env = 0.12}), tail = uniqueMat("#d8201c", {.emit = 0.25, .local = true});
+struct Supra { N node = group(), hood; std::vector<N> wheels, front; Mat lamp = uniqueMat("#fff3d2", {.emit = 0.1, .local = true}), lens = uniqueMat("#1d2233", {.rough = 0.3, .emit = 0, .local = true, .env = 0.12}), tail = uniqueMat("#d8201c", {.emit = 0.25, .local = true});
   void headlights(double k) { lamp->s.emit = 0.1 + 3.0 * k; lens->s.emit = 0.25 * k; } void roll(double m) { for (auto& w : wheels) w->rot = euler(0, 0, -m / 0.33); } };
 inline double curveAt(const std::vector<vec2>& k, double x) { if (x <= k.front().x) return k.front().y; for (size_t i = 1; i < k.size(); i++) if (x <= k[i].x) { vec2 a = k[i ? i - 1 : 0], b = k[i], p = i > 1 ? k[i - 2] : a, n = i + 1 < k.size() ? k[i + 1] : b; double h = b.x - a.x, t = (x - a.x) / h, m0 = i > 1 ? (b.y - p.y) / (b.x - p.x) : (b.y - a.y) / h, m1 = i + 1 < k.size() ? (n.y - a.y) / (n.x - a.x) : (b.y - a.y) / h, t2 = t * t, t3 = t2 * t; return (2 * t3 - 3 * t2 + 1) * a.y + (t3 - 2 * t2 + t) * h * m0 + (-2 * t3 + 3 * t2) * b.y + (t3 - t2) * h * m1; } return k.back().y; }
-inline std::shared_ptr<Supra> supra(const std::string& col = "#cc9530") {
+/** hood: the bonnet is a panel of its own, hinged at the windscreen (part 2: it starts to lift). */
+inline std::shared_ptr<Supra> supra(const std::string& col = "#cc9530", bool hood = false) {
   auto s = std::make_shared<Supra>();
   Mat body = L(col, 0, 0.26, 0.24), glass = L("#1a2036", 0, 0.12, 0.5), black = L("#15161f", 0, 0.5, 0.08), dark = L("#0e0f16"), chrome = L("#e8ebf2", 0, 0.2, 0.5), rim = L("#c08a2c", 0, 0.28, 0.3), tyre = L("#1b1c25"), seam = L("#5a3f12"), amber = L("#ff9a2e", 0.3);
   using C2 = std::vector<vec2>;
@@ -32,6 +33,11 @@ inline std::shared_ptr<Supra> supra(const std::string& col = "#cc9530") {
   // lamps: a long dark drop with three round lamps, the biggest outside
   lay(B, 1.68, 2.20, {{1.68, 0.615}, {1.74, 0.555}, {1.90, 0.485}, {2.05, 0.445}, {2.16, 0.45}, {2.20, 0.52}}, {{1.68, 0.615}, {1.74, 0.660}, {1.90, 0.690}, {2.05, 0.690}, {2.16, 0.65}, {2.20, 0.52}}, 0.005, dark, 1); lay(B, 1.715, 2.18, {{1.715, 0.612}, {1.77, 0.565}, {1.91, 0.503}, {2.05, 0.465}, {2.14, 0.47}, {2.18, 0.53}}, {{1.715, 0.612}, {1.77, 0.645}, {1.91, 0.673}, {2.05, 0.672}, {2.14, 0.63}, {2.18, 0.53}}, 0.010, s->lens, 1);
   for (int q : {-1, 1}) { const double at[3][3] = {{1.905, 0.608, 0.066}, {2.025, 0.578, 0.060}, {2.118, 0.538, 0.044}}; for (auto& p : at) { vec3 c = B(p[0], q * p[1], 0.004), n = B(p[0], q * p[1], 0.06) - c; double yaw = std::atan2(-n.z, n.x + 0.05); N h = group(); h->add(mesh(sphereGeo(p[2] * 0.86, 20, 14), s->lamp)); h->add(mesh(torusGeo(p[2] * 0.93, p[2] * 0.13, 8, 28), chrome, {0, 0, 0}, euler(0, PI / 2, 0))); h->pos = c; h->rot = euler(0, yaw * 0.55, 0.45); g->add(h); } }
+  if (hood) {  // hinge line at x = 0.98; the panel is the body's own skin, a finger's breadth above it, with an edge that shows its thickness
+    const vec3 H{0.98, B(0.98, 0).y, 0}; auto lim = [](double x) { return curveAt({{0.98, 0.43}, {1.10, 0.455}, {1.6, 0.425}, {1.95, 0.36}, {2.10, 0.27}, {2.16, 0.20}}, x); }; auto F = [=](double u, double v, double off) { double x = lerp(0.98, 2.16, u); return B(x, lerp(-1, 1, v) * lim(x), off) - H; }; N h = group();
+    h->add(mesh(gridGeo(60, 40, [=](double u, double v) { return F(u, v, 0.013); }, true), body)); h->add(mesh(gridGeo(40, 30, [=](double u, double v) { return F(u, v, 0.001); }, false), dark));
+    std::vector<std::vector<vec3>> e; for (int i = 0; i <= 90; i++) { double q = i / 90.0 * 3, u = q < 1 ? q : q < 2 ? 1 : 3 - q, v = q < 1 ? 0 : q < 2 ? q - 1 : 1; e.push_back({F(u, v, 0.013), F(u, v, 0.001)}); } h->add(mesh(loftGeo(e, false, 30), surf(col, {.rough = 0.26, .side = Side::Double, .local = true, .env = 0.24}))); lay(B, 1.0, 2.13, {{1.0, -0.42}, {1.6, -0.41}, {1.95, -0.34}, {2.13, -0.2}}, {{1.0, 0.42}, {1.6, 0.41}, {1.95, 0.34}, {2.13, 0.2}}, 0.003, dark, 0, 30, 30);
+    s->hood = group({bake(h)}); s->hood->pos = H; s->hood->dynamic = true; s->node->add(s->hood); }
   // mouth, side ducts, lip
   { Shape m({{-0.50, 0.265}, {0.50, 0.265}, {0.44, 0.425}, {-0.44, 0.425}}); g->add(mesh(extrudeGeo(m, {.depth = 0.012, .bevel = 0.004}), dark, {2.286, 0, 0}, euler(0, PI / 2, 0))); for (double y : {0.305, 0.345, 0.385}) g->add(box({0.012, 0.009, 0.90 - (y - 0.265) * 0.6}, {2.301, y, 0}, L("#3c4050"))); }
   lay(B, 2.00, 2.255, {{2.00, 0.865}, {2.05, 0.825}, {2.22, 0.815}, {2.255, 0.83}}, {{2.00, 0.865}, {2.05, 0.915}, {2.22, 0.925}, {2.255, 0.915}}, 0.006, dark, 1, 24, 6); lay(B, 1.93, 2.13, {{1.93, 0.765}, {1.97, 0.752}, {2.10, 0.752}, {2.13, 0.765}}, {{1.93, 0.765}, {1.97, 0.782}, {2.10, 0.782}, {2.13, 0.765}}, 0.006, amber, 1, 16, 4);
