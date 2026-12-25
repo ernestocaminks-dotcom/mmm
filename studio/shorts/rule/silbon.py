@@ -10,11 +10,11 @@ def snore(b, d, t, pop=None):
     put(b, d.H @ T((.02, -.20 - r * .7, -.01)) @ S(r) if pop is None or t < pop else ZERO)
 # 1 ---- the night, the truck, and somebody a head taller than the palms --------------------
 def hook():
-    night(); llano(); ff = Fireflies(); tr = Truck(cone=False); n = Nico(); d = Pulga(); bb = bubble(); s = Silbon(); fill(HOT, 420, (-3, -9, 3.5), (0, 0, 1), 3); du = Dust(26, "#7A6A58", .30, 1.8, .55, 1.6, .15, seed=3)
+    night(moon=(13.5, 62, 15.5), moon_r=9.5); llano(palms=((-4.6, 9, 6.5), (7.6, 12, 7.2), (-7.5, 20, 6.), (10, 7, 6.4), (-11, 32, 7.), (14, 30, 6.4))); ff = Fireflies(); tr = Truck(cone=False); n = Nico(); d = Pulga(); bb = bubble(); s = Silbon(); fill(HOT, 420, (-3, -9, 3.5), (0, 0, 1), 3); du = Dust(26, "#7A6A58", .30, 1.8, .55, 1.6, .15, seed=3)
     def pose(t):
         y = 5.6 - 1.55 * t; bo = .018 * sin(23 * t) + .012 * sin(37 * t); B = T((.05 * sin(1.1 * t), y, bo)) @ R('X', .006 * sin(19 * t)) @ R('Y', .010 * sin(13 * t)); tr.put(B @ S(K), spin=t * 5, steer=.04 * sin(3 * t))
         drive(n, B, head=(.12 * sin(2 * t), 0, .05 * sin(6 * t))); n.face(smile=.5, look=(.2 * sin(2 * t), 0), lid=.2); d.pose(DASH(B), curl=1, blink=1); snore(bb, d, t); ff.put(t)
-        stalk(s, T((.8 - .25 * t, 27 - .9 * t, 0)) @ R('Z', .10), 1.2 + t * 1.55, whistle=True, eye=1.15, lid=.3)
+        stalk(s, T((4.75 - .12 * t, 23.5 - .75 * t, .3)) @ R('Z', -.12), 1.2 + t * 1.55, whistle=True, eye=1.15, lid=.3)
         du.put(t + 2, lambda i, j: (i * .235, (j.x * .5 + (.8 if i % 2 else -.8), 5.6 - 1.55 * (i * .235 - 2) + 2.6, .15), (j.x * .3, .8, .3)))
         c = ss(0, 4.2, t); cam((lerp(-1.5, -.9, c), lerp(-6.9, -8.6, c), lerp(1.05, 1.35, c)), (.15, 3, lerp(3.2, 2.95, c)), lerp(31, 34, c), .02 * sin(1.3 * t))
     return 4.2, pose
@@ -106,7 +106,7 @@ def key():
 # 10 --- chase ------------------------------------------------------------------------------
 def chase():
     pl = [(sx * r_, y, h) for i, y in enumerate(range(-44, 40, 7)) for sx, r_, h in (((1, 5.0 + i % 3, 6.5 + i % 2), (-1, 4.8 + (i + 1) % 3, 6.2 + (i + 1) % 2)))]
-    night(moon=(3, 80, 20), moon_r=12); llano(x0=-10, x1=10, y0=-56, y1=36, palms=pl); tr = Truck(cone=False, lamp=500.); n = Nico(); d = Pulga(); bb = bubble(); s = Silbon(); du = Dust(60, "#8A7660", .34, 1.1, .8, 1.7, .4, seed=6); lt = fill(HOT, 60, (-3, -8, 4), (0, 0, 1.5), 3); l2 = fill(HOT, 190, (2.2, .5, 1.2), (0, 6, 4.2), 1.); v = 9.5; f0 = [(o, o.matrix_world.copy()) for o in (lt, l2)]
+    night(moon=(3, 80, 20), moon_r=12); llano(x0=-10, x1=10, y0=-56, y1=36, palms=pl); tr = Truck(cone=False, lamp=500.); n = Nico(); d = Pulga(); bb = bubble(); s = Silbon(); du = Dust(60, "#8A7660", .34, 1.1, .8, 1.7, .4, seed=6); lt = fill(HOT, 170, (-3, -8, 4), (0, 0, 1.5), 3); l2 = fill(HOT, 190, (2.2, .5, 1.2), (0, 6, 4.2), 1.); v = 9.5; f0 = [(o, o.matrix_world.copy()) for o in (lt, l2)]
     def pose(t):
         y = 8 - v * t; w = .55 * sin(1.9 * t + .4); B = T((w, y, .035 * abs(sin(17 * t)) + .05 * abs(sin(6.1 * t)) ** 4)) @ R('Z', -.10 * cos(1.9 * t + .4)) @ R('Y', .05 * cos(1.9 * t + .4)) @ R('X', .02 * sin(13 * t)); tr.put(B @ S(K), spin=v * t * 2.4, steer=.25 * cos(1.9 * t + .4))
         for o, M in f0: put(o, T((0, y, 0)) @ M)
@@ -153,14 +153,14 @@ class Bones:
 def hold(tr, n, B):
     return [B @ V((sx * .98 * K, 1.55 * K, .72 * K)) for sx in (1, -1)]
 def monster():
-    night(moon=(0, 46, 25), moon_r=11, sun=(0, -.7, -.65), fogd=.012); llano(palms=((-7, 8, 6.5), (7.5, 10, 7.), (-11, 18, 6.), (11, 20, 7.)), fence=False, y0=-4); tr = Truck(chili=True); n = Nico(); d = Pulga(); bb = bubble(); s = Silbon(); bn = Bones(); fill(HOT, 420, (-3.5, -9, 1.0), (0, -1, 6), 2.); fill("#FF5A2A", 300, (4, -6, .6), (0, 0, 6), 1.5); fill(ICE, 500, (5, 6, 9), (0, 0, 6), 2.); du = Dust(26, "#5C7C7E", .30, 2.2, 1., 2., .3, seed=5); T0 = .85
+    night(moon=(0, 46, 25), moon_r=11, sun=(0, -.7, -.65), fogd=.012); llano(palms=((-7, 8, 6.5), (7.5, 10, 7.), (-11, 18, 6.), (11, 20, 7.)), fence=False, y0=-4); tr = Truck(chili=True, cone=False); n = Nico(); d = Pulga(); bb = bubble(); s = Silbon(); bn = Bones(); fill(HOT, 620, (-4.5, -7, 5.0), (0, -1, 6.4), 2.); fill("#FF5A2A", 300, (4, -6, .6), (0, 0, 6), 1.5); fill(ICE, 500, (5, 6, 9), (0, 0, 6), 2.); du = Dust(26, "#5C7C7E", .30, 2.2, 1., 2., .3, seed=5); T0 = .85
     def pose(t):
         rs = ss(T0 + .3, 3.4, t); br = .05 * sin(5 * t); rg = ss(3.55, 3.75, t); B = T((.05 * sin(3 * t), -2.9, 2.0 + .45 * rs + .06 * sin(2.3 * t))) @ R('Y', .12 * sin(2.1 * t)) @ R('X', .34 + .05 * sin(3.3 * t)); tr.put(B @ S(K), spin=20 * t * (t < 1.4) + 28); hs = hold(tr, n, B)
-        z = 3.75 + .15 * rs; hd = V((.25 * sin(1.4 * t) * (1 - rs), -.95, z + 3.0 + .25 * rs)); hr = R('Z', .15 * sin(1.4 * t)) @ R('Y', .25 * sin(1.8 * t) * (1 - rg)) @ R('X', lerp(.42, -.25, ss(1.2, 2.6, t) * (1 - ss(3.2, 3.6, t))) + .12)
+        z = 3.75 + .15 * rs; hd = V((.25 * sin(1.4 * t) * (1 - rs), -.95, z + 3.0 + .25 * rs)); hr = R('Z', .15 * sin(1.4 * t)) @ R('Y', .25 * sin(1.8 * t) * (1 - rg)) @ R('X', lerp(.40, .14, ss(1.2, 2.2, t)) - .10 * rg)
         loc(s, S(1), (0, .2, z), (0, 0, z + 2. + br * .5), hd, hr, hs, ((.75, 0, 0), (-.75, 0, 0)), open=.30 + .5 * ss(1.2, 1.6, t) * (1 - ss(2.9, 3.2, t)) + 1.15 * rg + .08 * sin(31 * t) * rg, smile=1., wide=.6 + .4 * rg, eye=1.15 + .5 * rg + .3 * ss(1.4, 1.8, t), lid=.28 - .2 * rs, look=(0, -.5), curl=(.6, .6), elbow=((1, .5, .3), (-1, .5, .3)))
         e2 = [(2.9 + .15 * sin(2 * t), -1.4, lerp(4, 7.6, rs) + .2 * sin(3 * t)), (-2.9 - .15 * sin(2 * t), -1.4, lerp(4, 7.7, rs) + .2 * sin(3 * t + 1))]; bn.put(t, s, e2, T0)
         drive(n, B, head=(-1.3 * ss(.3, .5, t), -.2, .06 * sin(26 * t))); n.face(open=.6 + .4 * rg, wide=.4, brow=(1.2, -1.2), look=(-.7, .5), eye=1.5, lid=0); d.pose(DASH(B), curl=1, blink=1); snore(bb, d, t)
-        du.put(t, lambda i, q: (T0 + i * .08, (q.x * .8, 1. + q.y * .3, .5 + i * .2), (2.5 * cos(i * 1.7), 2.5 * sin(i * 1.7), 1.2))); c = ss(0, 5., t); q = shake(t, 3.55, .16, 2.2); cam(V((lerp(-2.6, 1.6, c), lerp(-10.2, -9.4, c), lerp(1.0, 1.5, c))) + q, V((0, 0, lerp(4.3, 5.2, ss(.5, 3, t)))) + q, 26, .05 * sin(t))
+        du.put(t, lambda i, q: (T0 + i * .08, (q.x * .8, 1. + q.y * .3, .5 + i * .2), (2.5 * cos(i * 1.7), 2.5 * sin(i * 1.7), 1.2))); c = ss(0, 5., t); pu = ss(3.45, 4.0, t); q = shake(t, 3.55, .16, 2.2); cam(V((lerp(-2.6, 1.3, c), lerp(-9.8, -8.6, c) + .6 * pu, lerp(1.2, 2.4, c) + .8 * pu)) + q, V((0, 0, lerp(4.3, 5.3, ss(.5, 3, t)) + .55 * pu)) + q, 26 + 4 * pu, .05 * sin(t))
     return 4.9, pose
 # 13 --- the only one who slept through it --------------------------------------------------
 def wake():
@@ -195,15 +195,15 @@ def pour():
             st = B @ S(K) @ V((x, y, .95 + z * .6)); ed = B @ S(K) @ V((x * .55, 2.42, 1.20 + z * .5)); u = (t - t0 * .85) / .42
             if u < 0: M = T(st)
             elif u < 1: M = T(st.lerp(ed, u * u))
-            else: v = (u - 1) * .42; k = cl(v / .22); M = T(ed.lerp(mo, k) + V((x * .15 * (1 - k), 0, .10 * sin(pi * k)))) if v < .24 else None
+            else: v = (u - 1) * .42; k = cl(v / .22); M = T(ed.lerp(mo, k) + V((x * .45 * (1 - k), 0, .10 * sin(pi * k)))) if v < .24 else None
             o.put(M @ R('Z', an) @ R('X', 1.4 + w * max(0, t - t0)) @ S(1.35) if M else ZERO)
-        cam((5.2, -3.3, 5.7), (0, -.35, 6.2), 38, .06)
+        cam((5.2, -3.3, 5.7), (0, -.50, 6.2), 45, .06)
     return 1.9, pose
 # 16 --- hot ------------------------------------------------------------------------------------
 def burn():
     night(moon=(4, 46, 24), moon_r=10, sun=(-.1, -.7, -.65), fogd=.012); llano(palms=((-7, 8, 6.5), (7.5, 10, 7.)), fence=False, y0=-3); s = Silbon(); bn = Bones(); fill(HOT, 240, (-3, -7, 4.5), (0, 0, 6), 1.5); fill(ICE, 420, (4, 6, 9), (0, 0, 6), 2.); fl = light('POINT', "#FF6A1A", 0., .4); fire = Dust(110, "#FF5A00", .8, .5, .34, 2.0, 2., 1., seed=2, emit=1.5); core = Dust(60, "#FFC21A", .9, .30, .26, 1.6, 2., 1., seed=3, emit=2.2); st = Dust(30, "#D8E4E4", .6, .8, .22, 2., .8, 2., seed=7); F, X = 2.05, 3.55
-    r = random.Random(3); fly_ = [(V((r.gauss(0, 1), r.gauss(-.6, 1), r.uniform(.2, 1.3))).normalized() * r.uniform(5, 12), r.uniform(-9, 9), r.uniform(-9, 9)) for _ in range(len(bn.o))]; fz = {}
-    ex = Dust(80, "#FF6A08", .85, .6, .75, 2.0, .5, 3., seed=9, emit=1.6); eb = Dust(40, "#4A4A50", .55, 1.5, 1.3, 2.2, .8, 2.5, seed=10); hatv = V((.5, -.8, 7.5))
+    r = random.Random(3); fly_ = [(V((r.gauss(0, 1), r.gauss(-.6, 1), r.uniform(.2, 1.3))).normalized() * r.uniform(5, 12), r.uniform(-9, 9), r.uniform(-9, 9)) for _ in range(len(bn.o))]; fz = {}; flame(fire, '#FF4A00', '#FFB31A', 1.25); flame(core, '#FF9A10', '#FFF0A0', 1.6)
+    ex = Dust(80, "#FF6A08", .85, .6, .75, 2.0, .5, 3., seed=9, emit=1.6); eb = Dust(40, "#4A4A50", .55, 1.5, 1.3, 2.2, .8, 2.5, seed=10); flame(ex, '#FF3A00', '#FFB020', 1.25); hatv = V((.5, -.8, 7.5))
     def pose(t):
         gu = ss(.45, .6, t) * (1 - ss(.75, .9, t)); red = ss(.75, 1.9, t); tr_ = sin(64 * t) * .035 * red; f = ss(F, F + .10, t) * (1 - ss(X - .1, X, t)); ld = ss(1.75, 2.0, t) * (1 - f); chew = sin(15 * t) * (t < .5); al = t < X
         hd = V((tr_, -.95 + .15 * ld, 6.75 + .12 * gu + .12 * ld)); hr = R('Y', .05 * tr_ * 20) @ R('X', .05 + .25 * ld - .42 * f)
@@ -231,7 +231,7 @@ def land():
         hat.hide(); u = t - Hh; hz = 1.86 * K + .32; fall = max(0, -u) * 2.0; hat.hat.put(B @ T((.25 * sin(3 * u) * (u < 0), .30, hz + fall + .05 * abs(spring(u, 3, 6)))) @ R('Y', .25 * cos(3 * u) * (u < 0) + .06 * spring(u, 3, 5)) @ R('Z', 1.5 * u * (u < 0)) @ S(1.08))
         for o, x, y, t0, w, a in bs:
             zz = 4.9 * (t0 * t0 - t * t) + 5 * (t0 - t) if t < t0 else .25 * abs(sin(pi * cl((t - t0) / .3))) * (t < t0 + .3); on = abs(x) < 1.1 and -1.6 < y < 3; x_ = x + (1.6 * (1 if x > 0 else -1) if on else 0); k = ss(t0, t0 + .3, t); put(o, T((x_, y, .06 + zz)) @ R('Z', a) @ R('X', pi / 2 + w * (t0 + .3 - t) * (1 - k)) @ S(.9, .9, .55))
-        du.put(t, lambda i, q: (L + (i % 4) * .02, (q.x * .6, .6 + q.y * .9, .15), (q.x * 3.4 + (2 if q.x > 0 else -2), q.y * 2.4, .5))); q = shake(t, L, .13, 4); c = ss(.6, 3.2, t); cam(V((lerp(-1.6, -.9, c), lerp(-6.6, -4.7, c), lerp(1.4, 1.75, c))) + q, V((0, .5, lerp(1.9, 1.95, c))) + q, 32, -.02)
+        du.put(t, lambda i, q: (L + (i % 4) * .02, (q.x * .6, .6 + q.y * .9, .15), (q.x * 3.4 + (2 if q.x > 0 else -2), q.y * 2.4, .5))); q = shake(t, L, .13, 4); c = ss(.6, 3.2, t); cam(V((lerp(-1.6, -.9, c), lerp(-6.6, -3.9, c), lerp(1.4, 1.95, c))) + q, V((0, .5, lerp(1.9, 2.05, c))) + q, 32, -.02)
     return 3.3, pose
 # 18 --- are you still hearing it? ---------------------------------------------------------------------
 def quiet():
