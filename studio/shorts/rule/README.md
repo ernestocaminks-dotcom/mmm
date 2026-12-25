@@ -22,3 +22,8 @@ Stylised 3D folklore horror, 60 to 70 seconds, no narrator. **One creature, one 
 | `silbon_post.py` | cut, titles, whistle meter, all sound and music |
 
 **Learned:** view transform must be `Standard`, the others turn fire pink. Fog is in the materials, so it costs nothing. No light cones when the lamps point at the lens. Captions between y 350 and 1500, the rest is under YouTube's buttons. Mix with one gain for the whole film: automatic loudness would lift the quiet whistle and kill the idea.
+
+## Learned from the channel's own numbers (2026-12-25, a narrated 41 s Short, 7,241 views in 23 h)
+- 80% stayed to watch, 94.6% average viewed, but only 4 subscribers: people enjoyed it and had no reason to come back. So every film ends on about 2 s of the next creature and its rule (`nextone`).
+- The biggest loss was seconds 5 to 10, while the scene was being set. So the way to the danger is cut tight (`CUT` in `silbon_post.py`).
+- Next film: Kuchisake-onna, the masked woman. "Am I pretty?" Neither yes nor no is safe.

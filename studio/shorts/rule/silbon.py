@@ -247,7 +247,35 @@ def quiet():
         for o, _ in s2.hair.p: put(o, ZERO)
         c = ss(0, 6., t); q = shake(t, E + .1, .05, 5); cam((lerp(-.30, -.17, c) + q.x, lerp(-2.75, -2.1, c) - .85 * out(E, E + .14, t), 1.98 + q.z), (lerp(.02, -.02, c), .4, lerp(1.86, 1.90, c)), 32, .012 * sin(2 * t))
     return 6.7, pose
-SHOTS = dict(hook=hook, cab=cab, far=far, stall=stall, trunks=trunks, bone=bone, reveal=reveal, scream=scream, key=key, chase=chase, grab=grab, monster=monster, roar=lambda: monster(True), wake=wake, bark=bark, pour=pour, burn=burn, land=land, quiet=quiet)
+# 20 ---- two seconds of the next rule: the woman with the mask (Kuchisake-onna, Japan) ----------
+def ona_face(p):
+    q = p.mir(); d = join(.14, ball(p.at(0, .05, .14), .27, .29, .31), rod(p, (0, -.06, -.02), (0, -.12, -.22), .185, .085)); d = join(.05, d, ball(q.at(.13, -.19, -.03), .07, .06, .05)); d = join(.05, d, rod(p, (0, -.24, .08), (0, -.285, -.02), .022, .034))
+    d = cut(.07, d, ball(q.at(.115, -.29, .10), .075, .07, .05)); return join(.08, d, rod(p, (0, .05, -.2), (0, .08, -.62), .085, .10))
+def ona_mask(p):
+    f = join(.14, ball(p.at(0, .05, .14), .27, .29, .31), rod(p, (0, -.06, -.02), (0, -.12, -.22), .185, .085), rod(p, (0, -.24, .06), (0, -.285, -.02), .03, .05)); pl = .007 * np.sin(p.z * 95); sh = np.abs(f - .028 - pl) - .009
+    return cut(.01, np.maximum(np.maximum(sh, p.y + .02), np.maximum(p.z - .035 + .25 * p.x ** 2, -.335 - p.z)), ball(p.at(0, 2, 0), .01))
+def ona_hair(p):
+    a = np.arctan2(p.x, -p.y + .06); cap = ball(p.at(0, .08, .17), .335, .345, .335); fall = np.maximum(np.sqrt((p.x / 1.05) ** 2 + (p.y - .13) ** 2) - .30 - .05 * sm(.1, -1.1, p.z), np.maximum(p.z - .2, -1.15 - p.z)); d = join(.08, cap, fall); d = d + .009 * np.sin(a * 46 + 2 * np.sin(p.z * 5)) + .006 * np.sin(a * 23 + 1)
+    w = .150 + .035 * np.sin(p.z * 6) + .10 * sm(.25, .42, -p.z + .0) ; part = np.maximum(np.abs(p.x + .012) - w * sm(.44, .24, p.z), p.y - .02); return cut(.035, d, np.maximum(part, -(p.y + 1.)))
+def ona_coat(p):
+    q = p.mir(); d = join(.22, rod(q, (0, .10, -.72), (.42, .12, -.86), .17, .16), ball(p.at(0, .10, -1.35), .50, .32, .75)); c = np.maximum(np.abs(np.sqrt((p.x / 1.1) ** 2 + (p.y - .06) ** 2) - .20 - .22 * (p.z + .62)) - .018, np.abs(p.z + .52) - .15); c = cut(.02, c, np.maximum(np.abs(p.x) - .06 - .5 * np.maximum(0, p.z + .62), p.y)); return join(.03, d, c)
+def blade_(p): return np.maximum(np.maximum(np.abs(p.y) - .008, np.abs(p.x - .012) - .030 * (1 - sm(.15, .62, p.z)) - .003), np.maximum(-p.z - .02, p.z - .62)) * .7
+def handle_(p): return join(.03, rod(p, (0, 0, 0), (-.02, 0, -.13), .017), ring(P(p.x + .055, p.z + .22, p.y), .062, .017))
+def nextone():
+    night(moon=None, fogd=.05, fogc="#3A1420", top="#0A0610", amb=.5, stars=False, power=.25); fill("#FF3A2A", 170, (2.6, 2.4, 2.8), (0, 0, 1.4), 1.2); fill("#CFE4FF", 62, (-1.5, -2.6, 2.9), (0, 0, 1.5), .8); fill("#FF5A3A", 60, (-2.8, 1.6, 1.4), (0, 0, 1.2), 1.)
+    sk = skin("#E9DDD2", "#D3BDB4", .45, 5., .06, .25, .1); hr = mat("#07070B", .28, coat=.7); H = [add(cm(ona_face, (-.4, -.45, -.75), (.4, .45, .55), .0125), sk), add(cm(ona_mask, (-.4, -.45, -.45), (.4, .1, .15), .007), mat("#F4F6F8", .75)), add(cm(ona_hair, (-.5, -.45, -1.2), (.5, .6, .6), .0125), hr)]; co = add(cm(ona_coat, (-.8, -.5, -2.0), (.8, .6, -.3), .02), skin("#A8121C", "#6E0A16", .6, 4., .2, .1))
+    ey = [add(sphere(32), mat("#F7F4EE", .12, coat=1.)) for _ in "12"]; pu = [add(sphere(24), mat("#0A0508", .1, coat=1.)) for _ in "12"]; ld = [add(sphere(32), sk) for _ in "12"]; st = mat("#DDE4EA", .16, metal=1.); bl = [Prop([(cm(blade_, (-.08, -.03, -.05), (.1, .03, .66), .005), st, S(1)), (cm(handle_, (-.16, -.05, -.32), (.06, .05, .05), .006), mat("#1A1A20", .3, coat=.6), S(1))]) for _ in "12"]; hd = add(cm(sil_palm, (-.25, -.15, -.15), (.25, .15, .45), .0125), sk); W = V((0, 0, 1.55)); slv = add(capsule(.115, .62, 24), skin("#A8121C", "#6E0A16", .6, 4., .2, .1)); rd = mat("#B00012", .35, coat=.4); st_ = []
+    for i in range(41):      # her smile soaks through the mask, from the middle to the ears
+        x = -.205 + i * .41 / 40; z = -.165 + 2.3 * x * x; ys = np.linspace(-.45, .0, 900); f = ona_mask(P(np.full(900, x), ys, np.full(900, z))); k = int(np.argmax(f < 0)); st_.append((add(sphere(12), rd), V((x, ys[k], z)), abs(x) / .205))
+    def pose(t):
+        tl = .24 * ss(.25, 1.35, t); br = .008 * sin(3 * t); M = T(W + V((0, 0, br))) @ T((0, .1, -.5)) @ R('Y', tl) @ T((0, -.1, .5)) @ R('X', .06); [put(o, M) for o in H]; put(co, T(W + V((0, 0, br * .5)))); wd = ss(1.35, 1.5, t); lo = .62 - .62 * ss(.35, .8, t)
+        for i, sx in enumerate((-1, 1)):
+            e = M @ T((sx * .112, -.200, .098)); put(ey[i], e @ S(.058 + .008 * wd)); put(pu[i], e @ T((-.012 * sin(tl), -.047 - .007 * wd, 0)) @ S(.027 - .009 * wd, .014, .027 - .009 * wd)); put(ld[i], e @ T((0, .004, .012 + .020 * wd)) @ R('X', -.95 + .5 * lo - .25 * wd) @ S(.064 + .006 * wd, .064 + .006 * wd, .030))
+        for o, p, k in st_: g_ = ss(1.15 + .45 * k, 1.35 + .45 * k, t); put(o, M @ T(p) @ S(.012, .006, (.017 - .007 * k) * (1 + .3 * sin(k * 40))) @ S(g_) if g_ > .01 else ZERO)
+        up = out(.85, 1.25, t); op = .30 * ss(1.0, 1.2, t) * (1 - ss(1.62, 1.68, t)); C = T((.43, -.40, lerp(.35, 1.10, up))) @ R('Y', -.16) @ R('Z', .15); bl[0].put(C @ R('Y', op)); bl[1].put(C @ T((0, .012, 0)) @ S(-1, 1, 1) @ R('Y', op)); put(hd, C @ T((.02, .05, -.36)) @ S(.62)); h_ = (C @ V((.03, .06, -.42))); e_ = V((.58, .12, .62 + .1 * up)); put(slv, T(h_) @ (e_ - h_).to_track_quat('Z', 'Y').to_matrix().to_4x4())
+        c = ss(0, 2.4, t); cam((lerp(-.12, .0, c), lerp(-2.45, -1.80, c), 1.56), (lerp(.04, .06, c), 0, lerp(1.50, 1.54, c)), 32, -.03 + .03 * c)
+    return 2.4, pose
+SHOTS = dict(hook=hook, cab=cab, far=far, stall=stall, trunks=trunks, bone=bone, reveal=reveal, scream=scream, key=key, chase=chase, grab=grab, monster=monster, roar=lambda: monster(True), wake=wake, bark=bark, pour=pour, burn=burn, land=land, quiet=quiet, nextone=nextone)
 def run(out="/home/user/bl/silbon"):
     mode, name = sys.argv[1:3]; dur, pose = SHOTS[name](); s = bpy.context.scene; E = os.environ.get
     ts = [float(x) for x in sys.argv[3].split(",")] if mode == "still" else None; n = round(dur * 24)

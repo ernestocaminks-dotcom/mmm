@@ -5,13 +5,14 @@ Título: `If his whistle gets QUIET, run 😨`
 ```
 Loud whistle? He's far. Quiet whistle? He's behind you.
 El Silbón, a real legend from the plains of Venezuela and Colombia.
-What legend did your family scare you with?
+New monster, new rule, every episode. Subscribe so you know the rule before you meet it.
 
 #shorts #horror #folklore #elsilbon #animation
 ```
 Comentario fijado:
 ```
-Be honest: at what second did you stop hearing him? 👀
+At what second did you stop hearing him? 👀
+Next rule: a woman in a mask asks "am I pretty?" Yes or no? Subscribe before you answer. 😷✂️
 ```
 
 **TikTok**

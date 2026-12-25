@@ -3,12 +3,15 @@ SND=1 only the sound, STILL=3,8 only those pictures. All sound is made here, not
 import sys, os, pathlib; HH = pathlib.Path(__file__).resolve().parent; sys.path.insert(0, str(HH.parent / "who"))
 import edit; from edit import *
 av = sys.argv; FRM = av[1] if len(av) > 1 else "/home/user/bl/silbon"; OUT = av[2] if len(av) > 2 else str(ST / "out/rule/whistler.mp4")
-LEN = dict(hook=4.2, cab=4.4, far=2.6, stall=3.6, trunks=5.4, bone=3.2, reveal=3.8, scream=1.15, key=2.8, chase=4.6, grab=2.6, monster=3.5, roar=1.4, wake=2.6, bark=2.7, pour=1.9, burn=4.4, land=3.3, quiet=6.7)
-start(FRM, LEN); [play(s) for s in LEN]; TOT = now(); g = SEG
+LEN = dict(hook=4.2, cab=4.4, far=2.6, stall=3.6, trunks=5.4, bone=3.2, reveal=3.8, scream=1.15, key=2.8, chase=4.6, grab=2.6, monster=3.5, roar=1.4, wake=2.6, bark=2.7, pour=1.9, burn=4.4, land=3.3, quiet=6.7, nextone=2.4)
+start(FRM, LEN); 
+CUT = dict(cab=(0, 91), far=(0, 55), stall=(8, None))      # the way to the danger, tightened: real numbers from the channel show viewers leave while the scene is being set
+[play(s, *CUT.get(s, ())) for s in LEN]; TOT = now(); g = SEG
 def cap(s, a, b, txt, y, z): CAP.append((g[s] + a, g[s] + b, txt, y, z))
 cap("hook", .10, 2.05, "LOUD WHISTLE?|*HE'S FAR.*", 440, 112); cap("hook", 2.15, 4.2, "QUIET WHISTLE?|*HE'S BEHIND YOU.*", 440, 104)
 cap("far", .35, 2.6, "LOUD. *SAFE.*", 1470, 128); cap("trunks", .45, 2.3, "QUIETER...", 1450, 112); cap("trunks", 2.75, 5.4, "*QUIETER...*", 1450, 100)
 cap("quiet", 1.0, 2.75, "LOUD. *SAFE.*", 1370, 128); cap("quiet", 3.55, 5.85, "CAN YOU|*STILL HEAR HIM?*", 1380, 112)
+cap("nextone", .10, 1.28, '"AM I|PRETTY?"', 440, 128); cap("nextone", 1.34, 2.36, "NEXT RULE:|*DON'T ANSWER.*", 440, 104)
 # the whistle: (shot, second, loudness on the meter 0..7, gain, closeness)
 WH = [("hook", .10, 7, 1., 0), ("hook", 2.15, 1, .10, .8), ("cab", 1.25, 7, 1., 0), ("far", .15, 7, 1., 0), ("stall", 1.35, 5, .50, .2), ("trunks", .30, 3, .24, .4), ("trunks", 2.70, 2, .13, .7), ("bone", .95, 1, .075, .9), ("reveal", .45, 1, .055, 1.), ("quiet", .75, 7, 1., 0), ("quiet", 2.95, 3, .26, .5), ("quiet", 4.55, 1, .06, 1.)]
 NOTE = .27; PH = 7 * NOTE
@@ -143,9 +146,11 @@ def sound(x):
     # the last road
     at("quiet", 0, nm(bp(joropo(.85, 168, 3, False), 350, 3800)), .32, True); at("quiet", 0, motor(6.0, 1.5, 1.55) * np.interp(tt(6.0), [0, 4.2, 5.2, 6], [1, .8, .15, .0]), .13); at("quiet", .8, nico(.18, 300, 420, 14, OO), .22); at("quiet", 1.5, nm(bp(nz(.5), 500, 3500)) * np.sin(np.pi * tt(.5) / .5) ** 2, .14); at("quiet", 3.2, drone(2.7, 32, 1, 12), .16, True); at("quiet", 3.9, heart(1.5, 80), .40, True)
     at("quiet", 4.35, fx("pop", .1), .22); at("quiet", 6.04, sting(.66, 63), 1.35); at("quiet", 6.05, roar(.64, 92, 70, 9), 1.15); f_("quiet", 6.05, "boom", .64, 1.1); at("quiet", 6.15, nico(.5, 520, 720, 15), .3)
+    # the next one: a music box, a pair of scissors
+    [at("nextone", .12 + i * .27, nm(sum(np.sin(TAU * hz(m) * h * tt(1.2)) * np.exp(-tt(1.2) * (3 + 2 * h)) / h for h in (1, 2.76, 5.4))), .30) for i, m in enumerate((81, 82, 77, 76))]; at("nextone", 0, drone(2.4, 30, 1, 21), .30, True); at("nextone", .85, slide(.35, 2400, 5200), .10); at("nextone", 1.34, sting(1.0, 64), .55); at("nextone", 1.40, cluster(.95, 78, 8, 3, 22), .14, True); [at("nextone", 1.64, clack(2600, .16, 9), .75), at("nextone", 1.62, nm(bp(nz(.09), 4000, 14000)) * np.exp(-tt(.09) * 30), .45)]
 def close(s, wav):
     """one gain for the whole film, so quiet stays quiet, then a limiter"""
-    n = s.n; y = s.s[:n] + s.m[:n] * .85; q = int((g["quiet"] + 5.55) * SR); q2 = int((g["quiet"] + 6.03) * SR); y[q:q2] *= .12; raw = VO / "raw_w.wav"; os.makedirs(VO, exist_ok=True); y = np.tanh(y * .8) / .8; e = int(.012 * SR); y[-e:] *= np.linspace(1, 0, e); sf.write(raw, y / np.abs(y).max() * .7, SR, subtype="FLOAT")
+    n = s.n; y = s.s[:n] + s.m[:n] * .85; q = int((g["quiet"] + 5.55) * SR); q2 = int((g["quiet"] + 6.03) * SR); y[q:q2] *= .12; raw = VO / "raw_w.wav"; os.makedirs(VO, exist_ok=True); y = np.tanh(y * .8) / .8; e = int(.012 * SR); a0 = int(g['nextone'] * SR); y[a0:a0 + e] *= np.linspace(.3, 1, e); y[-e:] *= np.linspace(1, 0, e); sf.write(raw, y / np.abs(y).max() * .7, SR, subtype="FLOAT")
     def lufs(p): r = subprocess.run(["ffmpeg", "-i", str(p), "-af", "ebur128=peak=true", "-f", "null", "-"], capture_output=True, text=True).stderr; k = r[r.rindex("Summary"):]; return float(k.split("I:")[1].split()[0]), k
     v = 0.
     for _ in range(5):
