@@ -1,0 +1,170 @@
+diff -ruN a/engine/src/kit/people.cpp b/engine/src/kit/people.cpp
+--- a/engine/src/kit/people.cpp	2026-12-24 14:20:19.977957663 +0000
++++ b/engine/src/kit/people.cpp	2026-12-24 14:27:22.099268777 +0000
+@@ -244,7 +244,7 @@
+   void update(Node& node, double t, World& w) {
+     if (wheelNode) for (int i = 0; i < 2; i++) act.wheel[i] = ring.c + wheelNode->rot * vec3{std::cos(rad(held[i])) * ring.r, std::sin(rad(held[i])) * ring.r, 0};   // the hands go round with the wheel
+     if (!ready) prepare(node); if (fit.on) { s = lerp(fit.stand, fit.seat, smoothstep(fit.t0, fit.t1, t)); placeCard(); }
+-    auto now = act.at(t); inSeat = o.seated ? 1 : now.seat; if (o.seated || inSeat > 0.6) now.f.ceiling = std::max(ceiling, -roof / s); const bool lapOn = lap[0] && (o.seated || inSeat > 0.985); now.f.lap = lapOn; if (!o.seated && lap[0]) { lap[0]->visible = lap[1]->visible = lapOn; now.f.belt = false; } if (o.seated && now.f.slam > 0) now.at.x -= 0.05 * now.f.slam;   // the seat gives way
++    auto now = act.at(t); inSeat = o.seated ? 1 : now.seat; if (o.seated || inSeat > 0.6) now.f.ceiling = std::max(ceiling, -roof / s); const bool lapOn = lap[0] && (o.seated || inSeat > 0.985); now.f.lap = lapOn; if (o.chair) { now.f.lap = true; now.f.belt = false; } if (!o.seated && lap[0]) { lap[0]->visible = lap[1]->visible = lapOn; now.f.belt = false; } if (o.seated && now.f.slam > 0) now.at.x -= 0.05 * now.f.slam;   // the seat gives way
+     double air = 0; if (stunt.tHit < 1e8) { if (stunt.how == "hat" || hatOn) now.f.hat = t < stunt.tHit + 0.045; const vec3 r = w.cam.rot * vec3{1, 0, 0}; air = blast(now, t, normalize({r.x, 0, r.z}), dot(stunt.dir, r) < 0 ? -1 : 1); now.at.y += air; }
+     card->local = flat; vec3 was = node.pos; node.pos = now.at;
+     const Camera& cam = w.cam; mat4 world = node.world; vec3 shift = world.dir(now.at - was); { vec3 p = world.position() + shift; world.m[12] = p.x; world.m[13] = p.y; world.m[14] = p.z; }
+diff -ruN a/engine/src/kit/people.h b/engine/src/kit/people.h
+--- a/engine/src/kit/people.h	2026-12-24 14:20:19.978065964 +0000
++++ b/engine/src/kit/people.h	2026-12-24 14:27:22.099491652 +0000
+@@ -31,7 +31,7 @@
+ };
+ struct ActorOpt {
+   vec3 at; double base = 0, turn = 0.75;     // resting heading (radians, 0 = facing +z) and how much it swings to face the camera
+-  double h = 1; bool seated = false; double armsFront = 0; bool groundShadow = true, receive = true, cast = false; double density = 3; double fps = 30;
++  double h = 1; bool seated = false; double armsFront = 0; bool groundShadow = true, receive = true, cast = false; double density = 3; double fps = 30; bool chair = false;  /* chair: seated without car belt, the scene draws the legs */
+   bool shoulders = true;
+ };
+ struct Actor {
+diff -ruN a/engine/src/kit/people_cast.cpp b/engine/src/kit/people_cast.cpp
+--- a/engine/src/kit/people_cast.cpp	2026-12-24 14:20:19.978174030 +0000
++++ b/engine/src/kit/people_cast.cpp	2026-12-24 17:15:11.731171324 +0000
+@@ -112,14 +112,60 @@
+   }
+ }
+ 
++// Own characters for this film. apply_cast.py puts them into a COPY of the engine's people_cast.cpp.
++/** Black racing jacket, gold stripes, red tee. */
++static void raceJacket(Canvas& c, const Body& b, double yaw) {
++  const Rgba seam("#101018"), gold("#f0b429"), ink(INK); const double h = b.h, x = front(yaw), end = h * 0.9;
++  weave(c, b, seam, Rgba("#4a4a5c"), 7); trousers(c, end, "#4b5a86");
++  for (int s : {-1, 1}) { penStroke(c, {{x * 0.6 + s * 40, -8}, {x * 0.5 + s * 44, h * 0.45}, {x * 0.5 + s * 48, end}}, gold, 11, 0.9); }
++  c.fillStyle(gold); c.fillRect(-150, end - 13, 300, 10);
++  piece(c, [&] { poly(c, {{x - 25, -20}, {x + 25, -20}, {x + 2, 56}, {x - 2, 56}}); }, Rgba("#d8382a"), ink, 1, 1);
++  line(c, {{x, 54}, {x * 0.9, end}}, gold, 4);
++  for (int s : {-1, 1}) { Pts f{{x + s * 22, -20, 1}, {x + s * 42, -16, 1}, {x + s * 38, 18}, {x + s * 3, 58, 1}, {x + s * 13, 22}}; piece(c, [&] { curve(c, f); }, Rgba("#34344a"), ink, 1.1, 2.6); }
++}
++/** Dark uniform under a yellow high-visibility vest. */
++static void policeVest(Canvas& c, const Body& b, double yaw) {
++  const Rgba ink(INK), silver("#e9eef2"); const double h = b.h, x = front(yaw), end = h * 0.9; trousers(c, end, "#1d2438");
++  piece(c, [&] { poly(c, {{x - 26, -20}, {x + 26, -20}, {x + 2, 60}, {x - 2, 60}}); }, Rgba("#f4f6fa"), ink, 1, 1); piece(c, [&] { poly(c, {{x - 7, 2}, {x + 7, 2}, {x + 9, 48}, {x, 58}, {x - 9, 48}}); }, Rgba("#1d2438"), ink, 1, 1);
++  for (double y : {0.5, 0.72}) { c.fillStyle(silver); c.fillRect(-150, h * y, 300, 15); line(c, {{-90, h * y}, {90, h * y}}, Rgba("#8f9a2a"), 2, false); line(c, {{-90, h * y + 15}, {90, h * y + 15}}, Rgba("#8f9a2a"), 2, false); }
++  line(c, {{x, 60}, {x, end}}, ink, 3); piece(c, [&] { c.beginPath(); c.roundRect(x + 22, 38, 26, 15, 3); }, Rgba("#1d2438"), ink, 1, 1.4);
++}
++/** White robe, purple sash, gold trim. */
++static void royalRobe(Canvas& c, const Body& b, double yaw) {
++  const Rgba gold("#f0b429"), ink(INK); const double h = b.h, x = front(yaw); weave(c, b, Rgba("#4b2a7c"), Rgba("#a57be0"), 9);
++  piece(c, [&] { poly(c, {{x - 30, -20}, {x + 30, -20}, {x + 14, h}, {x - 14, h}}); }, Rgba("#f8f2e4"), ink, 1.2, 1.6);
++  for (int s : {-1, 1}) penStroke(c, {{x + s * 32, -14}, {x + s * 24, h * 0.5}, {x + s * 15, h}}, gold, 8, 0.9);
++  for (int i = 0; i < 4; i++) button(c, x, h * (0.25 + i * 0.17), 5, gold);
++}
++/** Peaked cap with a chequered band. */
++static void policeCap(Canvas& c, double yaw, double pitch) {
++  const Rgba ink(INK), navy("#20283f"); const double x = clamp(yaw, -1.2, 1.2) * 16, y = -58 + pitch * 26;
++  piece(c, [&] { curve(c, {{x * 0.4 - 96, y + 4, 1}, {x * 0.4 - 122, y - 44}, {x * 0.4 - 70, y - 82}, {x * 0.4, y - 92}, {x * 0.4 + 70, y - 82}, {x * 0.4 + 122, y - 44}, {x * 0.4 + 96, y + 4, 1}}); }, navy, ink, 5, 8);
++  piece(c, [&] { curve(c, {{x * 0.4 - 98, y - 22, 1}, {x * 0.4, y - 12}, {x * 0.4 + 98, y - 22, 1}, {x * 0.4 + 97, y + 8, 1}, {x * 0.4, y + 20}, {x * 0.4 - 97, y + 8, 1}}); }, Rgba("#f4f6fa"), ink, 3, 4);
++  for (int r = 0; r < 2; r++) for (int i = -6; i < 7; i++) if ((i + r) & 1) { double u = i * 15.0, k = 1 - (u / 98) * (u / 98); c.fillStyle(ink); c.fillRect(x * 0.4 + u - 7, y - 21 + 9 * k + r * 14, 14.5, 14); }
++  piece(c, [&] { curve(c, {{x - 84, y + 6, 1}, {x, y + 18}, {x + 84, y + 6, 1}, {x + 62, y + 34}, {x, y + 44}, {x - 62, y + 34}}); }, Rgba("#11141f"), ink, 3, 4);
++  piece(c, [&] { c.beginPath(); c.ellipse(x * 0.9, y - 48, 15, 17, 0, 0, 2 * PI); }, Rgba("#e9eef2"), ink, 3, 4);
++}
++static void darkMoustache(Canvas& c, double yaw, double pitch) {
++  vec3 p = onHead(0, 42, yaw, pitch); double k = clamp(p.z / 106, 0.2, 1.0); at(c, {.x = p.x, .y = p.y, .sx = k, .sy = 1}, [&] { curve(c, {{0, -10, 1}, {22, -14}, {46, 0}, {58, 16, 1}, {34, 15}, {0, 5}, {-34, 15}, {-58, 16, 1}, {-46, 0}, {-22, -14}}); paint(c, bothInk(Rgba("#8a4b22"), Rgba(INK), 5)); });
++}
++static void crown(Canvas& c, double yaw, double pitch) {
++  const Rgba ink(INK), gold("#f7bf2e"); const double x = clamp(yaw, -1.2, 1.2) * 12, y = -66 + pitch * 24;
++  piece(c, [&] { poly(c, {{x - 74, y + 6}, {x - 86, y - 70}, {x - 44, y - 34}, {x, y - 88}, {x + 44, y - 34}, {x + 86, y - 70}, {x + 74, y + 6}}); }, gold, ink, 5, 8);
++  for (int i = -1; i < 2; i++) { ell(c, x + i * 44, y - 12, 9, 11, 0, bothInk(Rgba(i ? "#3aa0e8" : "#e0344a"), ink, 4)); } for (double q : {-86., 0., 86.}) ell(c, x + q, q ? y - 74 : y - 92, 9, 9, 0, bothInk(Rgba("#fff3c4"), ink, 4));
++}
++
+ // ------------------------------------------------------------------ the cast
+ static const std::map<std::string, Cast>& cast() {
+   static const std::map<std::string, Cast> lib = [] {
+     std::map<std::string, Cast> m; auto add = [&](Cast c) { m[c.name] = std::move(c); };
+-    { Cast c; c.name = "max"; c.body = {.wt = 56, .wm = 62, .wb = 65, .h = 182, .col = "#1fa5a1"}; c.hair = quiff(); c.glasses.on = true; c.eyeX = 34; c.eyeY = 4; c.eyeS = 1.12; c.browY = -14; c.mouthY = 8; c.legs = 256; c.cut = {{{1.9, -12}, {1.9, 30}, {1.4, 12}, {1.7, -20}, {0.9, 9}}}; c.outfit = tealJacket; add(c); }
+-    { Cast c; c.name = "ivy"; c.body = {.wt = 48, .wm = 62, .wb = 76, .h = 236, .cr = 0.8, .ch = 0.08, .col = "#e8625a"}; c.hair = bob(); c.legs = 210; c.outfit = coralCoat; c.extra = earrings; c.eyeY = 2; c.browTop = -33; add(c); }
+-    { Cast c; c.name = "gus"; c.body = {.wt = 60, .wm = 80, .wb = 84, .h = 190, .cr = 0.64, .ch = 0.18, .col = "#dfa632"}; c.legs = 226; c.h = 0.94; c.cut = {{{1.9, -28}, {2.6, -15}, {1.2, -25}, {1.8, 27}, {0.9, -20}}}; c.outfit = cardigan; c.extra = [](Canvas& k, double y, double p) { tufts(k, y, p); moustache(k, y, p); }; c.mouthY = 11; c.browY = -4; add(c); }
+-    { Cast c; c.name = "leo"; c.body = {.wt = 58, .wm = 64, .wb = 66, .h = 186, .col = "#f3ead8"}; c.hair = curls(); c.legs = 260; c.cut = {{{2.2, 3}, {2.0, 20}, {1.6, 8}, {1.4, -30}, {0.8, 4}}}; c.outfit = stripedShirt; add(c); }
++    { Cast c; c.name = "max"; c.body = {.wt = 56, .wm = 62, .wb = 65, .h = 182, .col = "#1fa5a1"}; c.hair = quiff(); c.glasses.on = true; c.eyeX = 34; c.eyeY = 4; c.eyeS = 1.12; c.browY = -14; c.mouthY = 8; c.legs = 256; c.cut = {{{1.9, -12}, {1.9, 30}, {1.4, 12}, {1.7, -20}, {0.9, 9}}}; c.outfit = tealJacket; c.skin = "#f2b184"; c.nose = "#de7f5a"; c.noseW = 13; c.noseH = 17; c.ears = true; add(c); }
++    { Cast c; c.name = "ivy"; c.body = {.wt = 48, .wm = 62, .wb = 76, .h = 236, .cr = 0.8, .ch = 0.08, .col = "#e8625a"}; c.hair = bob(); c.legs = 210; c.outfit = coralCoat; c.extra = earrings; c.eyeY = 2; c.browTop = -33; c.skin = "#c98a5e"; c.nose = "#a8603f"; c.noseW = 12; c.noseH = 10; c.ears = true; add(c); }
++    { Cast c; c.name = "gus"; c.body = {.wt = 60, .wm = 80, .wb = 84, .h = 190, .cr = 0.64, .ch = 0.18, .col = "#dfa632"}; c.legs = 226; c.h = 0.94; c.cut = {{{1.9, -28}, {2.6, -15}, {1.2, -25}, {1.8, 27}, {0.9, -20}}}; c.outfit = cardigan; c.extra = [](Canvas& k, double y, double p) { tufts(k, y, p); moustache(k, y, p); }; c.mouthY = 11; c.browY = -4; c.skin = "#ffb7a0"; c.nose = "#f0705a"; c.noseW = 22; c.noseH = 18; c.ears = true; add(c); }
++    { Cast c; c.name = "leo"; c.body = {.wt = 58, .wm = 64, .wb = 66, .h = 186, .col = "#f3ead8"}; c.hair = curls(); c.legs = 260; c.cut = {{{2.2, 3}, {2.0, 20}, {1.6, 8}, {1.4, -30}, {0.8, 4}}}; c.outfit = stripedShirt; c.skin = "#8f5b3e"; c.nose = "#6f3f2a"; c.noseW = 18; c.noseH = 14; c.ears = true; add(c); }
++    { Cast c; c.name = "smokey"; c.body = {.wt = 55, .wm = 61, .wb = 63, .h = 180, .col = "#26263a"}; c.hair = quiff(); c.hair.col = "#2b2836"; c.hair.dark = "#14121c"; c.hair.hi = "#5d5878"; c.legs = 236; c.outfit = raceJacket; c.skin = "#ffc58f"; c.nose = "#ff7a5c"; c.noseW = 17; c.noseH = 14; c.ears = true; c.cut = {{{5.5, 90}, {3.2, 90}, {1.0, 38}, {1.2, 12}, {0.6, -8}}}; add(c); }
++    { Cast c; c.name = "cop"; c.body = {.wt = 66, .wm = 84, .wb = 86, .h = 196, .cr = 0.64, .ch = 0.18, .col = "#d6e52c"}; c.legs = 240; c.outfit = policeVest; c.extra = [](Canvas& k, double y, double p) { darkMoustache(k, y, p); policeCap(k, y, p); }; c.mouthY = 11; c.browTop = -22; c.skin = "#ffc9b0"; c.nose = "#ee7f6c"; c.noseW = 20; c.noseH = 17; c.ears = true; add(c); }
++    { Cast c; c.name = "prince"; c.skin = "#f0b48c"; c.nose = "#e8604a"; c.ears = true; c.body = {.wt = 58, .wm = 72, .wb = 88, .h = 236, .cr = 0.8, .ch = 0.08, .col = "#7a4cc0"}; c.hair = bob(); c.hair.on = false; c.legs = 200; c.outfit = royalRobe; c.extra = [](Canvas& k, double y, double p) { crown(k, y, p); }; add(c); }
+     return m;
+   }();
+   return lib;
+diff -ruN a/engine/src/kit/people_draw.cpp b/engine/src/kit/people_draw.cpp
+--- a/engine/src/kit/people_draw.cpp	2026-12-24 14:20:19.978280500 +0000
++++ b/engine/src/kit/people_draw.cpp	2026-12-24 15:30:15.555711860 +0000
+@@ -96,7 +96,18 @@
+   for (auto& k : h.locks) if (!k.behind) drawLock(c, h, k, f, yaw, L, rot, roof, side);
+ }
+ 
+-static void drawHead(Canvas& c, const Cast& who, const Fig& f, const Light& L) {
++/** The scene's face light, laid over a character's own skin tone: a white face keeps the scene's colour, a toned one is tinted by it. */
++static Light onSkin(Light L, const Cast& who) { if (who.skin.empty()) return L; const Rgba s(who.skin), k = L.skin; L.skin = Rgba(s.r * k.r, s.g * k.g, s.b * k.b, 1); L.shade = mixHex(L.shade, who.skin, 0.62); return L; }
++static void drawEars(Canvas& c, const Cast& who, const Fig& f, const Light& L, bool behind) {
++  if (!who.ears) return; for (int s : {-1, 1}) { const double lon = s * 1.48; vec3 w = turnHead({std::sin(lon) * 108, 10, std::cos(lon) * 108}, f.s.yaw, f.s.pitch); if (!behind) continue; ell(c, w.x + s * 5, w.y, 21, 25, 0, bothInk(L.skin, Rgba(INK), 8)); penStroke(c, {{w.x + s * 12, w.y - 9}, {w.x + s * 3, w.y - 4}, {w.x + s * 10, w.y + 8}}, rgba(Rgba(INK), 0.6), 3.4, 0.3); } }
++static void drawNose(Canvas& c, const Cast& who, const Fig& f, const Light& L) {
++  if (who.nose.empty()) return; vec3 w = turnHead({0, 18, 112}, f.s.yaw, f.s.pitch); const double rx = who.noseW, ry = who.noseH; const Rgba k = L.skin;
++  const Rgba n(who.nose), col(n.r * lerp(1, k.r, 0.4), n.g * lerp(1, k.g, 0.4), n.b * lerp(1, k.b, 0.4), 1);
++  ell(c, w.x, w.y, rx, ry, 0, bothInk(col, Rgba(INK), 7)); ell(c, w.x, w.y, rx, ry, 0, fillInk(col)); ell(c, w.x - rx * 0.3, w.y - ry * 0.35, rx * 0.3, ry * 0.24, -20, fillInk(Rgba("rgba(255,255,255,.75)"))); }
++static Rgba handSkin; static bool handToned = false;    // set by drawFigure for the limbs it draws
++
++static void drawHead(Canvas& c, const Cast& who, const Fig& f, const Light& L0) {
++  const Light L = onSkin(L0, who);
+   const Rgba ink(INK); const HeadAt h0 = headAt(who, f); const vec2 at0 = h0.p; const double rot = h0.rot; const Pull give = pullOf(f);
+   at(c, {.x = at0.x, .y = at0.y, .rot = rot}, [&] {
+     const Roof roof{at0.y, rot, f.ceiling}; const vec2 side = inkSide(L, f.wall); const Hair& hair = who.hair;
+@@ -104,12 +115,13 @@
+       headPath(c, who.cut, f.s.yaw, give); paint(c, bothInk(ink, ink, 2 * THIN)); if (!hair.on) return;
+       poly(c, capShape(hair, who.cut, f.s.yaw, f.s.pitch, f.hairUp, &f)); paint(c, bothInk(ink, ink, 2 * THIN)); });
+     thickness(c, side * LOCK, rot, [&] { if (hair.on) for (auto& k : hair.locks) { curve(c, lockShape(k, f, f.s.yaw, k.behind ? Roof{} : roof).p); paint(c, bothInk(ink, ink, 2 * THIN)); } });
++    drawEars(c, who, f, L, true);
+     for (auto& k : hair.locks) if (hair.on && k.behind) drawLock(c, hair, k, f, f.s.yaw, L, rot, {}, {});
+     headPath(c, who.cut, f.s.yaw, give); paint(c, bothInk(ink, ink, 2 * THIN)); headPath(c, who.cut, f.s.yaw, give); paint(c, fillInk(L.skin)); headPath(c, who.cut, f.s.yaw, give); shadeHead(c, L, rot);
+     if (!hair.on || f.hairUp < 10) { double a = rad(L.ang - rot) + PI; Pts q; for (int i = 0; i <= 6; i++) { double b = a + (i / 6.0 - 0.5) * 1.1, r = headR(b, who.cut, f.s.yaw) - 7 - 2.5 * std::cos((i / 6.0 - 0.5) * PI); q.push_back({std::cos(b) * r, std::sin(b) * r}); } penStroke(c, q, Rgba("rgba(240,176,128,.55)"), 2.4, 0.05); }   // the light catches the edge of the paper. Under hair it does not show, so not when the hair moves up
+     if (hair.on) drawHair(c, hair, who.cut, f, L, rot, roof, side);
+     FaceView v; v.yaw = f.s.yaw; v.pitch = f.s.pitch; v.eyeX = who.eyeX; v.eyeY = who.eyeY; v.eyeS = who.eyeS; v.browY = who.browY; v.browTop = who.browTop; v.mouthY = who.mouthY; v.gaze = f.gaze; v.blink = f.blink; v.sweat = f.sweat; v.sweatSize = f.sweatSize; v.glassesAt = f.glasses; v.time = f.time; v.bold = f.bold; v.glasses = who.glasses; v.skin = L.skin; v.lift = std::fabs(f.hairLag) * -0.12; v.shades = f.shades; v.glint = f.glint; v.slam = f.slam; v.shadesHere = f.inHand <= 0;
+-    Face face = f.face; face.browL.y -= f.browL; face.browR.y -= f.browR; drawFace(c, face, v);
++    Face face = f.face; face.browL.y -= f.browL; face.browR.y -= f.browR; drawFace(c, face, v); drawNose(c, who, f, L);
+     if (who.extra) who.extra(c, f.s.yaw, f.s.pitch);
+     if (f.hat > 0) drawHat(c, f.s.yaw, L);
+   });
+@@ -179,7 +191,7 @@
+   Pts l, r; for (int i = 0; i < LIMB; i++) { vec2 d = q[std::min(i + 1, LIMB - 1)] - q[std::max(i - 1, 0)]; double n = length(d), w = lerp(w0, w1, i / double(LIMB - 1)) / 2; if (n < 1e-6) n = 1; l.push_back({q[i].x + d.y / n * w, q[i].y - d.x / n * w}); r.push_back({q[i].x - d.y / n * w, q[i].y + d.x / n * w}); }
+   if (std::fabs(w0 - w1) < 0.3) { Pts m; for (auto& a : q) m.push_back({a.x, a.y}); line(c, m, col, w0); }
+   else { std::reverse(r.begin(), r.end()); l.insert(l.end(), r.begin(), r.end()); curve(c, l); paint(c, fillInk(col)); ell(c, q[0].x, q[0].y, w0 / 2, w0 / 2, 0, fillInk(col)); ell(c, q[LIMB - 1].x, q[LIMB - 1].y, w1 / 2, w1 / 2, 0, fillInk(col)); }
+-  if (hand > 0) { c.save(); c.transform(o.a, o.b, o.c, o.d, q[LIMB - 1].x, q[LIMB - 1].y); ell(c, 0, 0, hand, hand, 0, fillInk(col)); c.restore(); }   // always a true circle, also on the wheel
++  if (hand > 0) { c.save(); c.transform(o.a, o.b, o.c, o.d, q[LIMB - 1].x, q[LIMB - 1].y); if (handToned) { ell(c, 0, 0, hand * 1.3, hand * 1.3, 0, fillInk(col)); ell(c, 0, 0, hand * 1.3 - 4, hand * 1.3 - 4, 0, fillInk(handSkin)); } else ell(c, 0, 0, hand, hand, 0, fillInk(col)); c.restore(); }   // always a true circle, also on the wheel
+ }
+ constexpr double HAND = 12.4, HAND_FAR = 11.7;   // radius: the ball is twice as wide as the arm
+ static double wrist(double g) { return 11.6 * lerp(1, g, 0.42); }   // reaching toward the lens the ball grows, the arm only half as much, so the hand stays a hand
+@@ -199,6 +211,7 @@
+   const auto* a = f.s.armR; const double r = 12.4 * f.s.growR; ell(c, a[LIMB - 1][0], a[LIMB - 1][1], r, r, 0, fillInk(Rgba(INK)));                // the hand closes over the arm of the glasses
+ }
+ void drawFigure(Canvas& c, const Cast& who, const Fig& f, const Light& L, Layer layer, bool bodyOn) {
++  handToned = !who.skin.empty(); if (handToned) handSkin = onSkin(L, who).skin;
+   if (!bodyOn) { if (layer != Layer::Near) drawHead(c, who, f, L); return; }
+   if (layer == Layer::Near) {
+     auto farHand = [&](bool left) { const auto* a = left ? f.s.armL : f.s.armR; double g = left ? f.s.growL : f.s.growR, p[LIMB][2]; for (int i = 0; i < LIMB; i++) { double u = lerp(LIMB * 0.62, LIMB - 1, i / double(LIMB - 1)); int j = std::min(LIMB - 2, (int)u); for (int k = 0; k < 2; k++) p[i][k] = lerp(a[j][k], a[j + 1][k], u - j); } drawLimb(c, p, 11.6 * lerp(1, g, 0.3), wrist(g), HAND_FAR * g, INK_FAR, left ? f.ballL : f.ballR); };   // forearm and hand only: the rest stays behind the body
+diff -ruN a/engine/src/kit/people_int.h b/engine/src/kit/people_int.h
+--- a/engine/src/kit/people_int.h	2026-12-24 14:20:19.978488766 +0000
++++ b/engine/src/kit/people_int.h	2026-12-24 15:29:41.241925761 +0000
+@@ -83,6 +83,7 @@
+   std::function<void(Canvas&, double yaw, double pitch)> extra;   // on the head, over everything (moustache, earrings, headphones)
+   std::string brow = "";                                          // brow colour, default ink
+   HeadCut cut;
++  std::string skin, nose; double noseW = 15, noseH = 13; bool ears = false;   // own look: skin tone (default: the scene's white), nose colour and size, ears
+ };
+ const Cast& castOf(const std::string& name);
+ std::vector<std::string> castNames();
+diff -ruN a/engine/src/rk/main.cpp b/engine/src/rk/main.cpp
+--- a/engine/src/rk/main.cpp	2026-12-24 14:20:19.980001897 +0000
++++ b/engine/src/rk/main.cpp	2026-12-24 14:27:22.099758702 +0000
+@@ -27,7 +27,7 @@
+   if (pos[0] == "shots" && pos.size() > 1 && scenes().count(pos[1])) { Film f = scenes()[pos[1]](); for (auto& c : f.cuts) printf("%s %.3f %.3f %g\n", c.name.c_str(), c.from, c.to, c.speed); if (f.cuts.empty()) printf("film %.3f %.3f 1\n", f.from, f.to); return 0; }
+   if (pos.size() < 3 || !scenes().count(pos[1])) { fprintf(stderr, "no scene called %s (engine list shows them)\n", pos.size() > 1 ? pos[1].c_str() : "?"); return 1; }
+   auto T0 = std::chrono::steady_clock::now(); auto since = [&](auto t) { return std::chrono::duration<double, std::milli>(std::chrono::steady_clock::now() - t).count(); };
+-  RenderOpt ro; if (op.count("--half")) { ro.w = 540; ro.h = 960; } if (op.count("--draft")) { ro.scale = 1; } Film f = scenes()[pos[1]](); double build = since(T0); Renderer r(ro); auto pick = [&](double t) -> World& { return f.pick ? *f.pick(t) : *f.world; }; auto local = [&](double t) { return f.clock ? f.clock(t) : t; }; std::vector<uint8_t> px; fprintf(stderr, "%s | scene built in %.0f ms\n", r.gpu.c_str(), build);
++  RenderOpt ro; if (op.count("--half")) { ro.w = 540; ro.h = 960; } if (op.count("--draft")) { ro.scale = 1; } if (op.count("--scale")) ro.scale = std::stod(op["--scale"]); if (op.count("--w")) ro.w = std::stoi(op["--w"]); if (op.count("--h")) ro.h = std::stoi(op["--h"]); Film f = scenes()[pos[1]](); double build = since(T0); Renderer r(ro); auto pick = [&](double t) -> World& { return f.pick ? *f.pick(t) : *f.world; }; auto local = [&](double t) { return f.clock ? f.clock(t) : t; }; std::vector<uint8_t> px; fprintf(stderr, "%s | scene built in %.0f ms\n", r.gpu.c_str(), build);
+   if (pos[0] == "still") { std::stringstream ss(pos[2]); std::string q; int k = 0; std::string out = pos.size() > 3 ? pos[3] : "out/tmp/still_%04d.png"; while (std::getline(ss, q, ',')) { double t = timeOf(f, q); r.render(pick(t), local(t), captionAt(f, t), px); char b[1000]; snprintf(b, sizeof b, out.c_str(), k++); if (!savePNG(b, ro.w, ro.h, px.data(), false, true)) { fprintf(stderr, "cannot write %s\n", b); return 1; } fprintf(stderr, "%s  t=%.3f  prep %.1f ms, draw %.1f ms, %ld triangles, %d calls\n", b, t, r.stats.prepMs, r.stats.drawMs, r.stats.tris, r.stats.calls); } return 0; }
+   double fps = op.count("--fps") ? std::stod(op["--fps"]) : 30, from = op.count("--shot") ? cutOf(f, op["--shot"]).from : op.count("--from") ? std::stod(op["--from"]) : f.from, to = op.count("--shot") ? cutOf(f, op["--shot"]).to : op.count("--to") ? std::stod(op["--to"]) : f.to; int N = (int)std::lround((to - from) * fps); std::string crf = op.count("--crf") ? op["--crf"] : "14", audio = f.audio.empty() ? "" : " -i " + shellPath(f.audio) + " -c:a aac -b:a 192k -shortest";
+   char cmd[2000]; snprintf(cmd, sizeof cmd, "ffmpeg -v error -y -f rawvideo -pix_fmt rgba -s %dx%d -r %g -i -%s -vf vflip,scale=out_color_matrix=bt709:out_range=tv -c:v libx264 -preset slow -crf %s -pix_fmt yuv420p -colorspace bt709 -color_primaries bt709 -color_trc bt709 -movflags +faststart %s", ro.w, ro.h, fps, audio.c_str(), crf.c_str(), shellPath(pos[2]).c_str());

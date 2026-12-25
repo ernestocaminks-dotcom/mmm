@@ -1,0 +1,217 @@
+{
+ "nodes": [
+  {
+   "id": "8092133dcf025b10",
+   "type": "text",
+   "x": 0,
+   "y": 0,
+   "width": 340,
+   "height": 180,
+   "text": "## 1 Topic\n\n**Trend Scout**\n\nTopics with links and real numbers. No evidence: next topic."
+  },
+  {
+   "id": "be50b72de8cbbf13",
+   "type": "text",
+   "x": 440,
+   "y": 0,
+   "width": 340,
+   "height": 180,
+   "text": "## 2 Research\n\n**Researcher**\n\nEvery fact gets an ID, a link and a label."
+  },
+  {
+   "id": "5ecfd5a002cdfe0e",
+   "type": "text",
+   "x": 880,
+   "y": 0,
+   "width": 340,
+   "height": 180,
+   "text": "## 3 Script\n\n**Scriptwriter**\n\n55 to 70 seconds, from the fact sheet only."
+  },
+  {
+   "id": "cc5584b40294b7cd",
+   "type": "text",
+   "x": 0,
+   "y": 300,
+   "width": 340,
+   "height": 180,
+   "text": "## 4 Script review\n\n**Retention Editor, then Researcher**\n\nFirst: where would a viewer leave? Then: is every line true?"
+  },
+  {
+   "id": "1787f2bc55c45e91",
+   "type": "text",
+   "x": 440,
+   "y": 300,
+   "width": 340,
+   "height": 180,
+   "text": "## 5 Script approval\n\n**Ernesto**\n\nA yes in chat, or changes.",
+   "color": "3"
+  },
+  {
+   "id": "8860330bc496c7fa",
+   "type": "text",
+   "x": 880,
+   "y": 300,
+   "width": 340,
+   "height": 180,
+   "text": "## 6 Production\n\n**Producer**\n\nSix stills, then the full render, sound and captions."
+  },
+  {
+   "id": "76e6353ca21dd4f1",
+   "type": "text",
+   "x": 0,
+   "y": 600,
+   "width": 340,
+   "height": 180,
+   "text": "## 7 Quality check\n\n**Quality Controller**\n\nWatches the frames, checks speech, opens the links again."
+  },
+  {
+   "id": "62fe901d21bb0536",
+   "type": "text",
+   "x": 440,
+   "y": 600,
+   "width": 340,
+   "height": 180,
+   "text": "## 8 Video approval\n\n**Ernesto**\n\nWatches and listens. A yes in chat, or changes.",
+   "color": "3"
+  },
+  {
+   "id": "823c5e1ab5911d11",
+   "type": "text",
+   "x": 880,
+   "y": 600,
+   "width": 340,
+   "height": 180,
+   "text": "## 9 Published\n\n**Publisher**\n\nTexts, then results after 48 hours and 7 days.",
+   "color": "4"
+  },
+  {
+   "id": "1f46e05fb9b01350",
+   "type": "file",
+   "file": "Channel/Script rules.md",
+   "x": 0,
+   "y": 960,
+   "width": 340,
+   "height": 280
+  },
+  {
+   "id": "47288c5254ab4a0f",
+   "type": "file",
+   "file": "Channel/Visual style.md",
+   "x": 440,
+   "y": 960,
+   "width": 340,
+   "height": 280
+  },
+  {
+   "id": "972ff3ccd07fe4de",
+   "type": "file",
+   "file": "Lessons/What the numbers say.md",
+   "x": 880,
+   "y": 960,
+   "width": 340,
+   "height": 280
+  }
+ ],
+ "edges": [
+  {
+   "id": "bf626c9a8b7c258b",
+   "fromNode": "8092133dcf025b10",
+   "fromSide": "right",
+   "toNode": "be50b72de8cbbf13",
+   "toSide": "left"
+  },
+  {
+   "id": "a2bd69c2b74a634b",
+   "fromNode": "be50b72de8cbbf13",
+   "fromSide": "right",
+   "toNode": "5ecfd5a002cdfe0e",
+   "toSide": "left"
+  },
+  {
+   "id": "76de4546155cd4a1",
+   "fromNode": "cc5584b40294b7cd",
+   "fromSide": "right",
+   "toNode": "1787f2bc55c45e91",
+   "toSide": "left"
+  },
+  {
+   "id": "745d91fcedfa9f68",
+   "fromNode": "1787f2bc55c45e91",
+   "fromSide": "right",
+   "toNode": "8860330bc496c7fa",
+   "toSide": "left"
+  },
+  {
+   "id": "d378803a169e591f",
+   "fromNode": "76e6353ca21dd4f1",
+   "fromSide": "right",
+   "toNode": "62fe901d21bb0536",
+   "toSide": "left"
+  },
+  {
+   "id": "fb690605e8cad500",
+   "fromNode": "62fe901d21bb0536",
+   "fromSide": "right",
+   "toNode": "823c5e1ab5911d11",
+   "toSide": "left"
+  },
+  {
+   "id": "dac0510c1aacd86a",
+   "fromNode": "5ecfd5a002cdfe0e",
+   "fromSide": "bottom",
+   "toNode": "cc5584b40294b7cd",
+   "toSide": "top"
+  },
+  {
+   "id": "3aad407cd4ca07e7",
+   "fromNode": "8860330bc496c7fa",
+   "fromSide": "bottom",
+   "toNode": "76e6353ca21dd4f1",
+   "toSide": "top"
+  },
+  {
+   "id": "223c079ca6e804bd",
+   "fromNode": "cc5584b40294b7cd",
+   "fromSide": "top",
+   "toNode": "be50b72de8cbbf13",
+   "toSide": "bottom",
+   "label": "wrong fact",
+   "color": "1"
+  },
+  {
+   "id": "a7a9a949fbd8c651",
+   "fromNode": "1787f2bc55c45e91",
+   "fromSide": "top",
+   "toNode": "5ecfd5a002cdfe0e",
+   "toSide": "bottom",
+   "label": "changes",
+   "color": "1"
+  },
+  {
+   "id": "2272b8c80629ed3f",
+   "fromNode": "76e6353ca21dd4f1",
+   "fromSide": "top",
+   "toNode": "1787f2bc55c45e91",
+   "toSide": "bottom",
+   "label": "script fault",
+   "color": "1"
+  },
+  {
+   "id": "49b61f0ddaef1b65",
+   "fromNode": "62fe901d21bb0536",
+   "fromSide": "top",
+   "toNode": "8860330bc496c7fa",
+   "toSide": "bottom",
+   "label": "changes",
+   "color": "1"
+  },
+  {
+   "id": "6a8da52e920664ef",
+   "fromNode": "823c5e1ab5911d11",
+   "fromSide": "bottom",
+   "toNode": "972ff3ccd07fe4de",
+   "toSide": "top",
+   "label": "results become lessons"
+  }
+ ]
+}
