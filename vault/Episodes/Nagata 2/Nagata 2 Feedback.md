@@ -4,7 +4,12 @@ episode: "[[Nagata 2]]"
 ---
 # Nagata 2 Feedback
 
+> [!important] Current version
+> Only [[Nagata 2 Script]] is current: the ninth draft, approved and locked on 2026-12-25. Everything below is the review history, kept in full. Old drafts used 192 mph, 194 mph as the dashboard figure, and other titles; none of those are current. The only 194 in the locked script is Top Gear's reported figure, on the line 4 sign.
+
 ## Round 1, Retention Editor, 2026-12-25
+
+> [!warning] Superseded: about the first draft. Numbers, titles and wording here are history, not current.
 
 **Verdict:** SEND BACK
 
@@ -32,6 +37,8 @@ Faults, worst first. Rewrites use only what the script already says; the accurac
 Line 1 works as an opening: keep it.
 
 ## Round 2, Retention Editor, 2026-12-25
+
+> [!warning] Superseded: about the second draft. Numbers, titles and wording here are history, not current.
 
 **Verdict:** SEND BACK
 
@@ -78,6 +85,8 @@ For the accuracy review: whether "Magazines describe" fairly covers all four sen
 
 ## Round 3, Researcher, accuracy, 2026-12-25
 
+> [!warning] Superseded: about the third draft. Numbers, titles and wording here are history, not current.
+
 **Verdict:** SEND BACK. Five narration lines and three picture or stamp points need a change. No line is NOT SUPPORTED.
 
 F1, F3, F16, F17 and F45 still rest on a Max Power transcription that refuses automated reading. Attribution makes them usable; it does not verify them.
@@ -112,6 +121,8 @@ The replacements add a few words. Time the read again before approval.
 
 ## Round 4, Retention Editor, 2026-12-25
 
+> [!warning] Superseded: about the fourth draft. Numbers, titles and wording here are history, not current.
+
 **Verdict:** SEND BACK. Two lines, 4 and 12, hold it back. The rewrites are used up, so this goes to Ernesto: approve the two line changes below, or accept the script as it is.
 
 | Hook | Clarity | Escalation | Payoff | Reason to watch the next one |
@@ -130,11 +141,15 @@ Fixed since round 2: both hook numbers arrive in about five seconds, the action 
 
 ## Round 4, Researcher, accuracy, 2026-12-25
 
+> [!warning] Superseded: about the fourth draft. Numbers, titles and wording here are history, not current.
+
 **Verdict:** PASS for the fourth draft. All Round 3 corrections are in and nothing unsupported was added. Any new wording needs a new accuracy check.
 
 Still open: F1, F3, F16, F17 and F45 rest on one [Max Power transcription](https://speedguide.net/forums/viewtopic.php?t=94772) that the team could not open. A person should open it before the script is approved.
 
 ## Round 5, Retention Editor, 2026-12-25
+
+> [!warning] Superseded: about the fifth draft. Numbers, titles and wording here are history, not current.
 
 **Verdict:** PASS on retention, fifth draft. Nothing blocks. The new wording in lines 4 and 12 still needs its accuracy check.
 
@@ -170,6 +185,8 @@ Line by line:
 
 ## Round 5, Researcher, accuracy, 2026-12-25
 
+> [!warning] Superseded: about the fifth draft. Numbers, titles and wording here are history, not current.
+
 **Verdict:** SEND BACK, for one word in line 12. Every other line passes. The replacement below is already cleared: if it goes in exactly as written and nothing else changes, accuracy is a PASS without another check.
 
 Read again today: the V12 Supra page (full text), Top Gear, Option, CAR (stored copy), Car Throttle and the company history (all as extracts). Not opened: the [Max Power transcription](https://speedguide.net/forums/viewtopic.php?t=94772), which refuses automated reading again.
@@ -202,15 +219,21 @@ Read again today: the V12 Supra page (full text), Top Gear, Option, CAR (stored 
 
 ## Round 5, Orchestrator, 2026-12-25
 
+> [!warning] Superseded: about the fifth draft. Numbers, titles and wording here are history, not current.
+
 The three rewrites were used up. The coordinator, not Ernesto, chose to make the two line changes, because they are easy to undo. Line 12 now has the Researcher's exact replacement ("attempt"), cleared in advance, so accuracy is a PASS. The Retention Editor passed the draft with "run"; the single word was not sent back. Ernesto has not approved the script.
 
 Kept as they were: line 9 with its spoken caveat, and 194 on the line 4 sign.
 
 ## Script approval, Ernesto, 2026-12-25
 
+> [!warning] Superseded: about the fifth draft. Numbers, titles and wording here are history, not current.
+
 Chose "Approve, if Max Power text matches" on the approval card for the fifth draft. `script_approved` stays empty until the Researcher has compared F1, F3, F16, F17 and F45 with the article text. If they match, write the date there. If they do not, the changed lines go back to Ernesto.
 
 ## Round 6, Researcher, Max Power check, 2026-12-25
+
+> [!warning] Superseded: about the fifth draft. Numbers, titles and wording here are history, not current.
 
 **Verdict:** DOES NOT MATCH in lines 1 and 2. The changes go back to Ernesto, because his approval depended on a match. The other ten lines hold.
 
@@ -262,6 +285,8 @@ Line 4 needs no change in voice, sign or picture. The hook's 194 is now the 194 
 
 ## Round 7, Retention Editor, 2026-12-25
 
+> [!warning] Superseded: about the sixth draft. Numbers, titles and wording here are history, not current.
+
 **Verdict:** PASS on retention, sixth draft. Nothing blocks. Two small wording fixes are worth making; both need the Researcher's clearance first.
 
 | Hook | Clarity | Escalation | Payoff | Reason to watch the next one |
@@ -298,9 +323,13 @@ Line by line:
 
 ## Round 7, Orchestrator, 2026-12-25
 
+> [!warning] Superseded: about the sixth draft. Numbers, titles and wording here are history, not current.
+
 Lines 1, 2 and 9 use the Researcher's round 6 wording exactly, so accuracy stands. Taken from the Retention Editor: the line 9 sign now reads "194 MPH, EARLIER. 130 MPH, WHEN STOPPED", which says what F52 says. Not taken: the two voice suggestions, which do not block and would need another accuracy check. Ernesto's approval depended on the text matching. Lines 1 and 2 did not match, so the three changed lines go back to Ernesto.
 
 ## Script approval, Ernesto, 2026-12-25, sixth draft: changes asked
+
+> [!warning] Superseded: about the sixth draft. Numbers, titles and wording here are history, not current.
 
 > I want changes. Keep the three-way contradiction, but revise the wording as above.
 >
@@ -311,6 +340,8 @@ Lines 1, 2 and 9 use the Researcher's round 6 wording exactly, so accuracy stand
 "As above" points to wording that did not reach the team. It was asked for. Until it arrives, the rules in the message are followed.
 
 ## Round 8, Researcher, accuracy, 2026-12-25
+
+> [!warning] Superseded: about the seventh draft. Numbers, titles and wording here are history, not current.
 
 **Verdict:** SEND BACK, for wording in lines 1 and 9. No statement contradicts the article. The fault is attribution: "Max Power magazine's dashboard reading" and "its dashboard reading" can be heard as the magazine's own dashboard or its own test. The replacements below are cleared: if one set goes in exactly as written and nothing else changes, accuracy is a PASS without another check.
 
@@ -370,6 +401,8 @@ A says the unit aloud and relies on the sign for the car. B names the car and re
 
 ## Round 8, Retention Editor, 2026-12-25
 
+> [!warning] Superseded: about the seventh draft. Numbers, titles and wording here are history, not current.
+
 **Verdict:** SEND BACK. Hook 5, clarity 6, escalation 8, payoff 8, next 8. Logged by the Orchestrator from the reviewer's report.
 
 - Line 1: by ear the dashboard belongs to the magazine, no car is named, and it sounds like a caption. Asked for: "This Supra's dashboard read 194 miles an hour, Max Power magazine says. In court, police said 130, it reports."
@@ -378,11 +411,15 @@ A says the unit aloud and relies on the sign for the car. B names the car and re
 
 ## Ernesto, 2026-12-25, on the missing wording
 
+> [!warning] Superseded: about the seventh draft. Numbers, titles and wording here are history, not current.
+
 > Write the revised lines yourself using those rules. Keep the three accounts clearly separated, attribute the 194 mph to the magazine's reported dashboard reading, and don't present it as a verified speed. Then send the lines through both reviewers. Leave everything else unchanged.
 
 The Orchestrator wrote the eighth draft of lines 1, 2 and 9 from this, both round 8 reviews and the same limit of 245 spoken words.
 
 ## Round 9, Researcher, accuracy, 2026-12-25
+
+> [!warning] Superseded: about the eighth draft. Numbers, titles and wording here are history, not current.
 
 **Verdict:** PASS. Every statement in lines 1, 2 and 9 of the eighth draft is TRUE AS WORDED. No replacement is needed.
 
@@ -418,6 +455,8 @@ Read in full again: the [Max Power transcription](https://speedguide.net/forums/
 
 ## Round 9, Retention Editor, 2026-12-25
 
+> [!warning] Superseded: about the eighth draft. Numbers, titles and wording here are history, not current.
+
 **Verdict:** PASS. Hook 8, clarity 8, escalation 8, payoff 8, next 9. Logged by the Orchestrator from the reviewer's report. Nothing blocks.
 
 - Line 2: "asked" is slightly clipped. "asked for it" is clearer but takes the script to 247 words, over the limit. Left as it is.
@@ -426,6 +465,8 @@ Read in full again: the [Max Power transcription](https://speedguide.net/forums/
 
 ## Script approval, Ernesto, 2026-12-25, eighth draft: one correction
 
+> [!warning] Superseded: about the eighth draft. Numbers, titles and wording here are history, not current.
+
 > One final accuracy correction before approval: our earlier research records the Max Power dashboard reading as 310 km/h, approximately 193 mph, not 194 mph.
 >
 > Please check the original article again. If it says 310 km/h, use that exact figure rather than 194 mph. Keep the other two lines unchanged. Have both reviewers check the correction, then show me the final three lines. Don't alter anything else.
@@ -433,6 +474,8 @@ Read in full again: the [Max Power transcription](https://speedguide.net/forums/
 The pasted article gives 310 km/h in both places, with 194 mph as its own conversion. The Orchestrator put 310 km/h in line 1, added "miles an hour" to 130 so the units cannot be confused, and changed the signs of lines 1 and 9 that showed the same reading.
 
 ## Round 10, Researcher, accuracy, 2026-12-25
+
+> [!warning] Superseded in part: about the ninth draft before its last sign and title fixes. Both SEND BACK verdicts were answered by those fixes. The final text is [[Nagata 2 Script]].
 
 **Verdict:** SEND BACK, for one sign only. The voice of the ninth draft is accurate and the correction to 310 km/h is right. The sign on line 9 needs two more words. Line 4's picture note and the episode title no longer match the hook; both are for Ernesto.
 
@@ -471,6 +514,8 @@ The article never gives 193. The exact conversion is 310 / 1.609344 = 192.6, so 
 
 ## Round 10, Retention Editor, 2026-12-25
 
+> [!warning] Superseded in part: about the ninth draft before its last sign and title fixes. Both SEND BACK verdicts were answered by those fixes. The final text is [[Nagata 2 Script]].
+
 **Verdict:** SEND BACK for two signs only; PASS without another round once they are in. Hook 7, clarity 7, escalation 8, payoff 8, next 9. Logged by the Orchestrator from the reviewer's report.
 
 - Line 1 sign: 193 and 130 must be on screen together, at the same size, because kilometres against miles is not a clear gap by ear. Done.
@@ -478,6 +523,8 @@ The article never gives 193. The exact conversion is 310 / 1.609344 = 192.6, so 
 - Length: read 130 in line 1 as "one-thirty". That makes 245 spoken words.
 
 ## Round 10, Orchestrator, 2026-12-25
+
+> [!warning] Superseded in part: about the ninth draft before its last sign and title fixes. Both SEND BACK verdicts were answered by those fixes. The final text is [[Nagata 2 Script]].
 
 The Researcher's line 9 sign and the Retention Editor's line 1 sign are in, word for word. Line 4 and the episode title wait for Ernesto.
 
@@ -496,3 +543,11 @@ Ernesto, in words, the same minute:
 > Don't change anything else. Then lock the script.
 
 The line 4 sign now starts REPORTED TOP SPEEDS instead of TOP SPEED, keeps the DISPUTED stamp, and names Top Gear beside 194. The script is locked.
+
+## Cleanup, Orchestrator, 2026-12-25
+
+Asked for by Ernesto before merging. No spoken word, sign, stamp or picture changed in the locked script. Changed: fact IDs in lines 1 and 9, the notes under the script, the publishing texts, and stale line numbers and wording in the research. Old rounds are marked superseded and otherwise untouched.
+
+Also changed: the series research. Removed from the script note, still in git: the unused hooks and the answers to Ernesto. The YouTube title is now the episode title Ernesto chose.
+
+**Independent check, Researcher, 2026-12-25.** All seven files read against the locked script. Title, description and pinned comment: true as worded, sentence by sentence, against the fact table. Eleven must-fix and eight optional points in the notes, all applied in the Researcher's words. With those in, accuracy is a PASS. The web sources were not opened again.

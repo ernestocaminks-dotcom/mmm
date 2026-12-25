@@ -27,6 +27,6 @@ updated: 2026-12-25
 
 [[Nagata 2 Research|Research]] · [[Nagata 2 Script|Script]] · [[Nagata 2 Feedback|Feedback]] · [[Nagata 2 Production|Production]] · [[Nagata 2 Publishing|Publishing]]
 
-The gold RB26 Supra on the A1(M), 4 November 1998. The car's display said one speed, the court heard another.
+The gold RB26 Supra on the A1(M), November 1998. Max Power reported 310 km/h on the car's display, and said police told the court 130 mph.
 
 No animation until Ernesto has reacted to [[Nagata 1]]. The script was approved on 2026-12-25.

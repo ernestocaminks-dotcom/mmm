@@ -4,24 +4,24 @@ episode: "[[Nagata 2]]"
 ---
 # Nagata 2 Publishing
 
-Draft texts, matched to the ninth script draft of 2026-12-25. Not reviewed.
+Texts for the locked script of 2026-12-25. Accuracy checked against the fact table on 2026-12-25. Ernesto chose the title; the description and pinned comment still need Ernesto's yes with the finished video.
 
-**Episode title:** 310 km/h on the Display, 130 mph in Court. Wherever viewers see it, it needs the stamp REPORTED, MAX POWER.
+**Title:** 310 km/h on the Display, 130 mph in Court
 
-**Title (recommended):** Reported: 310 km/h on His Supra's Display, 130 mph in Court
+Same as the episode title. Wherever it appears inside the video, it needs the stamp REPORTED, MAX POWER. On YouTube the second sentence of the description gives the credit.
 
-Other two:
-- Smokey Nagata's Gold Supra and the Reported 130 in Court
+Alternatives, not chosen:
+- Smokey Nagata's Gold Supra and the Reported 130 mph in Court
 - Smokey Nagata on the A1(M): How Fast Did the Gold Supra Go?
 
 **Description:**
 
-November 1998: Japanese tuner Kazuhiko "Smokey" Nagata takes a gold Supra onto the A1(M) in England, aiming for 200 mph. Max Power magazine reported 310 km/h on the car's display, printed as 194 mph (we make it 192.6), and 130 mph in court. We could not find the court record to check the second figure.
+November 1998: Japanese tuner Kazuhiko "Smokey" Nagata takes a gold Supra onto the A1(M) in England, aiming for 200 mph. Max Power magazine reported a dashboard reading of 310 km/h (about 193 mph, our conversion) and said police told the court 130 mph. We could not find the court record, and neither figure is an independently verified top speed.
 
 Part 2 of 3. Reported top speeds differ, and much of the arrest is Nagata's own account. Scenes are animated reconstructions, not archive footage.
 
 #SmokeyNagata #Supra #JDM #TopSecret #CarHistory
 
-**Pinned comment (draft):**
+**Pinned comment:**
 
-Two things that didn't fit. Nagata told Top Gear he was banned from the UK for ten years, but Option, CAR magazine and Max Power's court report don't mention that. The penalty we found is £190 with costs and 28 days off the road. He also told Top Gear he admitted to 120 mph, while Max Power reported that police told the court 130. Which part of this story had you heard differently?
+Two things that didn't fit. Nagata told Top Gear he was banned from the UK for ten years, but Option, CAR magazine and Max Power's court report don't mention that. The penalty we found is £190 with costs and 28 days off the road. He also told Top Gear he admitted to 120 mph, while Max Power reported that police told the court 130 mph. Which part of this story had you heard differently?
