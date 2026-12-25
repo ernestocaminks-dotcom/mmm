@@ -299,3 +299,127 @@ Line by line:
 ## Round 7, Orchestrator, 2026-12-25
 
 Lines 1, 2 and 9 use the Researcher's round 6 wording exactly, so accuracy stands. Taken from the Retention Editor: the line 9 sign now reads "194 MPH, EARLIER. 130 MPH, WHEN STOPPED", which says what F52 says. Not taken: the two voice suggestions, which do not block and would need another accuracy check. Ernesto's approval depended on the text matching. Lines 1 and 2 did not match, so the three changed lines go back to Ernesto.
+
+## Script approval, Ernesto, 2026-12-25, sixth draft: changes asked
+
+> I want changes. Keep the three-way contradiction, but revise the wording as above.
+>
+> Make sure the 194 mph figure is clearly attributed to the magazine's dashboard reading, not stated as a verified speed. Preserve the distinction between Nagata's account, the magazine's account and what police said in court.
+>
+> Have the researcher verify each statement against the article, then send the revised lines through both reviewers. Don't change the rest of the script.
+
+"As above" points to wording that did not reach the team. It was asked for. Until it arrives, the rules in the message are followed.
+
+## Round 8, Researcher, accuracy, 2026-12-25
+
+**Verdict:** SEND BACK, for wording in lines 1 and 9. No statement contradicts the article. The fault is attribution: "Max Power magazine's dashboard reading" and "its dashboard reading" can be heard as the magazine's own dashboard or its own test. The replacements below are cleared: if one set goes in exactly as written and nothing else changes, accuracy is a PASS without another check.
+
+Read in full again: the [Max Power transcription](https://speedguide.net/forums/viewtopic.php?t=94772), as pasted by Ernesto. It is a fan's copy, so "supported" means "reported by Max Power". Statements that rest on other sources use the fact table; those pages were not reopened.
+
+### Statement by statement
+
+| # | Statement | Who makes the claim | What the article supports | Verdict |
+|---|---|---|---|---|
+| 1a | Voice: 194 miles an hour is a dashboard reading | The magazine | After a run, its staff got into the Supra and recalled the figure on the car's Stack display: 310 km/h, printed as 194 mph. It is a display figure, not an independent measurement | TRUE. Not heard as a verified or top speed |
+| 1b | Voice: it is "Max Power magazine's" reading | The magazine | Its staff read the number, but the display was the Supra's. The voice does not name the car | NEEDS WORDING |
+| 1c | Voice: 130, police told the court | Police, as reported by the magazine | The police account was read out in court and had him pulled over at 130 mph. The article does not say an officer spoke, so do not draw one testifying | TRUE AS WORDED |
+| 1d | Voice: "the magazine says" | The magazine | It is our only source for the police figure | TRUE AS WORDED |
+| 1e | Sign: SUPRA DASHBOARD READING: 310 KM/H; 194 MPH, AS PRINTED | The magazine | Both figures are in the text. The exact conversion is 192.6 | TRUE AS WORDED |
+| 1f | Sign: POLICE IN COURT: 130 MPH | Police, as reported by the magazine | As 1c | TRUE AS WORDED |
+| 1g | Stamp: REPORTED, MAX POWER, from the first frame | Ours | Covers every number shown | TRUE AS WORDED. Must stay |
+| 2a | Voice: about four in the morning | Top Gear and Option (F10) | No time for the runs. Police question the group at about 4.30, before the last attempt, which fits | TRUE AS WORDED |
+| 2b | Voice: a British motorway. Sign: A1(M) | Several sources (F8) | The A1(M), near Sawtry | TRUE AS WORDED |
+| 2c | Voice and sign: he is aiming for 200 | The magazine and others (F12) | 200 mph is the stated goal throughout | TRUE AS WORDED |
+| 2d | Sign: NOVEMBER 1998 | Top Gear and Option (F4) | The transcription gives no date | TRUE AS WORDED, not from the article |
+| 2e | Voice: going really fast was the magazine's idea. Stamp: HIS WORDS | Nagata, to Top Gear (F7) | Not in the article, which does not say it was the magazine's idea | TRUE AS WORDED, as his claim from its own source |
+| 2f | Voice: the magazine credits a Japanese film crew. Stamp: REPORTED, MAX POWER | The magazine | It calls filming the car at 200 the crew's plan, speaks of their demands and calls the video Japanese-commissioned. It also says he was willing | TRUE AS WORDED. "Credits" is fair |
+| 9a | Voice: in court, police said they stopped him at 130 | Police, as reported by the magazine | As 1c. The magazine's own story of the stop also has him reaching 130 | TRUE AS WORDED |
+| 9b | Voice: "Max Power reports" | The magazine | As 1d | TRUE AS WORDED |
+| 9c | Voice: the reading came before the stop | The magazine | Order: the 310 reading, another attempt, then the stop at 130 | TRUE. "Before the stop" matches |
+| 9d | Voice: "its dashboard reading" | The magazine | Same fault as 1b | NEEDS WORDING |
+| 9e | Sign: DASHBOARD READING, 194 MPH: BEFORE THE STOP | The magazine | As 1a and 9c | TRUE AS WORDED |
+| 9f | Sign: POLICE IN COURT, 130 MPH: WHEN STOPPED | Police, as reported by the magazine | As 1c | TRUE AS WORDED |
+| 9g | Folder: WE FOUND NO COURT RECORD | Ours | Our search result, not a claim of the article | TRUE AS WORDED |
+
+### Cleared replacements
+
+Use one whole set. Do not mix them. Line 2, all signs and all stamps stay as they are.
+
+| Set | Line 1, voice | Line 9, voice | Spoken words |
+|---|---|---|---|
+| A | "194 miles an hour on the dashboard, Max Power magazine says. 130, police told the court, it reports." | "In court, police said they stopped him at 130, Max Power reports. It puts the dashboard reading before the stop." | 245 |
+| B | "This Supra's dashboard read 194, Max Power magazine says. Police told the court 130, it reports." | "In court, police said they stopped him at 130, Max Power reports. The magazine puts the dashboard reading before the stop." | 244 |
+
+A says the unit aloud and relies on the sign for the car. B names the car and relies on the sign for the unit. Both are equally accurate.
+
+### Alternatives in the script notes
+
+| Alternative | Result |
+|---|---|
+| Hook 2, "This Supra's dashboard read 194..." | CLEARED, as set B |
+| Hook 3, the drive to the station | CLEARED, his account only (F24). Needs HIS WORDS |
+| Line 2, "The magazine says it was a Japanese film crew's." | CLEARED for accuracy, but 247 words. Needs a cut of 2 |
+| Line 9, "The magazine puts its dashboard reading earlier that night." | NOT CLEARED as written, because of "its". CLEARED as "The magazine puts the dashboard reading earlier that night.", same length |
+| Line 9, "The magazine puts the 194 earlier that night." | NOT CLEARED. The order is right, but 194 stands without "dashboard reading". Also 248 words |
+
+### Other checks
+
+- **The rest of the script:** compared with the sixth draft in git. In the script table only lines 1, 2 and 9 differ. Lines 3 to 8 and 10 to 12 are identical in every column.
+- **Picture, line 1:** in the article the magazine's staff press recall, with the car stopped. The finger must not be shown as Nagata's, nor the car as moving.
+- **Three-way contradiction:** the script keeps the three speakers apart, but they do not give three versions of one fact. Line 2 sets Nagata against the magazine on whose idea it was; lines 1 and 9 set the magazine's reading against the police figure. His own speed claim, 120 mph admitted (F29), is only in the pinned comment. If Ernesto meant three speeds, the script does not have that. His missing "as above" wording may settle it.
+
+## Round 8, Retention Editor, 2026-12-25
+
+**Verdict:** SEND BACK. Hook 5, clarity 6, escalation 8, payoff 8, next 8. Logged by the Orchestrator from the reviewer's report.
+
+- Line 1: by ear the dashboard belongs to the magazine, no car is named, and it sounds like a caption. Asked for: "This Supra's dashboard read 194 miles an hour, Max Power magazine says. In court, police said 130, it reports."
+- Line 2: "credits a Japanese film crew" is unclear on one listen. Also asked to cut the opening, which is not done: Ernesto froze the rest.
+- Line 9: "puts its dashboard reading before the stop" is muffled. Asked for: "It says the dashboard reading came before the stop."
+
+## Ernesto, 2026-12-25, on the missing wording
+
+> Write the revised lines yourself using those rules. Keep the three accounts clearly separated, attribute the 194 mph to the magazine's reported dashboard reading, and don't present it as a verified speed. Then send the lines through both reviewers. Leave everything else unchanged.
+
+The Orchestrator wrote the eighth draft of lines 1, 2 and 9 from this, both round 8 reviews and the same limit of 245 spoken words.
+
+## Round 9, Researcher, accuracy, 2026-12-25
+
+**Verdict:** PASS. Every statement in lines 1, 2 and 9 of the eighth draft is TRUE AS WORDED. No replacement is needed.
+
+Read in full again: the [Max Power transcription](https://speedguide.net/forums/viewtopic.php?t=94772), as pasted by Ernesto. It is a fan's copy, so "supported" means "reported by Max Power". Statements from other sources use the fact table; those pages were not reopened.
+
+| # | Statement | Who makes the claim | What the article supports | Verdict |
+|---|---|---|---|---|
+| 1a | Voice: "This Supra's dashboard read 194 miles an hour, Max Power magazine says" | The magazine | Its staff recalled the figure on the car's own display after a run: 310 km/h, printed as 194 mph. The line gives the reading to the car and the report to the magazine. It does not call it a verified speed | TRUE AS WORDED |
+| 1b | Voice: "In court, police said 130" | Police, as reported by the magazine | The police account read out in court had him pulled over at 130 mph. No officer is described as speaking, so do not draw one testifying | TRUE AS WORDED |
+| 1c | Voice: "it reports" | The magazine | "It" can only be the magazine: police are plural, and a dashboard or a court does not report | TRUE AS WORDED, clear |
+| 1d | Signs: SUPRA DASHBOARD READING: 310 KM/H; 194 MPH, AS PRINTED | The magazine | Both figures are printed. The exact conversion is 192.6, so AS PRINTED must stay | TRUE AS WORDED |
+| 1e | Sign: POLICE IN COURT: 130 MPH | Police, as reported by the magazine | As 1b | TRUE AS WORDED |
+| 1f | Stamp: REPORTED, MAX POWER, from the first frame | Ours | The article carries both numbers | TRUE AS WORDED. Must stay |
+| 2a | Voice: about four in the morning | Top Gear and Option (F10) | Gives no time for the runs. Its other times fit | TRUE AS WORDED |
+| 2b | Voice: a British motorway. Sign: A1(M) | Several sources (F8) | The A1(M), near Sawtry | TRUE AS WORDED |
+| 2c | Voice and sign: he is aiming for 200 | The magazine and others (F12) | 200 mph is the goal throughout | TRUE AS WORDED |
+| 2d | Sign: NOVEMBER 1998 | Top Gear and Option (F4) | The transcription gives no date | TRUE AS WORDED, not from the article |
+| 2e | Voice: "He says going really fast was the magazine's idea". Stamp: HIS WORDS | Nagata, to Top Gear (F7) | Not in the article, which gives the plan to the film crew | TRUE AS WORDED, as his claim only |
+| 2f | Voice: "The magazine says a film crew asked". Stamp: REPORTED, MAX POWER | The magazine | See the test below | TRUE AS WORDED |
+| 9a | Voice: in court, police said they stopped him at 130, Max Power reports | Police, as reported by the magazine | As 1b | TRUE AS WORDED |
+| 9b | Voice: "It says the dashboard reading came first" | The magazine | Order of its story: the 310 reading, a further attempt, then the stop at 130 | TRUE AS WORDED |
+| 9c | Voice: "It" | The magazine | Max Power is the last name heard and the only singular speaker. Not the police, who are "they" | Clear |
+| 9d | Sign: DASHBOARD READING, 194 MPH: BEFORE THE STOP | The magazine | As 1a and 9b. It also settles what "first" means: before the stop, not first in court | TRUE AS WORDED. Must stay |
+| 9e | Sign: POLICE IN COURT, 130 MPH: WHEN STOPPED | Police, as reported by the magazine | As 1b | TRUE AS WORDED |
+| 9f | Stamp: REPORTED, MAX POWER | Ours | Covers both numbers | TRUE AS WORDED |
+| 9g | Folder: WE FOUND NO COURT RECORD | Ours | Our search result, not a claim of the article | TRUE AS WORDED |
+
+**Test of "a film crew asked".** The article calls filming the car at 200 the crew's plan, says they wanted to film him at that speed on UK roads, and speaks of him giving in to their demands. It later has them unhappy that 200 was not reached. It quotes no request, so "asked" is a paraphrase, and a milder one than "demands". Two limits: the article also says he was willing and kept wanting to try again, so no picture may show him being forced; and its crew was Japanese, which the line leaves out without becoming false. What they asked for is not said aloud. It follows from "going really fast" and the 200 target just before it.
+
+**Fallback ending for line 2:** "The magazine credits a film crew." CLEARED for accuracy. After "the magazine's idea" it means the idea was the crew's, which the article supports. 244 spoken words. If used, the line 2 stamp instruction must quote the new sentence. Nothing else changes, and no new accuracy check is needed.
+
+**Rest of the script:** compared by program with the last commit (33822b2). Only rows 1, 2 and 9 of the table differ. Rows 3 to 8 and 10 to 12 are identical in every column. Counted again: 245 spoken words, at the limit.
+
+## Round 9, Retention Editor, 2026-12-25
+
+**Verdict:** PASS. Hook 8, clarity 8, escalation 8, payoff 8, next 9. Logged by the Orchestrator from the reviewer's report. Nothing blocks.
+
+- Line 2: "asked" is slightly clipped. "asked for it" is clearer but takes the script to 247 words, over the limit. Left as it is.
+- Line 9: "earlier" is an option for "first". Not taken: "first" cannot sound like earlier in the hearing, and the sign BEFORE THE STOP settles it.
+- Recording note, line 1: say "it reports" lightly, with the stress on 130.

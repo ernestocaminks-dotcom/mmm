@@ -4,7 +4,7 @@ episode: "[[Nagata 2]]"
 ---
 # Nagata 2 Publishing
 
-Draft texts, matched to the sixth script draft of 2026-12-25, after round 6. Not reviewed.
+Draft texts, matched to the eighth script draft of 2026-12-25. Not reviewed.
 
 **Episode title:** 194 on the Display, 130 in Court. Wherever viewers see it, it needs the stamp REPORTED, MAX POWER.
 
