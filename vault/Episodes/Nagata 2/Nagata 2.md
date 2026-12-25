@@ -1,12 +1,12 @@
 ---
 type: "episode"
-title: "192 on the Display, 130 in Court"
+title: "194 on the Display, 130 in Court"
 series: "Smokey Nagata"
 stage: "5 Script approval"
 owner: "Orchestrator"
 waiting_on: "Ernesto"
-next_step: "Approved if the Max Power text matches: paste the text so it can be checked"
-rejections: 5
+next_step: "Approve the three lines that changed after the Max Power check (1, 2 and 9)"
+rejections: 6
 retention_pass: 2026-12-25
 accuracy_pass: 2026-12-25
 script_approved:
@@ -23,7 +23,7 @@ subs_gained:
 legacy: false
 updated: 2026-12-25
 ---
-# Nagata 2: 192 on the Display, 130 in Court
+# Nagata 2: 194 on the Display, 130 in Court
 
 [[Nagata 2 Research|Research]] · [[Nagata 2 Script|Script]] · [[Nagata 2 Feedback|Feedback]] · [[Nagata 2 Production|Production]] · [[Nagata 2 Publishing|Publishing]]
 

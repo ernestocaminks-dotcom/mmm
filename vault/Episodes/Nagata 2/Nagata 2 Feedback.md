@@ -209,3 +209,93 @@ Kept as they were: line 9 with its spoken caveat, and 194 on the line 4 sign.
 ## Script approval, Ernesto, 2026-12-25
 
 Chose "Approve, if Max Power text matches" on the approval card for the fifth draft. `script_approved` stays empty until the Researcher has compared F1, F3, F16, F17 and F45 with the article text. If they match, write the date there. If they do not, the changed lines go back to Ernesto.
+
+## Round 6, Researcher, Max Power check, 2026-12-25
+
+**Verdict:** DOES NOT MATCH in lines 1 and 2. The changes go back to Ernesto, because his approval depended on a match. The other ten lines hold.
+
+Read in full: the transcription, as pasted by Ernesto. It is a fan's copy, so a match means “reported by Max Power”, not verified. F1, F3, F16, F17 and F45 are in the text as we had them.
+
+| Line | Result | Facts | Reason |
+|---|---|---|---|
+| 1 | DOES NOT MATCH | F1, F2, F3 | 310 km/h and 130 match. The credit does not: the magazine prints 194 mph, and 192 is ours. The voice gives our number to Max Power; the small sign does not repair that |
+| 2 | DOES NOT MATCH | F7 | Hour, road and target match. The last sentence is his real claim, but the magazine we credit gives the plan to a Japanese film crew. F7 is now disputed, and the rules ask for both versions |
+| 3 | MATCHES | F13 to F17 | Same order: lean, bonnet, tape, another run |
+| 4 | MATCHES | F18 to F21 | The reading comes after the taped run, as the order implies. 194 on the sign is Max Power's figure as well as Top Gear's |
+| 5 | MATCHES | F22, F23 | Three police cars here too. He was stopped on a later attempt; the script does not say otherwise |
+| 6 | MATCHES, not confirmed | F24 | The text has a police escort and does not say who drove. Keep HIS WORDS |
+| 7 | MATCHES in part | F30 to F32 | The seizure matches. The format and the speed on the tape are not confirmed. Keep both stamps |
+| 8 | Not covered | F25, F27 | Custody matches; the cell and his thoughts are his account |
+| 9 | MATCHES | F3, F45, F50, F52 | Police account, 130, and a faster reading earlier that night |
+| 10 | MATCHES | F34 to F37 | £155, £35 and 28 days |
+| 11 | Not covered | F40 | |
+| 12 | Not covered | F41, F42, F44 | |
+
+### Must change
+
+| Where | Exact replacement |
+|---|---|
+| Line 1, voice | “194 miles an hour on this Supra's display, 130 in court, according to Max Power magazine.” |
+| Line 1, sign | 310 KM/H, large. Under it: 194 MPH, AS PRINTED. Then 130 MPH. Stamp: REPORTED, MAX POWER |
+| Line 1, facts | F1, F3, F18 |
+| Line 2, last sentence | “He says going really fast was the magazine's idea. The magazine says a film crew's.” |
+| Line 2, stamps | HIS WORDS on the first of those sentences, REPORTED, MAX POWER on the second |
+| Episode title | “194 on the Display, 130 in Court”, with REPORTED, MAX POWER wherever viewers see it |
+| Description, second sentence | “Max Power magazine reported 310 km/h on the car's display, printed as 194 mph (we make it 192.6), and 130 mph in court.” |
+
+Line 4 needs no change in voice, sign or picture. The hook's 194 is now the 194 already lit on the scoreboard. The three publishing titles and the pinned comment stay true.
+
+**Length:** 244 spoken words, 69.7 seconds at 3.5 a second. The limit is 245.
+
+### Optional
+
+- **Line 9:** “In court, police said they stopped him at 130, Max Power reports. By its account, the big number came earlier.” Move the last caveat to the folder sign: WE FOUND NO COURT RECORD. Add F52. With the changes above: 242 words, 69.1 seconds. Keeping the spoken caveat as well would pass 70 seconds.
+- **Line 5, stamp:** REPORTED, OPTION AND MAX POWER.
+- **Line 2, picture:** “near-empty” instead of “empty”; the text mentions other traffic.
+- **Pinned comment:** “but Option, CAR magazine and Max Power's court report don't mention that.”
+
+### The gap, and the ten years
+
+- **192 or 194 against 130:** partly settled. In Max Power's account they are two moments: the reading, then a later attempt that police stopped at 130 seconds after he drove off (F46, F52). Why only 130 was put to the court stays unknown (F51).
+- **Conflict on the stop:** Option has him cooling down after the fast run when a patrol car appears (F47). Do not animate either version as settled.
+- **Ten years:** the text has only a staff joke about prison, made before the hearing. It reports no ban from Britain. This does not show where the ten-year claim came from, and F39 stays disputed.
+
+## Round 7, Retention Editor, 2026-12-25
+
+**Verdict:** PASS on retention, sixth draft. Nothing blocks. Two small wording fixes are worth making; both need the Researcher's clearance first.
+
+| Hook | Clarity | Escalation | Payoff | Reason to watch the next one |
+|---|---|---|---|---|
+| 8 | 8 | 8 | 8 | 8 |
+
+I counted 242 spoken words, 69.1 seconds at 3.5 a second. Where viewers would swipe is my judgement, not a measurement. The script's notes came up in the same read as the narration table, so this was not a blind first look. I read this feedback file only afterwards.
+
+Remaining faults, worst first.
+
+| Where | Blocks? | Problem | Fix | Goes to |
+|---|---|---|---|---|
+| Line 9, 0:47.4 to 0:54.0 | No | "The big number came earlier" lands in gist only: he had gone faster before the stop. Which number is unclear. 194 was last spoken in the hook; since then I have heard 200, 197 and 186. Right after "In court", "earlier" can also sound like earlier in the hearing. This is the answer to the hook, so it should name the hook's number. | Voice: "In court, police said they stopped him at 130, Max Power reports. By its account, the 194 came earlier." Adds 3 words. If that is too long, keep the voice and change the sign to: 194 MPH, EARLIER. 130 MPH, WHEN STOPPED. Same stamp. | Researcher, then Scriptwriter |
+| Line 2, last sentence, 0:13.7 to 0:15.4 | No | "The magazine says a film crew's." is not fully clear when heard once. It ends on a possessive with no noun, and the ear can take it as "film crews". The sentence before it lets me work it out, but I have to go back. It also ends about four seconds on whose idea it was, before anything goes wrong with the car: my likeliest swipe. | "He says going really fast was the magazine's idea. The magazine credits a film crew." Same number of words, same two versions. Stamps unchanged. | Researcher, then Scriptwriter |
+
+With both voice fixes: 245 words, 70.0 seconds. That is exactly the limit, with nothing spare. If only one goes in, choose line 9.
+
+Line by line:
+
+| Line | Starts | Swipe? |
+|---|---|---|
+| 1 | 0:00.0 | No. Both numbers arrive by 0:04.6. The credit after them is dull but short |
+| 2 | 0:06.6 | Likeliest place, at the two versions of whose idea it was |
+| 3 | 0:15.4 | No. Fuel, bonnet, tape, off again |
+| 4 | 0:22.9 | No. The numbers climb from the hook's 194 |
+| 5 | 0:28.0 | No |
+| 6 | 0:31.1 | No. The oddest turn in the story |
+| 7 | 0:35.7 | Small risk: eight seconds on a tape, with the speed at the end |
+| 8 | 0:43.7 | No |
+| 9 | 0:47.4 | Small risk. Better than two spoken caveats, but the answer is vague |
+| 10 | 0:54.0 | No. The fear of years in prison is paid off |
+| 11 | 0:58.6 | No. It is short |
+| 12 | 1:00.9 | No. "What for?" is a real open question |
+
+## Round 7, Orchestrator, 2026-12-25
+
+Lines 1, 2 and 9 use the Researcher's round 6 wording exactly, so accuracy stands. Taken from the Retention Editor: the line 9 sign now reads "194 MPH, EARLIER. 130 MPH, WHEN STOPPED", which says what F52 says. Not taken: the two voice suggestions, which do not block and would need another accuracy check. Ernesto's approval depended on the text matching. Lines 1 and 2 did not match, so the three changed lines go back to Ernesto.

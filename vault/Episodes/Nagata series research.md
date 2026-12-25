@@ -80,7 +80,7 @@ Shared by [[Nagata 1]], [[Nagata 2]] and [[Nagata 3]]. Copied on 2026-12-25 from
 | 130 mph | Police account in court, per Max Power | What the court heard |
 | 120 mph | What he says he admitted, per Top Gear | Conflicts with 130 |
 
-Safe wording for the narration: “somewhere between 192 and 197”. The target was 200 mph.
+Safe wording for the narration: reports say 194 or 197. The magazine prints 194 for 310 km/h, which is 192.6; never credit 192 to it. The target was 200 mph.
 
 ### Part 3: the engineering and the legacy
 
