@@ -4,7 +4,7 @@ from docx import Document
 from docx.shared import Pt
 T=M.T;s1=lambda x:f"{x:.2f}"
 # ---------------------------------------------------------------- the building blocks every prompt is made of
-STYLE="Stylised 3D cartoon animation, premium animated mini-documentary. Flat-shaded characters with one dark ink outline, big readable heads, real 3D sets and vehicles, blue shadows, warm light, no blur."
+STYLE="Stylised 3D cartoon animation, premium animated mini-documentary. Flat-shaded characters with one dark ink outline, large egg-shaped heads, small bodies, thin black arms and legs, real 3D sets and vehicles, blue shadows, warm light, no blur."
 FORMAT="Vertical 9:16, 1080x1920, 30 fps. Keep the band from 62 to 78 percent of the height free of faces and hands (captions go there)."
 NEVER="Must not appear: any logo, badge, brand name, company sign, number plate, readable document, watermark or caption text; any real person's likeness; lip-synced speech; photorealism; archive-film look; extra fingers or duplicate characters."
 CH={
@@ -13,10 +13,10 @@ CH={
 "NM":"Nagata, dealership mechanic: the same young man, same hair and oil smear, plain blue one-piece overalls with a belt, nothing written on them",
 "NT":"Nagata at Trust by day: the same man as a young adult, same hair and oil smear, plain grey work jacket over a white T-shirt, dark blue trousers, no name tag",
 "NN":"Nagata after hours: the same man, same hair and oil smear, dark red oily T-shirt, dark blue trousers",
-"N9":"Nagata in 1998: the same man, older, same hair and oil smear, plain clothes of his own workshop with no logo",
-"SA":"Senior person A: navy suit, dark red tie, parted hair, upper half of the face hidden in shadow",
-"SB":"Senior person B: brown suit, teal tie, receding hair, upper half of the face hidden in shadow",
-"DM":"Toyota dealership manager: middle-aged, white shirt, green tie, pen in the pocket, friendly, no badge",
+"N9":"Nagata in 1998: the same man, older, same hair and oil smear, black zip jacket with gold stripes over a red T-shirt, no logo",
+"SA":"Senior person A: tall, navy suit, dark red tie, grey parted hair, upper half of the face hidden in shadow",
+"SB":"Senior person B: shorter, brown suit, teal tie, dark parted hair, upper half of the face hidden in shadow",
+"DM":"Toyota dealership manager: middle-aged, round glasses, white shirt, green tie, pen in the pocket, friendly, no badge",
 "PU":"two pupils in plain school uniform",
 "WK":"workmates in plain work clothes, no names"}
 CHREF=[("Nagata, all ages","NF NS NM NT NN N9","One face through every year. The hair and the smear of oil are the two marks that never change; only the clothes and the age change. This is a cartoon character, not a portrait of the real man. Expressions: calm, focused, a small grin. Never a villain and never a clown."),

@@ -52,6 +52,7 @@ def srt(p):
     while i<len(W):                                        # whole phrases, for the upload
         j=i
         while j+1<len(W) and not re.search(r"[.,:?]$",W[j][1]) and j-i<6: j+=1
+        if j+1<len(W) and re.search(r"[.,:?]$",W[j+1][1]) and not re.search(r"[.,:?]$",W[j][1]): j+=1   # no lone word on the next line
         b=W[j+1][0] if j+1<len(W) and W[j+1][2]==W[j][2] else W[j][2]
         n+=1;o.append(f"{n}\n{g(W[i][0])} --> {g(b)}\n{' '.join(x[1] for x in W[i:j+1]).replace('nineteen ninety-one','1991')}\n");i=j+1
     p.write_text("\n".join(o))
@@ -168,7 +169,7 @@ def sound():
     P("double",.45,.42,"card",.16);P("double",1.42,.42,"whoosh",.7)
     for q in(2.3,2.75,3.2): P("double",q,.22,"ratchet",.15)
     P("know",.86,.62,"clunk",.35);P("know",.87,.32,"low",1.0)
-    P("name",.9,.24,"riser",1.82);P("name",2.75,.95,"boom",1.0);P("name",3.85,.42,"shutter",.95);P("name",4.75,.48,"clunk",.3);P("name",4.2,.22,"bell",1.4)
+    P("name",.9,.24,"riser",1.82);P("name",2.75,.55,"boom",1.0);P("name",3.85,.42,"shutter",.95);P("name",4.75,.48,"clunk",.3);P("name",4.2,.22,"bell",1.4)
     P("gtr",.1,.25,"paper",.35);P("gtr",2.0,.18,"whoosh",.6);P("gtr",3.34,.50,"thud",.25)
     P("supra",.05,.46,"cloth",.6);P("supra",.95,.30,"click",.12);put(at("supra",.95),fade(engine(1.25,1.0,3.6,.45)*np.exp(-tt(1.25)*.7),.03,.3),.36)
     P("map",.05,.30,"whoosh",1.4);P("map",1.38,.32,"thud",.2);P("court",0,.42,"thud",.35);P("court",.02,.24,"low",1.0)
@@ -177,7 +178,7 @@ def sound():
     m=music();s=s[:N];R=rms(v);env=np.convolve(np.abs(v),np.ones(4800)/4800,"same");duck=1-.45*np.clip(env/(.6*R),0,1)    # music and effects step back a little under every word
     m*=.24*R/rms(m);s*=.30*R/rms(s);cap=.55*np.abs(v).max();s=cap*np.tanh(s/cap);m*=duck;s*=1-.35*(1-duck)/.45
     print("music %.1f dB, effects %.1f dB against the voice"%(20*np.log10(rms(m)/R),20*np.log10(rms(s)/R)));mix=v+s+m;mix[-int(.05*SR):]*=np.linspace(1,0,int(.05*SR));sf.write(OUT/"raw.wav",mix/max(1,np.abs(mix).max()/.95),SR);sf.write(OUT/"voice_only.wav",v/np.abs(v).max()*.9,SR)
-    subprocess.run(["ffmpeg","-y","-v","error","-i",OUT/"raw.wav","-af","loudnorm=I=-14:TP=-1.5:LRA=9,volume=1.2dB,alimiter=limit=0.84:level=false","-ar",str(SR),OUT/"mix.wav"],check=True)
+    subprocess.run(["ffmpeg","-y","-v","error","-i",OUT/"raw.wav","-af","loudnorm=I=-14:TP=-1.5:LRA=9,volume=2.0dB,alimiter=limit=0.84:level=false","-ar",str(SR),OUT/"mix.wav"],check=True)
 def film(half):
     d=OUT/"nagata1"/("shots_preview" if half else "shots");args=[];flt=[];n=len(SH)
     for i,(k,c) in enumerate(SH): args+=["-i",next(d.glob(f"[0-9][0-9]_{k}.mp4"))];flt.append(f"[{i}:v]trim=end_frame={c},setpts=PTS-STARTPTS,scale=1080:1920,setsar=1[v{i}]")
