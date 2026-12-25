@@ -23,5 +23,5 @@ L=[
 ("track","Almost ten years after the arrest, he's on a test track, chasing a bigger number.",.10),
 ("sorry","By one report, that attempt ends with him apologising.",.12),
 ("end","What for? That's part three.",0)]
-json.dump({"en":{"voice":"am_puck","speed":1.18,"say":{"310":"three hundred and ten","130 miles":"one thirty miles","at 130":"at one thirty","190 pounds":"one hundred ninety pounds","for 200":"for two hundred","of 200":"of two hundred","197":"one ninety-seven","186":"one hundred eighty-six","28":"twenty-eight","Supra's":"Sooprah's","lifting":"lifting"},"lines":L}},open("s.json","w"))
+json.dump({"en":{"voice":"am_puck","speed":1.18,"say":{"dashboard read ":"dashboard red ","Then three":"Then, three","He has since":"He, has since","By one report":"Buy one report","310":"three hundred and ten","130 miles":"one thirty miles","at 130":"at one thirty","190 pounds":"one hundred ninety pounds","for 200":"for two hundred","of 200":"of two hundred","197":"one ninety-seven","186":"one hundred eighty-six","28":"twenty-eight","Supra's":"Sooprah's","lifting":"lifting"},"lines":L}},open("s.json","w"))
 print(sum(len(l[1].split()) for l in L),"words",sum(l[2] for l in L),"s of air")

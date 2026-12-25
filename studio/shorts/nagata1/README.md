@@ -9,4 +9,3 @@
 5. `python3 package.py` writes the nine-part production package from the same timing.
 
 `out/` is not in the repository. The finished film is in the project files under `shorts/nagata-part1/`.
-Part 2 (`../nagata2/`) is a script draft only: nothing is animated until Ernesto has reacted to part 1.
