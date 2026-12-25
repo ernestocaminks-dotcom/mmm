@@ -1,0 +1,86 @@
+{
+ "en": {
+  "voice": "am_puck",
+  "speed": 1.12,
+  "lines": [
+   [
+    "hook",
+    "This junk shop coat just robbed an entire town hall.",
+    0.05,
+    "This|junk shop|coat|just robbed|an entire|town hall"
+   ],
+   [
+    "fake",
+    "That's no captain in there. It's an ex-con, in the wrong hat.",
+    0.08,
+    "That's|no captain|in there|It's an|ex-con,|in the|wrong hat"
+   ],
+   [
+    "mock",
+    "Berlin's cops already kicked him out. Get lost, shoe guy.",
+    0.1,
+    "Berlin's|cops|already|kicked|him out|Get lost,|shoe guy"
+   ],
+   [
+    "street",
+    "So he dresses up, and stops some soldiers. You lot, with me.",
+    0.08,
+    "So he|dresses up,|and stops|some|soldiers|You lot,|with me"
+   ],
+   [
+    "train",
+    "Ten of them follow him onto a train. He buys them beer.",
+    0.1,
+    "Ten>10|of them|follow him|onto|a train|He buys|them beer"
+   ],
+   [
+    "phone",
+    "The mayor wants to phone Berlin. He already shut the post office.",
+    0.12,
+    "The mayor|wants to|phone|Berlin|He already|shut|the post|office"
+   ],
+   [
+    "plan",
+    "He says he only came for a passport. They don't do passports here.",
+    0.15,
+    "He says|he only|came for|a passport|They|don't do|passports|here"
+   ],
+   [
+    "see",
+    "You see, a soldier obeys the coat, not the man. Nobody checks who's inside.",
+    0.1,
+    "You see,|a soldier|obeys|the coat,|not|the man|Nobody|checks|who's|inside"
+   ],
+   [
+    "cash",
+    "So he takes the cash, and signs for it, with his prison warden's name.",
+    0.12,
+    "So he|takes|the cash,|and signs|for it,|with his|prison|warden's|name"
+   ],
+   [
+    "guard",
+    "Stay here, he tells them. Then he catches a train.",
+    0.1,
+    "Stay here,|he tells|them|Then he|catches|a train"
+   ],
+   [
+    "caught",
+    "Ten days later, an old cellmate rats him out. Four years.",
+    0.1,
+    "Ten days>10 DAYS|later,|an old|cellmate|rats|him out|Four years>4 YEARS"
+   ],
+   [
+    "kaiser",
+    "The Kaiser? They say he laughed. Pardoned.",
+    0.08,
+    "The|Kaiser?|They say|he laughed|Pardoned"
+   ],
+   [
+    "end",
+    "Now he's on tour, telling everyone how",
+    0,
+    "Now he's|on tour,|telling|everyone|how"
+   ]
+  ]
+ }
+}
