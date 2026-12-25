@@ -484,3 +484,15 @@ The Researcher's line 9 sign and the Retention Editor's line 1 sign are in, word
 ## Script approval, Ernesto, 2026-12-25, ninth draft: APPROVED
 
 Chose "Approve and fix both 194s" on the approval card. The line 4 sign labels 194 as Top Gear's and 197 as CAR's, and the episode title is "310 km/h on the Display, 130 mph in Court". Both follow the wording the reviewers proposed in round 10. No spoken word changed.
+
+Ernesto, in words, the same minute:
+
+> Approve Part 2 and make the two remaining 194 references consistent.
+>
+> Use the title "310 km/h on the Display, 130 mph in Court".
+>
+> Keep 194 on the later sign only if it is clearly attributed to Top Gear as its reported figure, separate from Max Power's 310 km/h dashboard reading. Do not present either figure as an independently verified top speed.
+>
+> Don't change anything else. Then lock the script.
+
+The line 4 sign now starts REPORTED TOP SPEEDS instead of TOP SPEED, keeps the DISPUTED stamp, and names Top Gear beside 194. The script is locked.
