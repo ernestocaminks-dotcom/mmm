@@ -6,11 +6,11 @@ for l in (P, REW, CAP): l.clear()
 SEG.clear(); N.clear()
 start(av[1] if len(av) > 1 else "/home/user/bl/fr4", dict(float=3.5, tuba=2.85, drum=2.6, guard=2.95, royal=3.3, again=3.0))
 play("float", 0); CAP.append((1.75, now(), "WHO STARTED|*THIS?*", 1600, 128)); rew([("float", 0, N["float"])], 18, 0, 7); prev = 7
-for s, nxt, cap, at, y, z in (("tuba", 11, "*THE TUBA?*", 1.75, 1660, 146), ("drum", 14, "*THE DRUMMER?*", 1.45, 1650, 114), ("guard", 18, "*THE GUARD?*", 2.10, 1600, 146)):
+for s, nxt, cap, at, y, z in (("tuba", 11, "*THE TUBA?*", 1.75, 800, 150), ("drum", 14, "*THE DRUMMER?*", 1.45, 1650, 114), ("guard", 18, "*THE GUARD?*", 2.10, 1600, 146)):
     play(s, hold=4 if s != "tuba" else 0); CAP.append((SEG[s] + at, now(), cap, y, z)); rew([(s, 0, N[s])], 14, prev, nxt); prev = nxt
 play("royal"); CAP.append((SEG["royal"] + 2.42, now(), "*THE KING.*", 1580, 165)); FF = now()
 for s, a, b, sp in (("guard", 40, 56, 1.8), ("drum", 18, 48, 3), ("tuba", 8, 62, 5), ("float", 0, 26, 2.6)): play(s, a, b, 0, sp)
-FFE = now(); play("again"); CAP.append((SEG["again"] + 1.25, now(), "SO... WHOSE|*FAULT* IS IT?", 300, 120))
+FFE = now(); play("again"); CAP.append((SEG["again"] + 1.20, SEG["again"] + 2.54, "SO... WHOSE|*FAULT* IS IT?", 300, 120))
 env = lambda x, d, a=60, r=20: np.minimum(1, x * a) * np.minimum(1, (d - x) * r)
 def brass(m, w, g=1., vib=.0):
     x = tt(w); p = 2 * np.pi * np.cumsum(hz(m) * (1 + vib * np.sin(2 * np.pi * 5.5 * x))) / SR; b = np.minimum(1, x * 25) * np.exp(-x * .8); return sum(np.sin(k * p) / k ** (1.9 - .7 * b) for k in range(1, 9)) * env(x, w, 90, 25) * g
