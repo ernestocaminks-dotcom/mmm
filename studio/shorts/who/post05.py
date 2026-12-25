@@ -4,7 +4,7 @@ from post04 import march, pop, boing, brass, hz, note, squeak, clank, toot, add_
 av = sys.argv; OUT = av[2] if len(av) > 2 else str(VO / "who_started_this_05.mp4")
 for l in (P, REW, CAP): l.clear()
 SEG.clear(); N.clear()
-start(av[1] if len(av) > 1 else "/home/user/bl/fr5", dict(flood=3.0, lobby=2.75, shh=2.15, blame=2.6, candy=3.9, again=3.3))
+start(av[1] if len(av) > 1 else "/home/user/bl/fr5", dict(flood=3.0, lobby=2.75, shh=2.05, blame=2.6, candy=3.9, again=3.3))
 play("flood", 0); CAP.append((1.25, now(), "WHO STARTED|*THIS?*", 1560, 128)); rew([("flood", 0, N["flood"])], 18, 0, 6); prev = 6
 for s, nxt, cap, at, y, z in (("lobby", 9, "*THE SELLER?*", 1.72, 1600, 138), ("shh", 12, "*THE AUDIENCE?*", .95, 1660, 106), ("blame", 15, "*THE MAN?*", 1.62, 1640, 150)):
     play(s, hold=3); CAP.append((SEG[s] + at, now(), cap, y, z)); rew([(s, 0, N[s])], 14, prev, nxt); prev = nxt

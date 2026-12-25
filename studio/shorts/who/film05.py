@@ -101,14 +101,14 @@ def flood():
     def yf(t): return lerp(.7, -5.2, 1 - (1 - cl(t / 2.1)) ** 2.2)
     def H(x, s_, t): W = 2.7 + 2.3 * cl((6 - (yf(t) + s_)) / 7); e = 1 - cl(abs(x) / W) ** 3; return max(0, (1.75 * cl(s_ / 1.7) ** .55 + .75 * math.exp(-((s_ - 2.2) / 1.1) ** 2) * (1 - ss(1.2, 2.2, t))) * e + .10 * math.sin(2.2 * x + 3 * s_ - 7 * t) * (1 - ss(1.4, 2.2, t)))
     def pose(t):
-        F = yf(t); mv = 1 - ss(1.5, 2.2, t); sq = lambda x, y: (x * (.56 + .44 * cl((6 - (F + y)) / 6)) if F + y > 0 else x)
+        F = yf(t); mv = 1 - .78 * ss(1.5, 2.2, t); sq = lambda x, y: (x * (.56 + .44 * cl((6 - (F + y)) / 6)) if F + y > 0 else x)
         fl.put(lambda x, y: (V((sq(x, y), F + y, H(x, y, t) - .32)), 1.) if H(x, y, t) > .12 else None, spin=3 * (F - .7) * -.35); up = lambda x, s_: V((x, F + s_, H(x, s_, t))); bob = .12 * math.sin(9 * t) * mv
         a = up(-.95, 2.7); Mg = T(a + V((0, 0, bob - .15))) @ R('X', .10 * math.sin(8 * t) * mv + .06) @ R('Y', .05 * math.sin(6 * t) * mv); sg.put(Mg); chew_ = math.sin(15 * t); g.pose(root=Mg @ T((0, -.06, SEAT_Z)), hip=-.10, feet=GL, arms=((.34, -.42, .95), (-.34, -.42, .95)), smile=1, mouth=(.05, .07 + .05 * chew_), look=(.0, .1) if t < 2.0 else (-.7, 0), head=(0, 0, .06 * math.sin(7 * t)), brow=(.4, .3), blink=1 if 1.2 < t < 1.32 else 0); cd.hide()
         b = up(.62, 2.5); Mm = T(b + V((0, 0, -bob - .15))) @ R('X', .14 * math.sin(8 * t + 1) * mv) @ R('Y', -.08 * math.sin(7 * t) * mv - .1); sm.put(Mm); m.pose(root=Mm @ T((0, -.06, SEAT_Z)), hip=-.10, feet=LEGS, arms=flail(t, 1, 4) if t < 2.0 else ((.52, -.2, .5), (-.52, -.2, .5)), mouth=(.8, 1) if t < 2.1 else (0, .16), smile=-1, eye=1.3 if t < 2.1 else 1.05, brow=(1, -.8), look=(0, 0) if t < 2.2 else (.8, .1), head=(.2 * math.sin(6 * t) * mv + .35 * ss(2.1, 2.3, t), 0, 0)); w.put(ZERO)
         c = up(2.45, 3.6); Mc = T(c + V((0, 0, bob * .8 - .75))) @ R('Z', -.25) @ R('Y', .10 * math.sin(6 * t + 2) * mv + .10) @ R('X', .08 * math.sin(7 * t) * mv); ct.put(Mc, 1., 1, 1.1, False, ZERO); d = up(-2.5, 3.7); s.pose(d + V((0, 0, .1 - bob)), .3, hip=-.05, lean=(.1 * math.sin(7 * t) * mv, .12 * math.sin(9 * t) * mv), arms=((.62, -.2, 1.45 + .15 * math.sin(12 * t) * mv), (-.62, -.2, 1.45 - .15 * math.sin(12 * t) * mv)), mouth=(.8, 1) if t < 2.2 else (.2, .3), eye=1.25, brow=(1, -.6), look=(.3, 0)); ct.lv.put(s.QL)
         for i, (P, x, s_) in enumerate(zip(fs, (-1.85, 1.75, -.2, -3.1, 3.3, 1.95), (4.9, 5.6, 5.4, 6.4, 5.9, 1.7))):
             q = up(x, s_) + V((0, 0, -.95 + .14 * math.sin(8 * t + i * 1.3) * mv - (.35 if i == 5 else 0))); P.pose(q, .3 * math.sin(i * 2), lean=(.12 * math.sin(7 * t + i) * mv, .1 * math.sin(6 * t + i) * mv), arms=((.42, -.15, 1.75 + .1 * math.sin(11 * t + i)), (-.42, -.15, 1.75 - .1 * math.sin(11 * t + i))) if t < 2.3 or i % 2 else ((.5, -.3, 1.0), (-.5, -.3, 1.0)), mouth=(.8, 1) if t < 2.2 else (.3, .35), eye=1.25, brow=(1, -.7), look=(0, .2), blink=1 if 2.4 + .1 * i < t < 2.52 + .1 * i else 0)
-        [x.put(t) for x in B]; bk.put(ZERO); k = ss(0, 1.9, t); cam(V((lerp(.5, 0, k), lerp(-8.6, -11.2, k), lerp(1.9, 2.7, k))) + f1.shake(t, 0, .10, 3), V((0, 1, lerp(3.2, 2.9, k))), lerp(29, 30, k), .03 * math.sin(3 * t) * mv)
+        [x.put(t) for x in B]; bk.put(ZERO); k = ss(0, 1.9, t); cam(V((lerp(.5, 0, k), lerp(-7.6, -9.3, k), lerp(1.9, 2.9, k))) + f1.shake(t, 0, .10, 3), V((lerp(-.1, -.05, k), 1, lerp(3.3, 3.0, k))), lerp(29, 30, k), .03 * math.sin(3 * t) * mv)
     return 3.0, pose
 # 2 ------------------------------------------------------------------------------------------
 def lobby():
@@ -142,7 +142,7 @@ def shh():
         lift = t - B1 - .22; w.put(m.H @ R('X', .25 * bl * (1 + .3 * math.sin(50 * t))) if lift < 0 else T(fly(m.H.translation + V((0, -.1, 0)), (-.9, -2.2, 4.6), lift, 5)) @ R('X', 5 * lift) @ R('Y', 3 * lift)); bk.put(m.B @ T((.02, -.48, .62)) if t < B1 else T(fly((.55, -.6, .7), (1.7, -2.0, 1.4), t - B1, 9)) @ R('X', 5 * (t - B1)))
         for o, x, z, d, v in lines: u = (t * v * 2.2 + d * 3) % 1; put(o, T((x * (1 + .25 * u), 4.2 - 7.5 * u, z)) @ R('X', math.pi / 2) @ S(.7, .7, .8) if bl > .3 and abs(x * (1 + .25 * u) - .55) > .45 else ZERO)
         bag.put(g.B @ BAG); [x.put(t) for x in B]; sp.put(t); z = ss(.05, B1, t); cam(V((-.05, lerp(-5.6, -5.0, z), 2.05)) + f1.shake(t, B1, .10, 1.8) * (t < 1.75), V((0, 1, lerp(1.72, 1.80, z))), 30, .03 * math.sin(4 * t) * bl)
-    return 2.15, pose
+    return 2.05, pose
 # 4 ------------------------------------------------------------------------------------------
 def two(cx, gl=True):
     scene(sun=(0, .5, -1), power=.5, sky=("#5A3FA0", "#C98BD8")); fontset(); A = hall(); g, m = granny(), man(); sg, sm = seat(), seat(); sg.put(T((-.80, 0, 0))); sm.put(T((.55, 0, 0))); return A, g, m, wig(), bucket()
