@@ -480,3 +480,7 @@ The article never gives 193. The exact conversion is 310 / 1.609344 = 192.6, so 
 ## Round 10, Orchestrator, 2026-12-25
 
 The Researcher's line 9 sign and the Retention Editor's line 1 sign are in, word for word. Line 4 and the episode title wait for Ernesto.
+
+## Script approval, Ernesto, 2026-12-25, ninth draft: APPROVED
+
+Chose "Approve and fix both 194s" on the approval card. The line 4 sign labels 194 as Top Gear's and 197 as CAR's, and the episode title is "310 km/h on the Display, 130 mph in Court". Both follow the wording the reviewers proposed in round 10. No spoken word changed.

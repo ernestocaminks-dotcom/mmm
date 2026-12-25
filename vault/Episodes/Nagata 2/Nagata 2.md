@@ -1,15 +1,15 @@
 ---
 type: "episode"
-title: "194 on the Display, 130 in Court"
+title: "310 km/h on the Display, 130 mph in Court"
 series: "Smokey Nagata"
-stage: "5 Script approval"
-owner: "Orchestrator"
+stage: "6 Production"
+owner: "Producer"
 waiting_on: "Ernesto"
-next_step: "Approve the ninth draft, and say whether the line 4 sign and the title may follow the correction"
+next_step: "Watch the new Nagata 1 and react to it; Part 2 production starts after that"
 rejections: 9
 retention_pass: 2026-12-25
 accuracy_pass: 2026-12-25
-script_approved:
+script_approved: 2026-12-25
 quality_pass:
 video_approved:
 published:
@@ -23,10 +23,10 @@ subs_gained:
 legacy: false
 updated: 2026-12-25
 ---
-# Nagata 2: 194 on the Display, 130 in Court
+# Nagata 2: 310 km/h on the Display, 130 mph in Court
 
 [[Nagata 2 Research|Research]] · [[Nagata 2 Script|Script]] · [[Nagata 2 Feedback|Feedback]] · [[Nagata 2 Production|Production]] · [[Nagata 2 Publishing|Publishing]]
 
 The gold RB26 Supra on the A1(M), 4 November 1998. The car's display said one speed, the court heard another.
 
-No animation until Ernesto has reacted to [[Nagata 1]] and approved this script.
+No animation until Ernesto has reacted to [[Nagata 1]]. The script was approved on 2026-12-25.

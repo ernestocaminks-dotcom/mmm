@@ -6,7 +6,7 @@ episode: "[[Nagata 2]]"
 
 Draft texts, matched to the ninth script draft of 2026-12-25. Not reviewed.
 
-**Episode title:** 194 on the Display, 130 in Court. Wherever viewers see it, it needs the stamp REPORTED, MAX POWER.
+**Episode title:** 310 km/h on the Display, 130 mph in Court. Wherever viewers see it, it needs the stamp REPORTED, MAX POWER.
 
 **Title (recommended):** Reported: 310 km/h on His Supra's Display, 130 mph in Court
 
