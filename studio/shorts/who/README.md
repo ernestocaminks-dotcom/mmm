@@ -24,6 +24,16 @@ Our own format. Every film opens on a huge, absurd disaster, then rewinds one st
 | `kit.py` | people, animals, donut, town, light, camera |
 | `film01.py` | the eight shots of film 01 |
 | `film02.py` | the seven shots of film 02: elephant, circus, restaurant, kitchen |
+| `film03.py`, `film04.py`, `film05.py` | museum and dinosaur; king and gum (glass-like bubble, splats, gum on the lens); cinema and popcorn (heaps riding a height field) |
 | `edit.py` | shared: timeline, rewinds, titles, sound effects, chase band, final mix |
-| `post.py`, `post02.py` | cuts and sounds of each film |
+| `post.py`, `post02.py` .. `post05.py` | cuts and sounds of each film |
 | `upload_01.md`, `upload_02.md` | texts for each network |
+| `tools/` | `stills.sh` (test pictures on one sheet), `animatic.sh` (every third frame, small, about 3 minutes), `sheet.py` (contact sheet of an MP4), `peek.py` (finished frames side by side), `fill.py` (turns an animatic into full frame numbers so `STILL=` can test titles) |
+
+**New machine, for any film that uses this kit**
+- `uv venv -p 3.13 /home/user/bl/v` and install `bpy numpy pillow` in it. The paths `/home/user/bl/v/bin/python` and `/home/user/bl/fr..` are written in the scripts.
+- Sound and editing need Python with `numpy scipy librosa soundfile pillow`, plus `ffmpeg`.
+- In a film: `from kit import *`, `scene()`, `add()` once per object, `put(object, matrix)` every frame, `cam()`, and `run(SHOTS, folder)`. A new film can live in another folder if it puts this one on `sys.path`.
+- Two shots at a time on 4 cores is fastest. A 22 second film takes 75 to 90 minutes, a 60 second one 3.5 to 4 hours. Always look at stills, then the animatic, then render.
+
+**Learned by looking closely:** `brow[1]` negative is worried, positive is angry. Bodies overlap when people hang from each other: check a still of each contact. Titles must not cover the last gag. Default font for signs, the heavy one merges at small sizes. Nothing thin and bright near the lens.
