@@ -40,6 +40,16 @@ views:
     groupBy:
       property: note.stage
       direction: ASC
+    groupOrder:
+      - "1 Topic"
+      - "2 Research"
+      - "3 Script"
+      - "4 Script review"
+      - "5 Script approval"
+      - "6 Production"
+      - "7 Quality check"
+      - "8 Video approval"
+      - "9 Published"
     order:
       - file.name
       - owner
