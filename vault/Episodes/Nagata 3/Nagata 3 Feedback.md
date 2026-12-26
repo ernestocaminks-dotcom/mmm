@@ -157,4 +157,8 @@ Line 7 returns to this scene, so it takes the same light.
 
 ## After the reviews, 2026-12-26
 
-The line cut asked for in retention round 2 and the four sign and picture fixes from the accuracy review were applied word for word. No voice line changed after those reviews. Waiting for Ernesto.
+The line cut asked for in retention round 2 and the four sign and picture fixes from the accuracy review were applied word for word. No voice line changed after those reviews.
+
+## Ernesto, 2026-12-26
+
+Chose "Approve and lock it" for the script "The Apology at 222 mph". This approves the script only, not a video or post texts.

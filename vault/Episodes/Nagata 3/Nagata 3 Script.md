@@ -4,8 +4,8 @@ episode: "[[Nagata 3]]"
 ---
 # Nagata 3 Script
 
-> [!warning] Draft 3, not approved
-> Written 2026-12-26 from [[Nagata 3 Research]]. Rewritten the same day after rounds 1 and 2 in [[Nagata 3 Feedback]]. Passed retention and accuracy; not approved by Ernesto.
+> [!important] Locked
+> Approved and locked by Ernesto on 2026-12-26. Nobody changes a word, sign or stamp without Ernesto's yes in chat. Written from [[Nagata 3 Research]]; reviews are in [[Nagata 3 Feedback]].
 
 175 written words, 203 spoken: 58.0 seconds at 3.5 words a second. Counted by program with every figure read in full, "two hundred and twenty-two" as five words, and G T R as three. 2013 and 2020 are "twenty thirteen" and "twenty twenty". The limit is 245.
 
