@@ -623,3 +623,59 @@ Read at 10 frames a second around every cut. Spelling matches the locked script 
 - Sources and licences of the music and other effects. The film on a real phone.
 
 After fixes 1 and 2, only 1:01 to the end needs a new check, plus loudness and file.
+
+## Quality check 2, Quality Controller, 2026-12-26
+
+**Verdict:** PASS. Both must-fix faults of [[#Quality check 1, Quality Controller, 2026-12-25|quality check 1]] are gone and no new must-fix fault was found. Nobody has listened to the film: a person has to.
+
+Checked: `nagata_part2_v2.mp4`, 61,207,228 bytes, against version 1 and the locked script.
+
+### What changed, by program
+
+All 2,079 frames of both versions were compared.
+
+- Changed picture: 0:44.9 to 0:48.2 (cell), 0:53.07 to 0:53.7 (folder), 0:56.8 to 0:58.8 (calendar), 1:01.0 to the end (line 12).
+- Encoder noise only, 45 dB or better: 0:43.7 to 0:44.9, 0:49.6 to 0:49.7, 0:51.8 to 0:53.07, 0:53.8 to 0:56.8, 1:00.2 to 1:00.9.
+- Every other frame is identical, so the results of quality check 1 still stand there.
+
+### Faults of quality check 1
+
+| # | Result | Seen in the frames |
+|---|---|---|
+| 1 | Fixed | The 2008 car is gold in all three shots: under the cover, on the ring and on the end card. Riveted arch flares, bonnet vents, front fins and a splitter set it apart from the 1998 car |
+| 2 | Fixed | Behind the gauge: a curving, unlit track with fields and a pale dawn sky. No gantry, road sign, frost or night motorway. REPORTED stays, 1:05.2 to 1:07.7 |
+| 3 | Fixed | Captions sit on his jacket through the whole cell shot |
+| 4 | Fixed | No car through the cloth, compared with version 1 at 1:01.6 and 1:02.3 with the brightness raised |
+| 5 | Fixed | Smaller pages, numbered up to 28, none mirrored: they only turn. The 28 on the calendar is clear from about 0:58.5, and the car stays visible |
+| 6 | Fixed | The four-line sign has gone by 0:53.17. WE FOUND NO COURT RECORD is fully readable from 0:53.2 to about 0:54.65, 1.45 s, now alone |
+| 7 | Improved | Voice 4.0 to 6.5 dB above everything else from 0:08 to 0:23, against 2.6 to 5.8 dB before. Everything under the voice fell by 0.6 to 1.3 dB. That is an estimate of the whole bed, so it neither proves nor disproves the 2.5 dB given for the engine alone |
+
+### Signs in the changed shots
+
+HIS WORDS, HOW MANY YEARS?, WE FOUND NO COURT RECORD, 28-DAY DRIVING BAN, 2008, REPORTED, WHAT FOR? and PART 3 are spelled as in the locked script. No caption covers a sign. No wrong hands, logo or number plate seen.
+
+### Optional, none blocks the film
+
+| # | Time | Point | Fix | Who |
+|---|---|---|---|---|
+| 1 | 0:46.6 to 0:48.0 | HOW MANY YEARS? covers the tip of his hair, and HIS WORDS covers the top of the first tally group. Face clear | Move the sign up slightly | Producer |
+| 2 | 0:53.1 to 0:53.5 | REPORTED, MAX POWER fades with the four-line sign, about 0.3 s before "came first" ends. It was up for 4.8 s and the voice says "It says" | Hold the stamp alone to 0:53.5 | Producer |
+| 3 | 0:57.0 to 0:58.3 | The falling pages overlap, so few single numbers can be read | None needed: the sign and the final 28 carry the fact | Producer |
+
+### Speech, sound, file, texts
+
+- **Speech:** faster-whisper medium.en returned all 224 written words, none missing or added. The only differences are spelling: kilometers, Smoky, 10, apologizing. With digits blocked it wrote "one-thirty" in lines 1 and 9.
+- **Sound:** -14.2 LUFS, true peak -1.4 dB, range 2.3 LU. Full silence 0:53.5 to 0:54.7, on purpose. The last word ends about 1:08.8, then a tail near -36 dB to the end.
+- **File:** 1080x1920, 30 frames a second, 69.3 s, 2,079 frames, H.264 High, AAC 48 kHz mono, 61.2 MB. No black or frozen stretch found.
+- **Captions file:** unchanged, the script word for word. Voice starts match version 1, so it is still in sync.
+- **Texts:** title, description and pinned comment in `upload.md` equal [[Nagata 2 Publishing]], engine credit included. The publishing note says the description and pinned comment still need Ernesto's yes.
+
+### Accuracy
+
+- The [Option report](https://topsecret-jpn.com/projects-archive/ts8012v-supra/) was opened again. It calls the car gold (「金色の戦闘機」), lists a wide body kit (「ワイドボディキット」) and puts the run at Nardò on 16 March at 6 in the morning, at dawn. The new pictures agree. F55 records only the colour: the Researcher may add the wide body and the hour.
+
+### Not checked
+
+- Nobody heard it. A person must listen for "read" said as "red" in line 1, "it reports", "Nagata", the engine against the voice from 0:08 to 0:23, and the last line.
+- The Max Power page, the engine recording's page and licence, and the music and effects licences, as in quality check 1. No other source was opened again, because no other claim changed.
+- The film on a real phone.

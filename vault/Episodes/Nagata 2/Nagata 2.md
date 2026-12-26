@@ -2,15 +2,15 @@
 type: "episode"
 title: "310 km/h on the Display, 130 mph in Court"
 series: "Smokey Nagata"
-stage: "7 Quality check"
-owner: "Producer"
-waiting_on: "Producer"
-next_step: "Fix two pictures in line 12, then check the changed shots again"
+stage: "8 Video approval"
+owner: "Orchestrator"
+waiting_on: "Ernesto"
+next_step: "Watch and listen to version 2, then approve the video, description and pinned comment"
 rejections: 10
 retention_pass: 2026-12-25
 accuracy_pass: 2026-12-25
 script_approved: 2026-12-25
-quality_pass:
+quality_pass: 2026-12-26
 video_approved:
 published:
 video_url:
@@ -21,7 +21,7 @@ stayed_pct:
 avg_viewed_pct:
 subs_gained:
 legacy: false
-updated: 2026-12-25
+updated: 2026-12-26
 ---
 # Nagata 2: 310 km/h on the Display, 130 mph in Court
 
