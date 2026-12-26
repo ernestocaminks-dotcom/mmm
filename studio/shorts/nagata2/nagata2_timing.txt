@@ -13,9 +13,10 @@ mirror     1.6000 1
 cops       2.8667 1
 gentle     1.7333 1
 duo        2.3667 1
-tapeout    1.7333 1
-slot       3.0000 1
+tapeout    1.2 1
+slot       1.4 1
 speed      2.8667 1
+hide       2.5 1
 cell       3.3333 1
 court      3.5333 1
 folder     2.9000 1

@@ -1,6 +1,6 @@
 # Smokey Nagata, part 2: 310 km/h on the Display, 130 mph in Court
 
-69.3 seconds, 27 shots, vertical. The script is locked: `vault/Episodes/Nagata 2/Nagata 2 Script.md`. Nobody changes a word, sign or stamp without Ernesto's yes.
+69.7 seconds, 28 shots (version 3, new tape line), vertical. The script is locked: `vault/Episodes/Nagata 2/Nagata 2 Script.md`. Nobody changes a word, sign or stamp without Ernesto's yes.
 
 1. Engine copy as in part 1: copy the skill folder to `/tmp/eng`, then `python3 ../nagata1/apply_cast.py /tmp/eng` and `python3 ../nagata1/cinema.py /tmp/eng`. The cast has two new people: `nagata_2020` (older) and `wpc` (policewoman).
 2. `EGL_PLATFORM=surfaceless python3 /tmp/eng/scripts/short.py shot nagata2.cpp <shot>` for each shot in `nagata2_timing.txt` (about 1 h 45 min for all on 4 cores, four at a time).
