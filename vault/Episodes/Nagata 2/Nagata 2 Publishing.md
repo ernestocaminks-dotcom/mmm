@@ -18,9 +18,11 @@ Alternatives, not chosen:
 
 November 1998: Japanese tuner Kazuhiko "Smokey" Nagata takes a gold Supra onto the A1(M) in England, aiming for 200 mph. Max Power magazine reported a dashboard reading of 310 km/h (about 193 mph, our conversion) and said police told the court 130 mph. We could not find the court record, and neither figure is an independently verified top speed.
 
-Part 2 of 3. Reported top speeds differ, and much of the arrest is Nagata's own account. Scenes are animated reconstructions, not archive footage.
+Part 2 of 3. Part 1: https://www.youtube.com/shorts/dKdeLeOPMBU
 
-Engine sound: "Nissan Skyline GT-R R34 V-Spec - Raw Sound 4K" by Matteo Torrisi Officina Del Pilota (https://www.youtube.com/watch?v=GWgYGT9IM4E), CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), trimmed, stretched and mixed.
+Reported top speeds differ, and much of the arrest is Nagata's own account. Scenes are animated reconstructions, not archive footage.
+
+Engine sound: "Nissan Skyline GT-R R34 V-Spec - Raw Sound | 4K" by Matteo Torrisi Officina Del Pilota (https://www.youtube.com/watch?v=GWgYGT9IM4E), CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), trimmed, stretched and mixed.
 
 #SmokeyNagata #Supra #JDM #TopSecret #CarHistory
 

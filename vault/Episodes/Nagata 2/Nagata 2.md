@@ -5,7 +5,7 @@ series: "Smokey Nagata"
 stage: "8 Video approval"
 owner: "Orchestrator"
 waiting_on: "Ernesto"
-next_step: "On hold: Ernesto decides after the final review of version 3 and the post texts"
+next_step: "Watch and listen to version 4, then post it with the texts in upload.md"
 rejections: 10
 retention_pass: 2026-12-26
 accuracy_pass: 2026-12-26

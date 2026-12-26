@@ -750,3 +750,11 @@ Holds approval of the video. Wants the final MP4, the description and the pinned
 **Whole film reviewed, nothing changed:** no confirmed fault. "What for?" at 1:08 needs a human ear: 4 of 5 speech recognition passes misheard it, also on the clean voice clip. If it is not clear, that clip must be recorded again. Optional: the sign panel cuts the bottom of REPORTED at 0:00.4 to 0:08; the 310 sign is up at 0:49.4 to 0:50.4 while the voice says 130; HOW MANY YEARS? touches his hair at 0:47 to 0:48.4.
 
 **Texts reviewed, nothing changed:** no wrong statement. Optional: add the Part 1 link to the description; the engine video's exact title has "Raw Sound | 4K".
+
+## Ernesto, 2026-12-26: five fixes and a faster opening
+
+After the final review: "make those fixes and giv eme the video nand lets call it a day". A second message asked for Part 2 to open on the action, so that viewers do not leave in the first 7 seconds. The voice and the script words did not change.
+
+## Quality check 4
+
+Version 4, 2026-12-26: PASS. New opening (Supra at speed, display, Supra from behind, court, newspaper), 130 alone on screen while it is spoken, the REPORTED and HOW MANY YEARS? signs clear. Every frame was compared with version 3: outside those sections only sign fades moved, by a frame or so. Speech recognition matches the script, -14.3 LUFS, peak -1.3 dB, 69.67 s. Optional: the car goes dark for about a tenth of a second under the bridge at 0:04.2. Nobody has listened to it.

@@ -14,3 +14,7 @@ episode: "[[Nagata 2]]"
 ## Version 3, 2026-12-26
 
 Current file: `/mnt/project-files/shorts/nagata-part2/nagata_part2_v3.mp4` (69.67 s). It replaces version 2: new line 7 voice and shots, two small sign fixes, no overlapping captions.
+
+## Version 4, 2026-12-26
+
+Current file: `/mnt/project-files/shorts/nagata-part2/nagata_part2_v4.mp4` (69.67 s). It replaces version 3.
