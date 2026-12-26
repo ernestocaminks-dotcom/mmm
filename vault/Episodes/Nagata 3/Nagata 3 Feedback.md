@@ -162,3 +162,9 @@ The line cut asked for in retention round 2 and the four sign and picture fixes 
 ## Ernesto, 2026-12-26
 
 Chose "Approve and lock it" for the script "The Apology at 222 mph". This approves the script only, not a video or post texts.
+
+## Ernesto, 2026-12-26: approval replaced by corrections
+
+Written right after the approval above, which it replaces. "Part 3 is approved in principle", with these corrections: remove "Others say even higher" unless a higher target for the 2008 Nardò attempt has a source; clarify that the overheating happened above 350 km/h and that he continued afterwards; do not depict Nagata driving the 2013 GT-R unless the driver is verified; narrow the final line to no verified record of Nagata reaching 249 mph in his own GT-R. Keep the title, preserve the rest, and show the corrected script before locking it.
+
+Draft 4 reviews, 2026-12-26: retention passed with no fixes. Accuracy passed lines 5, 7, 9 and 11 and gave exact wording for line 6 (Option lists five runs, it gives no total), which was applied. [Speedhunters](https://www.speedhunters.com/?p=1454) does tie a 400 km/h goal to the 2008 Nardò attempt (stored copy read, live page did not open). It stays out of the script unless Ernesto wants it back.

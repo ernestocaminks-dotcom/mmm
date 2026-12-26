@@ -2,14 +2,14 @@
 type: "episode"
 title: "The Apology at 222 mph"
 series: "Smokey Nagata"
-stage: "6 Production"
-owner: "Producer"
-waiting_on: "Producer"
-next_step: "Animate the locked script"
-rejections: 3
+stage: "5 Script approval"
+owner: "Orchestrator"
+waiting_on: "Ernesto"
+next_step: "Approve the corrected script, draft 4"
+rejections: 4
 retention_pass: 2026-12-26
 accuracy_pass: 2026-12-26
-script_approved: 2026-12-26
+script_approved:
 quality_pass:
 video_approved:
 published:

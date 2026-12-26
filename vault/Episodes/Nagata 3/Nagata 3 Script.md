@@ -4,10 +4,10 @@ episode: "[[Nagata 3]]"
 ---
 # Nagata 3 Script
 
-> [!important] Locked
-> Approved and locked by Ernesto on 2026-12-26. Nobody changes a word, sign or stamp without Ernesto's yes in chat. Written from [[Nagata 3 Research]]; reviews are in [[Nagata 3 Feedback]].
+> [!warning] Draft 4, not approved
+> Ernesto approved draft 3 on 2026-12-26 and minutes later asked for four corrections, with the corrected script shown before it is locked. Draft 4 applies them. Do not animate it before Ernesto approves it.
 
-175 written words, 203 spoken: 58.0 seconds at 3.5 words a second. Counted by program with every figure read in full, "two hundred and twenty-two" as five words, and G T R as three. 2013 and 2020 are "twenty thirteen" and "twenty twenty". The limit is 245.
+186 written words, 221 spoken: 63.1 seconds at 3.5 words a second. Counted by program with every figure read in full, "two hundred and twenty-two" as five words, and G T R as three. 2013 and 2020 are "twenty thirteen" and "twenty twenty". The limit is 245.
 
 Fact IDs belong to [[Nagata 3 Research]] unless another note is named.
 
@@ -17,13 +17,13 @@ Fact IDs belong to [[Nagata 3 Research]] unless another note is named.
 | 2 | This is Smokey Nagata, once arrested after a British motorway run. This time, he's on a test track in Italy. | F12, F13, F33, F38; [[Nagata 2 Research]] F4, F23 | Start on his face from line 1. Blue light sweeps over it and shows the 1998 gold Supra behind him. The light turns to sunrise, and the wide-body gold V12 Supra rolls onto an empty circular test track. | Match move from his face through blue light to sunrise, rising to show the ring | SMOKEY NAGATA. ENGLAND, 1998, then TEST TRACK, ABOUT 12.6 KM ROUND. A DIFFERENT SUPRA beside the second car | One siren chirp, cut to open air |
 | 3 | That V12 comes from a Toyota limousine, the Century. Plus two turbos. | F24, F25 | A long black saloon's bonnet opens, the V12 lifts out, swings across and drops into the gold Supra. Two turbos click on, one, two. | Follow the engine from one car to the other | TOYOTA CENTURY V12 + 2 TURBOS. No turbo model name | Chain hoist, heavy clunk, two clicks |
 | 4 | Option says heat is already a worry, so they add a second radiator. | F17 | The big radiator is moved to the rear, a small one slides in at the front. | Slide along the car, back to front | RADIATOR 1, RADIATOR 2. Stamp: REPORTED, OPTION | Two metal clicks, then the engine fires |
-| 5 | Five runs, Option reports, and past 217, the engine overheats. | F9, F10, F14 | The gold car streaks round the ring. Five bars rise past one marked line, the third the tallest. On the last words, cut to heat shimmering off the car at speed. | High over the ring, across the board, then locked alongside the car | 5 RUNS, ALL OVER 350 KM/H. Small, on the line: 350 KM/H = 217.5 MPH, OUR CONVERSION. No figures on the bars. Stamp: REPORTED, OPTION | Five engine passes, the third the loudest, then a strained note |
-| 6 | He says the water jumps to 107 Celsius. | F15, F16 | The needle jumps past a mark at 85 and stops at 107. His eyes flick to it, hands steady on the wheel. | Macro on the needle, quick pull to his eyes | WATER: 107°C, stamped HIS WORDS. Small under it: PLAN: ABOUT 85°C, stamped REPORTED, OPTION | A low warning tone; no loss of power shown as caused by heat |
-| 7 | So what's he sorry for? Missing his target: 236, Option reports. Others say even higher. Either way, he's short. | F2, F4, F6, F7, F8 | Back to the opening scene, same angle, now wider: above the 222 on the board is a line at 236. A fainter line flickers in higher up. The 222 stays below both. | The opening angle, pulling back and up to the two lines | TARGET: 380 KM/H = 236 MPH, OPTION, OUR CONVERSION. Small, above: OTHERS: 400 KM/H. Stamp: DISPUTED. No 249 here | Everything drops out on the question, one low hit on 236 |
+| 5 | Past 217 miles an hour, Option reports, the engine overheats. | F10, F14 | The gold car streaks round the ring. As its speed passes one marked line, heat shimmers off it. | High over the ring, then locked alongside the car | OVERHEATS ABOVE 350 KM/H, large. Under it: 350 KM/H = 217.5 MPH, OUR CONVERSION. Stamp: REPORTED, OPTION | Engine pulling hard, then a strained note |
+| 6 | He says the water jumps to 107 Celsius. He keeps trying. Option lists five runs, every one past 217. | F9, F10, F14, F15, F16 | The needle jumps past a mark at 85 and stops at 107. His eyes flick to it, hands steady on the wheel. Cut to the ring: the car comes round again and again, and five bars rise past the marked line, the third the tallest. | Macro on the needle, quick pull to his eyes, then high over the ring | WATER: 107°C, stamped HIS WORDS. Small under it: PLAN: ABOUT 85°C, stamped REPORTED, OPTION. On the bars: 5 RUNS LISTED, ALL OVER 350 KM/H, stamped REPORTED, OPTION. No figures on the bars | A low warning tone, then five engine passes, the third the loudest; no loss of power shown as caused by heat |
+| 7 | So what's he sorry for? Missing his target: 236, Option reports. | F2, F4, F6, F7, F8 | Back to the opening scene, same angle, now wider: above the 222 on the board is a line at 236. The 222 stays below it. | The opening angle, pulling back and up to the line | TARGET: 380 KM/H = 236 MPH, OUR CONVERSION. Stamp: REPORTED, OPTION. No 249 and no 400 here | Everything drops out on the question, one low hit on 236 |
 | 8 | He says he suspects more than heat. And he promises to try again. | F20, F23 | The bonnet comes up. He looks past the radiator, across the whole engine bay, then closes the bonnet. | Over his shoulder into the engine bay | NOT JUST HEAT? Stamp: REPORTED, OPTION | Bonnet latch, quiet |
-| 9 | In 2013, his company returns with a GT-R. Option calls it his revenge match. | F42, F43 | The Supra's closed bonnet becomes the bonnet of a gold R35 GT-R on the same ring. The driver is only a helmet with a dark visor. | Match cut on the bonnet, then low alongside the car | NARDÒ, 2013. REVENGE MATCH. Stamp: REPORTED, OPTION | A turbo V6 at full pull, clearly a different engine |
+| 9 | In 2013, his company returns with a GT-R. Option calls it his revenge match. | F42, F43 | The Supra's closed bonnet becomes the bonnet of a gold R35 GT-R on the same ring. Seen from outside only, windows dark, nobody visible inside, and Nagata is not in the shot. | Match cut on the bonnet, then low alongside the car | NARDÒ, 2013. REVENGE MATCH. Stamp: REPORTED, OPTION | A turbo V6 at full pull, clearly a different engine |
 | 10 | It hits 234. Faster than the Supra. Still under that old target. | F4, F6, F7, F44, F45, F46 | The board from line 7: 234 climbs past the Supra's 222 and stops just under the 236 line. | Locked on the board, slow push to the thin gap | GT-R: 377.246 KM/H = 234.4 MPH. SUPRA: 222.6. 2008 TARGET, PER OPTION: 236. OUR CONVERSION | Engine climbs, then cuts dead below the line |
-| 11 | In 2020, he told Top Gear he wants 249, in his own GT-R. Has he done it? We found no record. If he does, we'll check it, then tell it here. | F59 | An older Nagata with grey hair looks up at the board. For the first time a slot marked 249 appears above the rest, dark. An empty folder with that number on it lies open below, waiting. | Slow push past him to the dark slot, ending on the opening frame's layout | 400 KM/H = 249 MPH, OUR CONVERSION. Stamp: HIS WORDS, TOP GEAR, 2020. Then WE FOUND NO RECORD. Last: 249? | A low engine note picks up straight after the cut in line 10 and rises, unresolved, no silence after the last word |
+| 11 | In 2020, he told Top Gear he wants 249. Has he done it? We found no verified record of Nagata reaching 249 miles an hour in his own GT-R. If he does, we'll check it, then tell it here. | F59 | An older Nagata with grey hair looks up at the board. For the first time a slot marked 249 appears above the rest, dark. An empty folder with that number on it lies open below, waiting. | Slow push past him to the dark slot, ending on the opening frame's layout | 400 KM/H = 249 MPH, OUR CONVERSION. Stamp: HIS WORDS, TOP GEAR, 2020. Then NO VERIFIED RECORD FOUND. Last: 249? | A low engine note picks up straight after the cut in line 10 and rises, unresolved, no silence after the last word |
 
 ## Hook
 
@@ -42,9 +42,14 @@ The question is answered in line 7. The open one is his 400 km/h goal, and 249 i
 
 It still points at an event with no date. The Orchestrator has to choose the next story. Once it is researched, one true, unanswered question from it can replace the last sentence.
 
-## Changes from draft 2
+## Changes from draft 3
 
-Only one: the line on customers' cars (F60) was cut, because it interrupted the comeback and sounded like his motive. The lines after it moved up one number.
+Ernesto's four corrections, 2026-12-26:
+
+1. **Line 7:** "Others say even higher" is gone, with the 400 sign and DISPUTED. "Either way, he's short" went with it, because it only made sense after that sentence.
+2. **Lines 5 and 6:** the engine overheats past 350 km/h (217 mph), and he keeps trying. Option says so in that order (F14, F9, F10). The five runs moved from line 5 to line 6.
+3. **Line 9 picture:** no driver is visible and Nagata is not in the shot. The voice is unchanged.
+4. **Line 11:** says we found no verified record of Nagata reaching 249 mph in his own GT-R.
 
 ## Limits for the Producer
 
@@ -53,9 +58,9 @@ Only one: the line on customers' cars (F60) was cut, because it interrupted the 
 - **Two Supras:** the 1998 car has the RB26 engine. The 2008 car is the gold wide-body V12. Never swap them.
 - **Heat:** a reported symptom, never the proven cause of the miss. No picture may join the needle to the missed target.
 - **Revs:** no rpm figure or readable rev counter anywhere.
-- **Line 5:** the bars show the order of the runs, not when the heat began. Do not show which run overheated.
-- **Line 7:** 380 is Option's figure. 400 comes from Top Gear, Speedhunters, Motor1 and Car Prime. DISPUTED and OPTION must stay. Show 400 KM/H without its mph figure, so 249 is new in line 11.
-- **Lines 9 and 10:** do not show or name the driver. The 2013 R35 is gold (F62). 236 is the 2008 target, never the 2013 one.
+- **Lines 5 and 6:** do not show which run overheated first. The bars show the order of the runs only.
+- **Line 7:** 380 is Option's figure and the only target shown. Other outlets give 400 (F6); it stays out of the film.
+- **Lines 9 and 10:** do not show or name the driver, and do not show Nagata in or beside the car. The 2013 R35 is gold (F62). 236 is the 2008 target, never the 2013 one.
 - **Line 11:** 400 km/h is his stated wish, not a planned run. His own GT-R is not said to be the 2013 car. Show no public road.
 - **Units:** the voice says mph, and 107 and 85 are Celsius. Every conversion keeps OUR CONVERSION.
 - **Records:** no trophy, flag or sign may suggest a world or Nardò record. Do not show nitrous.
