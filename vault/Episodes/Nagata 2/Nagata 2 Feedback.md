@@ -742,3 +742,11 @@ Viewed at four frames a second or more, plus the frames at each cut. Never two t
 - Nobody heard it. Listen to the joins at 0:37.3 and 0:45.3, the new line 7, "read" said as "red" in line 1, "Nagata", and "What for?".
 - The Max Power page, the engine recording's page and licence, and the music and effects licences, as before.
 - Sources for unchanged lines were not opened again. The film was not seen on a real phone.
+
+## Ernesto, 2026-12-26: hold and final review
+
+Holds approval of the video. Wants the final MP4, the description and the pinned comment reviewed before anything is locked for publication. No further changes; version 3 stays the current candidate.
+
+**Whole film reviewed, nothing changed:** no confirmed fault. "What for?" at 1:08 needs a human ear: 4 of 5 speech recognition passes misheard it, also on the clean voice clip. If it is not clear, that clip must be recorded again. Optional: the sign panel cuts the bottom of REPORTED at 0:00.4 to 0:08; the 310 sign is up at 0:49.4 to 0:50.4 while the voice says 130; HOW MANY YEARS? touches his hair at 0:47 to 0:48.4.
+
+**Texts reviewed, nothing changed:** no wrong statement. Optional: add the Part 1 link to the description; the engine video's exact title has "Raw Sound | 4K".
