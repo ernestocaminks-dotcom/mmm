@@ -42,7 +42,7 @@ def srt(p):
     p.write_text("\n".join(o))
 # ---------------------------------------------------------------- stamps and cards. Every word here is from the locked script
 ORG,RED,GRN=(255,190,70),(255,96,80),(150,205,255)
-STAMPS=[("REPORTED, MAX POWER",0,8.0,160),("HIS WORDS",12.1,14.9,205),("REPORTED, MAX POWER",15.0,17.0,205),("REPORTED, TOP GEAR",17.07,21.4,205),("REPORTED, MAX POWER",21.46,23.83,205),("DISPUTED",23.9,28.7,85),("REPORTED, OPTION AND MAX POWER",29.0,33.15,205),("HIS WORDS",33.22,37.27,205),("REPORTED, OPTION",37.33,42.0,205),("HIS WORDS",42.04,44.87,205),("HIS WORDS",44.95,48.18,60),("REPORTED, MAX POWER",48.24,53.75,175),("HIS WORDS",58.9,60.93,205),("REPORTED",65.2,67.75,205)]
+STAMPS=[("REPORTED, MAX POWER",0,8.0,160),("HIS WORDS",12.1,14.9,205),("REPORTED, MAX POWER",15.0,17.0,205),("REPORTED, TOP GEAR",17.07,21.4,205),("REPORTED, MAX POWER",21.46,23.83,205),("DISPUTED",23.9,28.7,85),("REPORTED, OPTION AND MAX POWER",29.0,33.15,205),("HIS WORDS",33.22,37.27,205),("REPORTED, OPTION",37.33,42.0,205),("HIS WORDS",42.04,44.87,205),("HIS WORDS",44.95,48.18,60),("REPORTED, MAX POWER",48.24,53.15,175),("HIS WORDS",58.9,60.93,205),("REPORTED",65.2,67.75,205)]
 col=lambda s:ORG if s=="HIS WORDS" else RED if s=="DISPUTED" else GRN
 fnt=lambda z:ImageFont.truetype(str(FONT),z)
 def stamp(s):
@@ -54,9 +54,9 @@ WH,AM,SF=(250,250,255),(255,186,62),(196,204,226)
 A=[("SUPRA DASHBOARD READING:",46,SF),("310 KM/H",128,AM),("ABOUT 193 MPH",84,WH),("OUR CONVERSION",38,SF)]
 CARDS=[("open1",.30,5.60,285,A),("open2",5.60,8.0,285,A+[None,("POLICE IN COURT:",46,SF),("130 MPH",84,WH)]),
 ("target",10.55,12.05,330,[("TARGET: 200 MPH",84,WH)]),("police",29.65,33.15,350,[("THREE POLICE CARS",76,WH)]),
-("over",42.86,44.87,350,[("300+ KM/H",104,AM),("= 186+ MPH",84,WH)]),("years",46.55,48.18,772,[("HOW MANY YEARS?",80,WH)]),
+("over",42.86,44.87,350,[("300+ KM/H",104,AM),("= 186+ MPH",84,WH)]),("years",46.55,48.18,770,[("HOW MANY YEARS?",80,WH)]),
 ("court1",48.95,50.10,330,[("DASHBOARD READING, 310 KM/H",46,AM),("(ABOUT 193 MPH, OUR CONVERSION):",36,SF),("BEFORE THE STOP",70,WH)]),
-("court2",50.10,53.75,330,[("DASHBOARD READING, 310 KM/H",46,AM),("(ABOUT 193 MPH, OUR CONVERSION):",36,SF),("BEFORE THE STOP",70,WH),None,("POLICE IN COURT, 130 MPH:",46,AM),("WHEN STOPPED",70,WH)]),
+("court2",50.10,53.15,330,[("DASHBOARD READING, 310 KM/H",46,AM),("(ABOUT 193 MPH, OUR CONVERSION):",36,SF),("BEFORE THE STOP",70,WH),None,("POLICE IN COURT, 130 MPH:",46,AM),("WHEN STOPPED",70,WH)]),
 ("fine",55.02,56.70,205,[("£155 + £35 = £190",88,WH)]),("ban",56.95,58.84,205,[("28-DAY DRIVING BAN",78,WH)]),
 ("quote",59.35,60.93,350,[("“I know it's morally wrong,",56,WH),("but it is what it is.”",56,WH),("TOP GEAR, 2020",40,SF)]),
 ("y2008",61.05,62.70,330,[("2008",150,AM)]),("whatfor",67.81,T,330,[("WHAT FOR?",124,WH)])]
@@ -146,8 +146,8 @@ def sound():
     a=at("cover",.6);d=67.79-a;y=bp(drive([(0,112),(2.0,130),(4.4,196),(d,268)],d,6),40,2600);y*=np.interp(tt(d),[0,1.0,4,d],[0,.45,.5,.72])[:len(y)];put(a,fade(y,.05,.012),ENG*.55,e)
     P("needle",.9,.10,"riser",1.65);put(67.81,fx("low",1.4),.42)
     def rms(x): b=x[:len(x)//2400*2400].reshape(-1,2400);q=np.sqrt((b**2).mean(1));return np.sqrt((q[q>q.max()*.06]**2).mean())
-    m=music();s=(s+e)[:N];R=rms(v);env=np.convolve(np.abs(v),np.ones(4800)/4800,"same");duck=1-.45*np.clip(env/(.6*R),0,1)
-    m*=.24*R/rms(m);s*=.30*R/rms(s);cap=.55*np.abs(v).max();s=cap*np.tanh(s/cap);m*=duck;s*=1-.35*(1-duck)/.45
+    m=music();k=rms((s+e)[:N]);s=(s+.75*e)[:N];R=rms(v);env=np.convolve(np.abs(v),np.ones(4800)/4800,"same");duck=1-.45*np.clip(env/(.6*R),0,1)
+    m*=.24*R/rms(m);s*=.30*R/k;cap=.55*np.abs(v).max();s=cap*np.tanh(s/cap);m*=duck;s*=1-.35*(1-duck)/.45
     print("music %.1f dB, effects %.1f dB against the voice"%(20*np.log10(rms(m)/R),20*np.log10(rms(s)/R)));mix=v+s+m;mix[-int(.05*SR):]*=np.linspace(1,0,int(.05*SR));sf.write(OUT/"raw.wav",mix/max(1,np.abs(mix).max()/.95),SR);sf.write(OUT/"effects_only.wav",s/np.abs(s).max()*.9,SR)
     subprocess.run(["ffmpeg","-y","-v","error","-i",OUT/"raw.wav","-af","loudnorm=I=-14:TP=-1.5:LRA=9,volume=2.0dB,alimiter=limit=0.84:level=false","-ar",str(SR),OUT/"mix.wav"],check=True)
 ZOOM=",scale=w='2*trunc(540*(1+0.045*max(0,t-1.5)))':h=-2:eval=frame:flags=bicubic,crop=1080:1920"   # keeps the last second of the ring alive
