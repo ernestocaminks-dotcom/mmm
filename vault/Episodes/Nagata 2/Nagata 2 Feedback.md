@@ -679,3 +679,16 @@ HIS WORDS, HOW MANY YEARS?, WE FOUND NO COURT RECORD, 28-DAY DRIVING BAN, 2008, 
 - Nobody heard it. A person must listen for "read" said as "red" in line 1, "it reports", "Nagata", the engine against the voice from 0:08 to 0:23, and the last line.
 - The Max Power page, the engine recording's page and licence, and the music and effects licences, as in quality check 1. No other source was opened again, because no other claim changed.
 - The film on a real phone.
+
+## Ernesto, 2026-12-26: the videotape
+
+Asked for line 7 to be checked against the hidden tape story, without assuming Nagata hid it, with the wording and sources shown first. Nothing else in the script changes.
+
+**Proposed, not approved:** "Option says police seized a camera tape. He says it showed over 186 miles an hour. Other reports say a tape was hidden." 27 spoken words.
+
+- **Signs:** JAPANESE FORMAT, HARD TO CHECK (REPORTED, OPTION); 300+ KM/H = 186+ MPH (HIS WORDS); HIDDEN TAPE? (DISPUTED, DIARIOMOTOR / CAR THROTTLE).
+- **Picture:** a separate shot with no police: one tape slides into shadow, no face, never a second tape.
+- **Retention review:** chose this wording over a version ending "Others say tapes were hidden", and cut the signs.
+- **Accuracy review:** passed the first two sentences and asked for wording that fits one tape, no claim about who hid it, and no picture that puts the hiding after the seizure. The wording above follows it; the final version has not had its own accuracy pass.
+
+On version 2's picture and sound, Ernesto wrote on 2026-12-26: "everythings good lets keep goin". That does not approve this wording, the description, the pinned comment or posting.

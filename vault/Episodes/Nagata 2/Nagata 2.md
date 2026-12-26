@@ -5,7 +5,7 @@ series: "Smokey Nagata"
 stage: "8 Video approval"
 owner: "Orchestrator"
 waiting_on: "Ernesto"
-next_step: "Watch and listen to version 2, then approve the video, description and pinned comment"
+next_step: "Approve or change the new tape wording (line 7), then the tape shot is re-made"
 rejections: 10
 retention_pass: 2026-12-25
 accuracy_pass: 2026-12-25
