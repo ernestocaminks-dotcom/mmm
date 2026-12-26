@@ -7,18 +7,29 @@ void cabinLight(World& q, const mat4& m, double warm = 1, double blue = 1) { q.l
 std::shared_ptr<Actor> sit(World& w, Cabin& c, const std::string& who, bool driver) { auto a = w.keep(std::make_shared<Actor>(who, ActorOpt{.at = (driver ? c.hipR : c.hipL) + vec3{0, 0.05, 0}, .base = PI / 2, .turn = 1, .seated = true, .h = 0.70, .chair = true})); c.node->add(a->node); return a; }
 
 // ================================================================== 1. one take: a stranger's finger, a dark display, 310, then down to a printed page: 130
-W recallShot() {
+W recallFrom(double s0) {
   auto w = inside(false); w->look.expo = 1.0; w->look.sun.k = 0.5; w->cine = {.shafts = 0.3, .dof = 2.5, .indoor = 1}; auto c = w->keep(cabin()); w->add(c->node); c->wheel->pos.z = 0.42;
   auto u = w->keep(unit()); const vec3 U{0.500, 1.000, -0.02}; u->node->pos = U; u->node->rot = euler(0, 0, -0.22); w->add(u->node);
   N h = hand({.skin = "#e8b79c", .cuff = "#4f6f5c", .f = {0.10, 1.25, 1.35, 1.4}, .thumb = 0.9, .side = -1}); w->add(h); const quat R = euler(0, -0.50, 0) * euler(0.25, 0, 0.10); const vec3 tip{0.170, -0.012, -0.036}, bt = u->node->matrix().point({-0.011, -0.034, -0.082});
   N mag = group(); mag->add(box({0.63, 0.016, 0.41}, {0, -0.009, 0}, L("#ddd5c2"))); N left = page(false); left->rot = euler(0, 0, PI); left->pos = {0, 0.002, 0}; mag->add(left); N under = page(false); mag->add(under); Mat gr = L("#b9b2a2"); for (int i = 0; i < 9; i++) mag->add(box({0.24, 0.0006, 0.006}, {0.155, 0.0014, -0.15 + i * 0.036}, gr)); N turn = page(true); turn->dynamic = true; mag->add(turn); mag->pos = {-0.20, 0.492, -0.475}; mag->rot = euler(0, -PI / 2, 0) * euler(0, 0, 0); mag->scl = {0.74, 0.74, 0.74}; w->add(mag);
   const double PRESS = 0.22, SLAP = 6.10;
-  w->tick([=](double t, World& q) { double in = t < PRESS ? smoothstep(-0.25, PRESS, t) : 1 - smoothstep(PRESS + 0.24, PRESS + 1.0, t), dn = (t > PRESS - 0.04 && t < PRESS + 0.26) ? 0.004 : 0; h->rot = R; h->pos = bt + vec3{dn, 0, 0} - R * tip + vec3{-0.055, 0.004, -0.030} * (1 - in) + vec3{-0.10, -0.04, -0.34} * smoothstep(PRESS + 0.3, PRESS + 1.05, t); h->visible = t < 1.6; u->button->pos.x = -0.004 + dn;
+  w->tick([=](double t, World& q) { t += s0; double in = t < PRESS ? smoothstep(-0.25, PRESS, t) : 1 - smoothstep(PRESS + 0.24, PRESS + 1.0, t), dn = (t > PRESS - 0.04 && t < PRESS + 0.26) ? 0.004 : 0; h->rot = R; h->pos = bt + vec3{dn, 0, 0} - R * tip + vec3{-0.055, 0.004, -0.030} * (1 - in) + vec3{-0.10, -0.04, -0.34} * smoothstep(PRESS + 0.3, PRESS + 1.05, t); h->visible = t < 1.6; u->button->pos.x = -0.004 + dn;
     bool on = t > PRESS + 0.06; u->lit->visible = on; u->dark->visible = !on; double e = on ? 1.7 + 2.2 * std::exp(-6 * (t - PRESS - 0.06)) : 0; u->glow->s.emit = e;
     double k = clamp((t - SLAP + 0.34) / 0.34); turn->rot = euler(0, 0, PI * (1 - k * k)); turn->pos = {0, 0.004 + 0.002 * k, 0};
     q.lamps = {{{0.05, 1.45, 0.45}, hex("#ffcf98"), 0.20, 2.4}, {{0.20, 1.35, -0.85}, hex("#6f92ff"), 0.30, 2.4}, {{0.33, 1.00, -0.02}, hex("#ff8a35"), on ? 0.022 : 0.0, 1.2}, {{-0.45, 1.25, 0.10}, hex("#ffe2b4"), 0.12 * smoothstep(4.2, 5.6, t), 2.0}}; q.nearShadow = {{0.0, 0.8, 0}, 3.2}; });
   auto cam = cameraPath({{.t = 0, .p = {0.095, 1.050, -0.045}, .look = vec3{0.50, 0.985, -0.030}, .fov = 58, .creep = 0.04}, {.t = 3.7, .p = {0.06, 1.080, 0.03}, .look = vec3{0.50, 0.985, -0.012}, .fov = 58, .move = 1.9, .creep = 0.02}, {.t = 5.95, .p = {-0.415, 0.90, -0.350}, .look = vec3{-0.235, 0.50, -0.360}, .fov = 58, .move = 1.25, .creep = 0.03, .ease = "soft"}});
-  w->camera = [=](double t, Camera& m) { cam(t, m); m.near = 0.02; double k = t > SLAP ? std::exp(-9 * (t - SLAP)) * std::sin(52 * (t - SLAP)) : 0; m.pos.y += 0.010 * k; }; return w;
+  w->camera = [=](double t, Camera& m) { t += s0; cam(t, m); m.near = 0.02; double k = t > SLAP ? std::exp(-9 * (t - SLAP)) * std::sin(52 * (t - SLAP)) : 0; m.pos.y += 0.010 * k; }; return w;
+}
+W recallShot() { return recallFrom(0); }
+W paperShot() { return recallFrom(5.9667); }
+// the first picture of the film: the car already at speed and coming at us. A look, not a claim: the sign over it says whose number it is
+W rushShot() {
+  auto w = night(); auto c = w->keep(supra()); auto x = [](double t) { return 24 + 1.35 * FAST * t; }; run(*w, c, x);
+  w->camera = [=](double t, Camera& m) { double d = x(t), k = smoothstep(-0.2, 1.33, t); m.pos = {d + lerp(5.9, 3.7, k), lerp(0.42, 0.55, k), LANE - lerp(1.5, 2.7, k)}; m.pos = m.pos + rumble(t, 0.6) * 0.6; m.lookAt({d + lerp(0.6, 0.3, k), 1.12, LANE + 0.1}, lerp(-0.10, 0.03, k)); m.fov = 62; }; return w;
+}
+W rearShot() {
+  auto w = night(); auto c = w->keep(supra()); auto x = [](double t) { return 130 + 1.35 * FAST * t; }; run(*w, c, x);
+  w->camera = [=](double t, Camera& m) { double d = x(t), k = smoothstep(0, 1.67, t); m.pos = {d - lerp(6.0, 3.6, k), lerp(0.40, 0.75, k), LANE - lerp(1.6, 2.9, k)}; m.pos = m.pos + rumble(t, 0.6) * 0.6; m.lookAt({d + lerp(0.8, 0.5, k), 1.18, LANE}, lerp(0.10, -0.02, k)); m.fov = 60; }; return w;
 }
 // ================================================================== 2. off down the motorway, past the sign
 W launchShot() {
@@ -161,6 +172,11 @@ void courtSet(World& w) {
   for (int q : {-1, 1}) s->add(box({0.1, 1.05, 1.3}, {q * 0.95, 0.52, 0.1}, dk)); s->add(box({2.0, 1.0, 0.1}, {0, 0.5, 0.72}, pan)); s->add(box({2.16, 0.1, 0.2}, {0, 1.04, 0.72}, gold)); w.add(bake(s)); w.lamps = {{{0, 2.6, 1.6}, hex("#ffe2b8"), 0.8, 5}};
 }
 W courtWorld() { auto w = inside(true, {0, -99, 0}); w->look.expo *= 0.86; w->look.sun = {"#ffd49a", w->look.sun.k * 1.25}; w->sun({0.8, 0.65, 0.5}); panes(*w, {0, 1.3, 0.2}); courtSet(*w); return w; }
+// one second in court before the paper lands: from the side, close, turning to us
+W dockShot() {
+  auto w = courtWorld(); auto a = person(*w, "nagata_98", {0, 0.05, 0.05}, 0); a->key({.t = 0, .dur = 0, .face = "deadpan", .pose = "relaxed", .gaze = vec2{0.9, 0}, .gripL = vec3{-0.36, 1.12, 0.72}, .gripR = vec3{0.36, 1.12, 0.72}}).key({.t = 0.40, .dur = 0.08, .gaze = vec2{0, 0}}); a->blink({0.36}); a->live(*w);
+  w->camera = [](double t, Camera& m) { m.pos = {-0.95 + 0.25 * t, 1.42, 2.55 - 0.45 * t}; m.lookAt({0.02, 1.59, 0.0}, 0.03); m.fov = 60; }; return w;
+}
 W courtShot() {
   auto w = courtWorld(); auto a = person(*w, "nagata_98", {0, 0.05, 0.05}, 0); a->key({.t = 0, .dur = 0, .face = "deadpan", .pose = "relaxed", .gaze = vec2{0, 0}, .gripL = vec3{-0.36, 1.12, 0.72}, .gripR = vec3{0.36, 1.12, 0.72}}).key({.t = 0.75, .dur = 0.1, .gaze = vec2{0.9, 0}}).key({.t = 1.25, .dur = 0.1, .gaze = vec2{0, 0.5}}); a->blink({0.7, 1.22}); a->live(*w);
   N p = group(); N in = page(true); in->pos = {-0.155, 0, 0}; N fl = group({in}); fl->rot = euler(PI / 2, 0, 0); p->add(fl); p->scl = {1.75, 1.75, 1.75}; w->add(p); const double SLAP = 1.92; auto cam = [](double t, Camera& m) { m.pos = {0.45 - 0.03 * t, 1.35, 3.1 - 0.12 * t}; m.lookAt({0, 1.80, -1.6}, 0); m.fov = 64; };
@@ -216,4 +232,4 @@ W endShot() {
 }
 }
 RK_SCENE(nagata2) { return joinShots({
-  {"recall", 8.0667, recallShot}, {"launch", 2.0667, launchShot}, {"hands", 1.9667, handsShot}, {"along", 2.9, alongShot}, {"crew", 2.0667, crewShot}, {"lean", 2.6, leanShot}, {"bonnet", 1.8, bonnetShot}, {"tape", 1.5333, tapeShot}, {"again", 0.9, againShot}, {"score", 4.8333, scoreShot}, {"mirror", 1.6333, mirrorShot}, {"cops", 2.8667, copsShot}, {"gentle", 1.7, gentleShot}, {"duo", 2.4, duoShot}, {"tapeout", 1.7, tapeoutShot}, {"slot", 3.0, slotShot}, {"speed", 2.8667, speedShot}, {"hide", 2.5, hideShot}, {"cell", 3.3333, cellShot}, {"court", 3.5667, courtShot}, {"folder", 2.8667, folderShot}, {"money", 2.1, moneyShot}, {"calendar", 2.1, calendarShot}, {"older", 2.1333, olderShot}, {"cover", 1.7667, coverShot}, {"ring", 2.4333, ringShot}, {"needle", 2.6, needleShot}, {"end", 1.5333, endShot}}); }
+  {"rush", 1.3333, rushShot}, {"recall", 2.0667, recallShot}, {"rear", 1.6667, rearShot}, {"dock", 0.9, dockShot}, {"paper", 2.1, paperShot}, {"launch", 2.0667, launchShot}, {"hands", 1.9667, handsShot}, {"along", 2.9, alongShot}, {"crew", 2.0667, crewShot}, {"lean", 2.6, leanShot}, {"bonnet", 1.8, bonnetShot}, {"tape", 1.5333, tapeShot}, {"again", 0.9, againShot}, {"score", 4.8333, scoreShot}, {"mirror", 1.6333, mirrorShot}, {"cops", 2.8667, copsShot}, {"gentle", 1.7, gentleShot}, {"duo", 2.4, duoShot}, {"tapeout", 1.7, tapeoutShot}, {"slot", 3.0, slotShot}, {"speed", 2.8667, speedShot}, {"hide", 2.5, hideShot}, {"cell", 3.3333, cellShot}, {"court", 3.5667, courtShot}, {"folder", 2.8667, folderShot}, {"money", 2.1, moneyShot}, {"calendar", 2.1, calendarShot}, {"older", 2.1333, olderShot}, {"cover", 1.7667, coverShot}, {"ring", 2.4333, ringShot}, {"needle", 2.6, needleShot}, {"end", 1.5333, endShot}}); }

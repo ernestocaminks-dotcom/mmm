@@ -43,7 +43,7 @@ def srt(p):
     p.write_text("\n".join(o))
 # ---------------------------------------------------------------- stamps and cards. Every word here is from the locked script
 ORG,RED,GRN=(255,190,70),(255,96,80),(150,205,255)
-STAMPS=[("REPORTED, MAX POWER",0,8.0,160),("HIS WORDS",12.1,14.9,205),("REPORTED, MAX POWER",15.0,17.0,205),("REPORTED, TOP GEAR",17.07,21.4,205),("REPORTED, MAX POWER",21.46,23.83,205),("DISPUTED",23.9,28.7,85),("REPORTED, OPTION AND MAX POWER",29.0,33.15,205),("HIS WORDS",33.22,37.27,205),("REPORTED, OPTION",37.33,39.87,205),("HIS WORDS",39.91,42.75,205),("DISPUTED",at("hide"),at("cell"),150),("HIS WORDS",44.95,46.55,60),("HIS WORDS",46.55,48.18,588),("REPORTED, MAX POWER",48.24,53.53,175),("HIS WORDS",58.9,60.93,205),("REPORTED",65.2,67.75,205)]
+STAMPS=[("REPORTED, MAX POWER",0,8.0,112),("HIS WORDS",12.1,14.9,205),("REPORTED, MAX POWER",15.0,17.0,205),("REPORTED, TOP GEAR",17.07,21.4,205),("REPORTED, MAX POWER",21.46,23.83,205),("DISPUTED",23.9,28.7,85),("REPORTED, OPTION AND MAX POWER",29.0,33.15,205),("HIS WORDS",33.22,37.27,205),("REPORTED, OPTION",37.33,39.87,205),("HIS WORDS",39.91,42.75,205),("DISPUTED",at("hide"),at("cell"),150),("HIS WORDS",44.95,46.55,60),("HIS WORDS",46.55,48.18,742),("REPORTED, MAX POWER",48.24,50.63,377),("REPORTED, MAX POWER",50.63,53.53,175),("HIS WORDS",58.9,60.93,205),("REPORTED",65.2,67.75,205)]
 late=lambda r,k:[tuple(v+X if i in(k,k+1) and q[k]>44 and v!=T else v for i,v in enumerate(q)) for q in r];STAMPS=late(STAMPS,1)
 col=lambda s:ORG if s=="HIS WORDS" else RED if s=="DISPUTED" else GRN
 fnt=lambda z:ImageFont.truetype(str(FONT),z)
@@ -54,12 +54,12 @@ def stamp(s):
 WH,AM,SF=(250,250,255),(255,186,62),(196,204,226)
 # name, from, to, y, rows of (text, size, colour)
 A=[("SUPRA DASHBOARD READING:",46,SF),("310 KM/H",128,AM),("ABOUT 193 MPH",84,WH),("OUR CONVERSION",38,SF)]
-CARDS=[("open1",.30,5.60,285,A),("open2",5.60,8.0,285,A+[None,("POLICE IN COURT:",46,SF),("130 MPH",84,WH)]),
+CARDS=[("open1",0,at("dock"),285,A),("open2",at("paper"),8.0,285,A+[None,("POLICE IN COURT:",46,SF),("130 MPH",84,WH)]),
 ("target",10.55,12.05,330,[("TARGET: 200 MPH",84,WH)]),("police",29.65,33.15,350,[("THREE POLICE CARS",76,WH)]),
 ("format",37.95,39.87,350,[("JAPANESE FORMAT,",76,WH),("HARD TO CHECK",76,WH)]),
-("over",40.30,42.75,350,[("300+ KM/H",104,AM),("= 186+ MPH",84,WH)]),("names",at("hide"),at("cell"),302,[("DIARIOMOTOR / CAR THROTTLE",44,RED)]),("hidden",at("hide"),at("cell"),410,[("HIDDEN TAPE?",112,WH)]),("years",46.55,48.18,745,[("HOW MANY YEARS?",80,WH)]),
-("court1",48.95,50.10,330,[("DASHBOARD READING, 310 KM/H",46,AM),("(ABOUT 193 MPH, OUR CONVERSION):",36,SF),("BEFORE THE STOP",70,WH)]),
-("court2",50.10,53.15,330,[("DASHBOARD READING, 310 KM/H",46,AM),("(ABOUT 193 MPH, OUR CONVERSION):",36,SF),("BEFORE THE STOP",70,WH),None,("POLICE IN COURT, 130 MPH:",46,AM),("WHEN STOPPED",70,WH)]),
+("over",40.30,42.75,350,[("300+ KM/H",104,AM),("= 186+ MPH",84,WH)]),("names",at("hide"),at("cell"),302,[("DIARIOMOTOR / CAR THROTTLE",44,RED)]),("hidden",at("hide"),at("cell"),410,[("HIDDEN TAPE?",112,WH)]),("years",46.55,48.18,648,[("HOW MANY YEARS?",62,WH)]),
+("court1",48.95,50.63,532,[("POLICE IN COURT, 130 MPH:",46,AM),("WHEN STOPPED",70,WH)]),
+("court2",50.63,53.15,330,[("DASHBOARD READING, 310 KM/H",46,AM),("(ABOUT 193 MPH, OUR CONVERSION):",36,SF),("BEFORE THE STOP",70,WH),None,("POLICE IN COURT, 130 MPH:",46,AM),("WHEN STOPPED",70,WH)]),
 ("fine",55.02,56.70,205,[("£155 + £35 = £190",88,WH)]),("ban",56.95,58.84,205,[("28-DAY DRIVING BAN",78,WH)]),
 ("quote",59.35,60.93,350,[("“I know it's morally wrong,",56,WH),("but it is what it is.”",56,WH),("TOP GEAR, 2020",40,SF)]),
 ("y2008",61.05,62.70,330,[("2008",150,AM)]),("whatfor",67.81,T,330,[("WHAT FOR?",124,WH)])]
@@ -98,7 +98,7 @@ def music():
     def pluck(m,d=.5,b=1.1): x=tt(d);return sum(np.sin(2*np.pi*hz(m)*h*x)*np.exp(-x*(6+5*h))/h**b for h in range(1,6))
     def pad(m,d): x=tt(d);return sum(np.sin(2*np.pi*hz(m)*c*x)+.25*np.sin(4*np.pi*hz(m)*c*x) for c in(.996,1,1.005))/3*np.minimum(1,x*2.5)*np.minimum(1,(d-x)*2.5)
     x=tt(.35);kick=np.sin(2*np.pi*(46*x+2.4*(1-np.exp(-x*30))))*np.exp(-x*10);x=tt(.2);snap=nm(bp(nz(.2),1100,5000))*np.exp(-x*24);x=tt(.05);hat=nm(bp(nz(.05),6500,15000))*np.exp(-x*85);x=tt(.12);tick=np.sin(2*np.pi*1900*x)*np.exp(-x*70)
-    SEC=[(0,"dark"),(5.0,"tense"),(at("launch"),"work"),(at("lean"),"tense"),(at("tape"),"dark"),(at("again"),"work"),(at("score"),"tense"),(27.92,"none"),(at("cops"),"tense"),(31.9,"none"),(at("gentle"),"farm"),(at("tapeout"),"dark"),(at("hide"),"none"),(at("cell"),"none"),(at("court"),"dark"),(50.1+X,"none"),(at("money",.2),"farm"),(at("older"),"none"),(at("cover"),"tense"),(at("ring"),"big"),(at("needle"),"tense"),(67.75+X,"none"),(T+1,"none")]
+    SEC=[(0,"tense"),(at("dock"),"dark"),(at("launch"),"work"),(at("lean"),"tense"),(at("tape"),"dark"),(at("again"),"work"),(at("score"),"tense"),(27.92,"none"),(at("cops"),"tense"),(31.9,"none"),(at("gentle"),"farm"),(at("tapeout"),"dark"),(at("hide"),"none"),(at("cell"),"none"),(at("court"),"dark"),(50.1+X,"none"),(at("money",.2),"farm"),(at("older"),"none"),(at("cover"),"tense"),(at("ring"),"big"),(at("needle"),"tense"),(67.75+X,"none"),(T+1,"none")]
     for i in range(int(T/(B/2))+1):
         a=i*B/2;s=[k for q,k in SEC if q<=a+.01][-1];bar=(i//8)%4;root=[33,29,36,31][bar];ch=[[57,60,64],[57,60,65],[55,60,64],[55,59,62]][bar]
         if s=="none": continue
@@ -125,8 +125,9 @@ def sound():
     for n,a,_ in LN: y=librosa.load(OUT/"voice"/f"{n}.wav",sr=SR)[0];i=int(a*SR);v[i:i+len(y)]+=y[:N-i]
     def put(t,y,g,b=s): i=max(0,int(t*SR));b[i:i+len(y)]+=g*y[:max(0,len(b)-i)]
     P=lambda n,d,g,k,l=.4: put(at(n,d),fx(k,l),g)
-    for n,k,g in [("launch","night",.05),("tape","night",.10),("cops","night",.06),("gentle","night",.10),("duo","room",.10),("tapeout","room",.06),("slot","room",.06),("speed","room",.05),("hide","room",.05),("cell","room",.07),("court","room",.10),("money","shop",.06),("calendar","shop",.07),("older","shop",.05),("cover","room",.06),("ring","farm",.06)]: put(at(n),fade(amb(k,dur(n)+.1)),g)
-    P("recall",.20,.55,"click",.15);x=tt(5.6);put(.30,fade(nm(np.sin(2*np.pi*120*x)+.5*np.sin(2*np.pi*240*x)+.12*np.sin(2*np.pi*1980*x)),.05,.4),.055);P("recall",.28,.22,"bell",.7);P("recall",4.75,.20,"whoosh",.8);P("recall",5.78,.30,"paper",.35);P("recall",6.08,.62,"thud",.25)
+    for n,k,g in [("dock","room",.10),("launch","night",.05),("tape","night",.10),("cops","night",.06),("gentle","night",.10),("duo","room",.10),("tapeout","room",.06),("slot","room",.06),("speed","room",.05),("hide","room",.05),("cell","room",.07),("court","room",.10),("money","shop",.06),("calendar","shop",.07),("older","shop",.05),("cover","room",.06),("ring","farm",.06)]: put(at(n),fade(amb(k,dur(n)+.1)),g)
+    a=at("rush");d=dur("rush")+.03;put(a,fade(drive([(0,236),(d,284)],d,11),.01,.03),ENG*.72,e);d=dur("recall");put(at("recall"),fade(bp(drive([(0,284),(d,288)],d,12),40,420),.02,.03),ENG*.30,e);d=dur("rear")+.02;put(at("rear"),fade(drive([(0,226),(d,286)],d,13),.02,.05),ENG*.62,e)   # the first eight seconds: outside, inside, outside, silence in court
+    P("recall",.20,.55,"click",.15);x=tt(dur("recall")-.32);put(at("recall",.30),fade(nm(np.sin(2*np.pi*120*x)+.5*np.sin(2*np.pi*240*x)+.12*np.sin(2*np.pi*1980*x)),.05,.4),.055);P("recall",.28,.22,"bell",.7);put(5.78,fx("paper",.30),.35);put(6.08,fx("thud",.62),.25);P("rear",0,.24,"whoosh",.9);P("dock",.0,.20,"clunk",.25)
     # the road: one long pull, a cut to another run, then away again until the voice says 200
     a=at("launch");d=at("lean")-a+.06;put(a,fade(drive([(0,165),(1.5,262),(1.62,205),(4.2,275),(4.34,222),(7.4,282),(d,286)],d),.02,.08),ENG*.62,e)
     a=at("lean");d=dur("lean")+.02;y=drive([(0,240),(1.0,246),(1.15,226),(1.5,240),(d,232)],d,2);y*=1-.35*(np.sin(2*np.pi*7*tt(d))>.3)*(tt(d)>.85)[:len(y)];put(a,fade(y,.02,.03),ENG*.55,e)
@@ -158,14 +159,15 @@ ZOOM=",scale=w='2*trunc(540*(1+0.045*max(0,t-1.5)))':h=-2:eval=frame:flags=bicub
 def film(half):
     d=OUT/"nagata2/shots";args=[];flt=[];n=len(SH)
     for i,(k,c) in enumerate(SH): args+=["-i",next(d.glob(f"[0-9][0-9]_{k}.mp4"))];flt.append(f"[{i}:v]trim=end_frame={c},setpts=PTS-STARTPTS,scale=1080:1920{ZOOM if k=="ring" else ""},setsar=1[v{i}]")
-    args+=["-i",OUT/"mix.wav"];flt.append("".join(f"[v{i}]" for i in range(n))+f"concat=n={n}:v=1[c0]");lay=[(stamp(s),40,y,a,b) for s,a,b,y in STAMPS]
+    args+=["-i",OUT/"mix.wav"];flt.append("".join(f"[v{i}]" for i in range(n))+f"concat=n={n}:v=1[c0]");lay=[(stamp(s),640 if y==742 else 40,y,a,b)   # 742: beside his head in the cell
+          for s,a,b,y in STAMPS]
     for q,a,b,y,rows in CARDS: p,x=card(q,rows);lay.append((p,x,y,a,b))
     hold={"card_open1.png","card_open2.png","card_court1.png","card_court2.png"}
     for j,(p,x,y,a,b) in enumerate(lay):
-        L=b-a;hard=abs(a-at("hide"))<.01;fi=0.001 if p.name in("card_open2.png","card_court2.png") or a==0 else .1;fo=.001 if p.name in("card_open1.png","card_court1.png") else .15
-        if hard:   # on from the first frame of the shot to the last, no fades: the picture starts two frames early and is cut to the shot
-            args+=["-loop","1","-framerate","30","-t",f"{L+.2:.3f}","-i",p];flt.append(f"[{n+1+j}:v]format=rgba,setpts=PTS+{a-2/FPS}/TB[s{j}];[c{j}][s{j}]overlay=x={x}:y={y}:eof_action=pass:enable='between(t,{a-.01},{b-.02})'[c{j+1}]");continue
-        args+=["-loop","1","-framerate","30","-t",f"{L:.3f}","-i",p];flt.append(f"[{n+1+j}:v]format=rgba,fade=in:st=0:d={fi}:alpha=1,fade=out:st={L-fo:.3f}:d={fo}:alpha=1,setpts=PTS+{a}/TB[s{j}]");flt.append(f"[c{j}][s{j}]overlay=x={x}:y={y}:eof_action=pass:enable='between(t,{a},{b})'[c{j+1}]")
+        # hard in: there on the first frame, so the picture starts two frames early; hard out: there on the last frame of the shot
+        L=b-a;hi=a==0 or abs(a-at("hide"))<.01 or p.name in("card_open2.png","card_court2.png");ho=abs(a-at("hide"))<.01 or p.name in("card_open1.png","card_court1.png");e=2/FPS if hi else 0
+        fx_=("" if hi else ",fade=in:st=0:d=0.1:alpha=1")+("" if ho else f",fade=out:st={L+e-.15:.3f}:d=0.15:alpha=1")
+        args+=["-loop","1","-framerate","30","-t",f"{L+e+.1:.3f}","-i",p];flt.append(f"[{n+1+j}:v]format=rgba{fx_},setpts=PTS+{a-e}/TB[s{j}]");flt.append(f"[c{j}][s{j}]overlay=x={x}:y={y}:eof_action=pass:enable='between(t,{a-.01},{b-(.02 if ho else 0)})'[c{j+1}]")
     flt.append(f"[c{len(lay)}]subtitles={OUT/'subs.ass'}:fontsdir={P1/'assets'},format=yuv420p[o]");out=OUT/("preview.mp4" if half else "nagata_part2.mp4")
     subprocess.run(["ffmpeg","-y","-v","error",*map(str,args),"-filter_complex",";".join(flt),"-map","[o]","-map",f"{n}:a","-frames:v",str(TOTAL),"-c:v","libx264","-crf","17" if not half else "23","-preset","medium" if not half else "veryfast","-r",str(FPS),"-c:a","aac","-b:a","256k","-movflags","+faststart",str(out)],check=True);print(out,T)
 if __name__=="__main__":

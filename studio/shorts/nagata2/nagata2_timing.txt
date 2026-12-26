@@ -1,5 +1,9 @@
 # name seconds speed. Cut to the words of the voice.
-recall     8.0667 1
+rush       1.3333 1
+recall     2.0667 1
+rear       1.6667 1
+dock       0.9000 1
+paper      2.1000 1
 launch     2.0667 1
 hands      1.9333 1
 along      2.9000 1
