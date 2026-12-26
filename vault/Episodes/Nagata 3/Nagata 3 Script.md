@@ -7,14 +7,14 @@ episode: "[[Nagata 3]]"
 > [!warning] Draft 3, not approved
 > Written 2026-12-26 from [[Nagata 3 Research]]. Rewritten the same day after rounds 1 and 2 in [[Nagata 3 Feedback]]. Passed retention and accuracy; not approved by Ernesto.
 
-175 written words, 205 spoken: 58.6 seconds at 3.5 words a second. Counted by program with every figure read in full, "two hundred and twenty-two" as five words, and G T R as three. 2013 and 2020 are "twenty thirteen" and "twenty twenty". The limit is 245.
+175 written words, 203 spoken: 58.0 seconds at 3.5 words a second. Counted by program with every figure read in full, "two hundred and twenty-two" as five words, and G T R as three. 2013 and 2020 are "twenty thirteen" and "twenty twenty". The limit is 245.
 
 Fact IDs belong to [[Nagata 3 Research]] unless another note is named.
 
 | # | Narration | Facts | Picture | Camera | On-screen text | Sound |
 |---|---|---|---|---|---|---|
 | 1 | This man hits 222 miles an hour in a V12 Supra. Then, Option magazine reports, he tells his crew sorry, again and again. | F1, F4, F5, F12, F13, F24, F33, F34 | Early morning, the sun already up. The gold wide-body Supra stands still, heat shimmering off it, 222 lit on the board beside it. Nagata stands in front, facing his crew, face grave, palms together. Nobody celebrates. | One unbroken move for the first 5 seconds: medium-wide with man, car and board all big, slow push to his face | From the first frame: 222 MPH, large, and SORRY above him. Small: 358.22 KM/H = 222.6 MPH, OUR CONVERSION. Trackside sign: NARDÒ, ITALY, 2008. Stamps: REPORTED, OPTION and REENACTMENT | A V12 winding down, then ticking metal and wind |
-| 2 | This is Smokey Nagata, once arrested after a British motorway run. This time, he's on a test track in Italy. | F12, F13, F33, F38; [[Nagata 2 Research]] F4, F23 | Start on his face from line 1. Blue light sweeps over it and shows the narrow 1998 gold Supra behind him. The light turns to sunrise, and the wide-body gold V12 Supra rolls onto an empty circular test track. | Match move from his face through blue light to sunrise, rising to show the ring | SMOKEY NAGATA. ENGLAND, 1998, then TEST TRACK, ABOUT 12.6 KM ROUND. A DIFFERENT SUPRA beside the second car | One siren chirp, cut to open air |
+| 2 | This is Smokey Nagata, once arrested after a British motorway run. This time, he's on a test track in Italy. | F12, F13, F33, F38; [[Nagata 2 Research]] F4, F23 | Start on his face from line 1. Blue light sweeps over it and shows the 1998 gold Supra behind him. The light turns to sunrise, and the wide-body gold V12 Supra rolls onto an empty circular test track. | Match move from his face through blue light to sunrise, rising to show the ring | SMOKEY NAGATA. ENGLAND, 1998, then TEST TRACK, ABOUT 12.6 KM ROUND. A DIFFERENT SUPRA beside the second car | One siren chirp, cut to open air |
 | 3 | That V12 comes from a Toyota limousine, the Century. Plus two turbos. | F24, F25 | A long black saloon's bonnet opens, the V12 lifts out, swings across and drops into the gold Supra. Two turbos click on, one, two. | Follow the engine from one car to the other | TOYOTA CENTURY V12 + 2 TURBOS. No turbo model name | Chain hoist, heavy clunk, two clicks |
 | 4 | Option says heat is already a worry, so they add a second radiator. | F17 | The big radiator is moved to the rear, a small one slides in at the front. | Slide along the car, back to front | RADIATOR 1, RADIATOR 2. Stamp: REPORTED, OPTION | Two metal clicks, then the engine fires |
 | 5 | Five runs, Option reports, and past 217, the engine overheats. | F9, F10, F14 | The gold car streaks round the ring. Five bars rise past one marked line, the third the tallest. On the last words, cut to heat shimmering off the car at speed. | High over the ring, across the board, then locked alongside the car | 5 RUNS, ALL OVER 350 KM/H. Small, on the line: 350 KM/H = 217.5 MPH, OUR CONVERSION. No figures on the bars. Stamp: REPORTED, OPTION | Five engine passes, the third the loudest, then a strained note |
@@ -50,7 +50,7 @@ Only one: the line on customers' cars (F60) was cut, because it interrupted the 
 
 - **Length:** 245 spoken words is the limit. Do not add words.
 - **Line 1:** REENACTMENT must stay. Option describes a grave face, self-blame and repeated apologies: no tears and no deep bow. SORRY is a sign, not a quote.
-- **Two Supras:** the 1998 car is narrow and has the RB26 engine. The 2008 car is the gold wide-body V12. Never swap them.
+- **Two Supras:** the 1998 car has the RB26 engine. The 2008 car is the gold wide-body V12. Never swap them.
 - **Heat:** a reported symptom, never the proven cause of the miss. No picture may join the needle to the missed target.
 - **Revs:** no rpm figure or readable rev counter anywhere.
 - **Line 5:** the bars show the order of the runs, not when the heat began. Do not show which run overheated.
