@@ -692,3 +692,53 @@ Asked for line 7 to be checked against the hidden tape story, without assuming N
 - **Accuracy review:** passed the first two sentences and asked for wording that fits one tape, no claim about who hid it, and no picture that puts the hiding after the seizure. The final version then passed accuracy on 2026-12-26.
 
 On version 2's picture and sound, Ernesto wrote on 2026-12-26: "everythings good lets keep goin". That does not approve the description, the pinned comment or posting.
+
+## Quality check 3, Quality Controller, 2026-12-26
+
+**Verdict:** PASS. No must-fix fault found. Nobody has listened to the film: a person has to.
+
+Checked: `nagata_part2_v3.mp4`, 61,389,298 bytes, against version 2 and the locked script with the new line 7. Stills: `/mnt/project-files/vault/qc-nagata2-v3/`.
+
+### What changed, by program
+
+All 2,079 frames of version 2 and 2,090 of version 3 were compared at 270x480. The part after the new section sits 11 frames (0.367 s) later.
+
+- **Re-made:** 0:37.3 to 0:45.27, line 7.
+- **Fixes:** the cell sign, 0:46.8 to 0:48.5, and the court stamp, 0:53.4 to 0:53.9.
+- **Not declared:** about 40 other places, each 1 to 3 frames long, differ. In the ten compared by eye, only the caption differs: version 2 drew two captions over each other for one frame, version 3 does not. An improvement, not a fault.
+- Nothing else changed beyond encoder noise.
+- **Sound:** before 0:37 and after the new section it matches version 2, apart from small encoding differences.
+
+### New section
+
+| Time | Seen | Result |
+|---|---|---|
+| 0:37.3 to 0:39.9 | A gloved hand takes one tape from the camera, then holds it at a machine with a wider slot. REPORTED, OPTION from 0:37.4. JAPANESE FORMAT, HARD TO CHECK about 1.8 s | Pass |
+| 0:39.9 to 0:42.77 | One tape on a table. HIS WORDS, 300+ KM/H = 186+ MPH, about 2.3 s | Pass |
+| 0:42.77 to 0:45.27 | One tape slides into shadow. No hand, face or police. HIDDEN TAPE?, DISPUTED and DIARIOMOTOR / CAR THROTTLE are at full strength on the first and last frames and in every frame viewed between | Pass |
+
+Viewed at four frames a second or more, plus the frames at each cut. Never two tapes in one frame. Signs are spelled as in the script and readable, and no caption covers a sign.
+
+### The two fixes
+
+- **Cell:** HOW MANY YEARS? clears his hair, apart from a touch at the tip as the sign appears. HIS WORDS no longer covers the tally marks. Pass.
+- **Court:** REPORTED, MAX POWER stays at full strength until about 0:53.7, through "first", then fades. WE FOUND NO COURT RECORD is clear. Pass.
+
+### Speech, sound, file, texts
+
+- **Speech:** small.en and medium.en on the final mix. Line 7 is word for word. All other lines match, with two uncertain spots. One medium.en pass dropped "The" before "penalty"; small.en heard it. "What for?" came back as "but for" or "well, for" in some passes and correctly in the full medium.en pass. That sound is the same as in version 2, which gave the same mishearing. A person should listen to the last line.
+- **Captions file:** equals the script word for word, 223 words, compared by program. Times run in order and end at 1:09.3.
+- **Sound:** -14.3 LUFS, true peak -1.3 dB, range 2.5 LU. Full silence 0:53.9 to 0:55.1, on purpose. The tail is near -36 dB.
+- **File:** 1080x1920, 30 frames a second, 69.67 s (limit 70), 2,090 frames, H.264, AAC, 61.4 MB. No blank or frozen stretch found.
+- **Texts:** title, description and pinned comment equal [[Nagata 2 Publishing]]. They fit the script and do not mention a tape, so nothing says Nagata hid one. Description and pinned comment still need Ernesto's yes.
+
+### Accuracy, line 7
+
+- [Option](https://motor-fan.jp/article/157447/): the tape was seized, the formats differed so it was not easy to check, and his words give 300km/hオーバー. Supported.
+- [Diariomotor](https://www.diariomotor.com/noticia/reino-unido-smokey-nagata-toyota-supra/) (stored copy) says Nagata hid one onboard tape before the arrest. [Car Throttle](https://www.carthrottle.com/news/supra-video-has-it-all-burnouts-speeding-and-angry-policemen) says tapes were down the cameraman's trousers. "Other reports say a tape was hidden", stamped DISPUTED, is supported. The film does not say who hid it.
+
+### Not checked
+
+- Nobody heard it. Listen to the joins at 0:37.3 and 0:45.3, the new line 7, "read" said as "red" in line 1, "Nagata", and "What for?".
+- The Max Power page, the engine recording's page and licence, and the music and effects licences, as before.
+- Sources for unchanged lines were not opened again. The film was not seen on a real phone.

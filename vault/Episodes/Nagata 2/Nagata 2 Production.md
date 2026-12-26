@@ -10,3 +10,7 @@ episode: "[[Nagata 2]]"
 - **Texts and captions:** `upload.md` and `nagata_part2_captions.srt` in the same folder.
 - **Code:** branch `claude/project-thread-vt9cih`, `studio/shorts/nagata2/`.
 - **Evidence frames:** `vault/qc-nagata2/` in the project files.
+
+## Version 3, 2026-12-26
+
+Current file: `/mnt/project-files/shorts/nagata-part2/nagata_part2_v3.mp4` (69.67 s). It replaces version 2: new line 7 voice and shots, two small sign fixes, no overlapping captions.

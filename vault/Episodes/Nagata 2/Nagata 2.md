@@ -2,15 +2,15 @@
 type: "episode"
 title: "310 km/h on the Display, 130 mph in Court"
 series: "Smokey Nagata"
-stage: "6 Production"
-owner: "Producer"
-waiting_on: "Producer"
-next_step: "Re-make the tape shot with the approved line 7, then a new quality check"
+stage: "8 Video approval"
+owner: "Orchestrator"
+waiting_on: "Ernesto"
+next_step: "Watch and listen to version 3, then approve the video, description and pinned comment"
 rejections: 10
 retention_pass: 2026-12-26
 accuracy_pass: 2026-12-26
 script_approved: 2026-12-26
-quality_pass:
+quality_pass: 2026-12-26
 video_approved:
 published:
 video_url:
