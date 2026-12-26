@@ -67,6 +67,7 @@ Checked 2026-12-25. “Lines” are the lines of the locked script that cite the
 | F53 | The bonnet lifted at about 190 mph that night | unverified | [Top Gear](https://www.topgear.com/car-news/modified/meet-man-who-attempted-200mph-a-british-motorway), his words: “at 190-odd”. [Max Power transcription](https://speedguide.net/forums/viewtopic.php?t=94772) mentions 190 only for an earlier incident, before a car show, so it does not support this | Do not use | none |
 | F54 | He pleaded guilty | unverified | [Max Power transcription](https://speedguide.net/forums/viewtopic.php?t=94772). The charge is not named | Not in the voice | none |
 | F55 | The V12 Supra that ran at Nardò in 2008 was gold | unverified | [Option report on the company site](https://topsecret-jpn.com/projects-archive/ts8012v-supra/): 金色の戦闘機. One report, found in quality check 1 | Picture only, line 12: draw it gold or keep it covered | none |
+| F56 | A tape was hidden from police | disputed | [Diariomotor](https://www.diariomotor.com/noticia/reino-unido-smokey-nagata-toyota-supra/) says Nagata hid one onboard tape before the arrest. [Car Throttle](https://www.carthrottle.com/news/supra-video-has-it-all-burnouts-speeding-and-angry-policemen) says tapes were in the cameraman's trousers. Neither names a source; [Option](https://motor-fan.jp/article/157447/) does not mention it | “Other reports say a tape was hidden.” Never who hid it, never that there were two | 7 |
 
 ### How far the voice can go on 310 km/h against 130 mph
 
