@@ -4,12 +4,12 @@ title: "310 km/h on the Display, 130 mph in Court"
 series: "Smokey Nagata"
 stage: "6 Production"
 owner: "Producer"
-waiting_on: "Ernesto"
-next_step: "Watch the new Nagata 1 and react to it; Part 2 production starts after that"
-rejections: 9
-retention_pass: 2026-12-25
-accuracy_pass: 2026-12-25
-script_approved: 2026-12-25
+waiting_on: "Producer"
+next_step: "Re-make the tape shot with the approved line 7, then a new quality check"
+rejections: 10
+retention_pass: 2026-12-26
+accuracy_pass: 2026-12-26
+script_approved: 2026-12-26
 quality_pass:
 video_approved:
 published:
@@ -21,7 +21,7 @@ stayed_pct:
 avg_viewed_pct:
 subs_gained:
 legacy: false
-updated: 2026-12-25
+updated: 2026-12-26
 ---
 # Nagata 2: 310 km/h on the Display, 130 mph in Court
 
@@ -29,4 +29,4 @@ updated: 2026-12-25
 
 The gold RB26 Supra on the A1(M), November 1998. Max Power reported 310 km/h on the car's display, and said police told the court 130 mph.
 
-No animation until Ernesto has reacted to [[Nagata 1]]. The script was approved on 2026-12-25.
+The script was approved and locked on 2026-12-25; line 7 was replaced with approval on 2026-12-26. [[Nagata 1]] is posted, so animation can start.

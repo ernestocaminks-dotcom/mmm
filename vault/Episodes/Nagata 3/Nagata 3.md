@@ -2,13 +2,13 @@
 type: "episode"
 title: "The Apology at 222 mph"
 series: "Smokey Nagata"
-stage: "1 Topic"
-owner: "Trend Scout"
-waiting_on: "Orchestrator"
-next_step: "Starts after Nagata 2 has an approved script"
-rejections: 0
-retention_pass:
-accuracy_pass:
+stage: "5 Script approval"
+owner: "Orchestrator"
+waiting_on: "Ernesto"
+next_step: "Approve or change the script"
+rejections: 3
+retention_pass: 2026-12-26
+accuracy_pass: 2026-12-26
 script_approved:
 quality_pass:
 video_approved:
@@ -21,7 +21,7 @@ stayed_pct:
 avg_viewed_pct:
 subs_gained:
 legacy: false
-updated: 2026-12-25
+updated: 2026-12-26
 ---
 # Nagata 3: The Apology at 222 mph
 

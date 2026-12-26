@@ -9,7 +9,33 @@ LABELS = {"confirmed", "corroborated", "disputed", "unverified", "unknown"}
 REQUIRED = ["title", "stage", "owner", "waiting_on", "next_step", "rejections", "updated"]
 # field that must hold a date once an episode is past the stage
 GATES = [("retention_pass", 4), ("accuracy_pass", 4), ("script_approved", 5), ("quality_pass", 7), ("video_approved", 8)]
-WORDS_PER_SECOND = 3.55
+WORDS_PER_SECOND = 3.5
+
+
+def number_words(n):
+    """How many words a figure under a million takes when read aloud in full."""
+    if n >= 2010 and n < 2100:
+        return 1 + number_words(n % 100)  # a year: "twenty thirteen"
+    if n >= 1000:
+        return number_words(n // 1000) + 1 + (number_words(n % 1000) if n % 1000 else 0)
+    if n >= 100:
+        return 2 + (1 + number_words(n % 100) if n % 100 else 0)
+    return 1 if n <= 20 or n % 10 == 0 else 2
+
+
+def spoken_words(text):
+    """Words as heard: 222 is five words, GT-R is three."""
+    total = 0
+    for word in text.split():
+        core = word.strip(".,?!:;\"'“”").replace(",", "")
+        if core.isdigit():
+            total += number_words(int(core))
+        elif core == "GT-R":
+            total += 3
+        else:
+            total += 1
+    return total
+
 
 
 def frontmatter(text):
@@ -108,9 +134,9 @@ def check(vault):
                     errors.append(f"{name} line {r['#']}: {i} is not in the fact table")
                 elif facts[i].get("Label") == "unknown":
                     errors.append(f"{name} line {r['#']}: uses {i}, which is labelled unknown")
-        words = sum(len(r["Narration"].split()) for r in script)
+        words = sum(spoken_words(r["Narration"]) for r in script)
         seconds = words / WORDS_PER_SECOND
-        notes.append(f"{name}: {words} words, about {seconds:.0f} s")
+        notes.append(f"{name}: {words} spoken words, about {seconds:.0f} s")
         if script and not 53 <= seconds <= 72:
             errors.append(f"{name}: about {seconds:.0f} s, outside 55 to 70 s")
     return errors, notes, len(files)

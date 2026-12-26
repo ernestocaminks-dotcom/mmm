@@ -4,6 +4,7 @@ episode: "[[Nagata 1]]"
 ---
 # Nagata 1 Publishing
 
+Posted by Ernesto on YouTube on 2026-12-25: https://www.youtube.com/shorts/dKdeLeOPMBU. The public page shows the recommended title and the engine sound credit. TikTok and Instagram: not known.
 
 **Title (recommended):** The Secret Behind Smokey Nagata's TOP SECRET
 
@@ -16,6 +17,8 @@ Other two:
 Before the gold Supra and the 1998 motorway run, Kazuhiko "Smokey" Nagata packed mufflers into boxes at Trust, the company behind GReddy. In his own telling, a quiet deal with two senior people there is where the name TOP SECRET comes from.
 
 Part 1 of 3. The early years come from Nagata's own interviews, and some details differ between them. Scenes are animated reconstructions, not archive footage.
+
+Engine sound: "Nissan Skyline GT-R R34 V-Spec - Raw Sound 4K" by Matteo Torrisi Officina Del Pilota (https://www.youtube.com/watch?v=GWgYGT9IM4E), CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), trimmed and mixed.
 
 #SmokeyNagata #TopSecret #JDM #Supra #CarHistory
 
