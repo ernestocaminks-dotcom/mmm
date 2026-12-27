@@ -187,3 +187,29 @@ First run of the new gates, on a script that had passed the old reviews and was 
 | 3 | editor | PASS, scores 9, 8, 8, 8, 8 | Nothing | |
 
 The 400 on the sign does not undo Ernesto's correction of 2026-12-26: that was to remove the spoken "Others say even higher" unless a source exists. It stays out of the voice.
+
+## Final gate, round 1, 2026-12-27, film of 58.4 s
+
+**Verdict:** SEND BACK. Full review in `Reviews/final 1.json`. All 11 lines are true as worded. Sound -14.1 LUFS, peak -1.4 dB.
+
+| Where | Problem | Fix | Goes to |
+|---|---|---|---|
+| 12.5 s | "Italy" is heard as "early" by three speech models | New take | Producer |
+| 40.2 to 41.0 s | The gold 2013 GT-R looks red from behind | Only the lamps red | Producer |
+| 36.8 to 37.0 s | The bonnet cuts through Nagata's face, the engine breaks up | Move him, keep the engine whole | Producer |
+| 33.2 to 34.8 s | The DISPUTED sign is up only 1.6 s | At least 2.5 s, larger 400 line | Producer |
+| Caption | "He was after 236" states a disputed target as fact | "Option gives his target as 236" | Orchestrator, done |
+| Texts | Licence version not given on the source page | "Creative Commons Attribution" with the link YouTube uses | Orchestrator, done |
+
+Added by the Orchestrator: both texts say the narrator is an AI voice.
+
+377.246 stands: two written sources print it, 377.242 comes only from subtitles nobody here could open. The 2013 driver stays unverified.
+
+## Facts and editor, round 4, 2026-12-27, draft 7
+
+**Verdict:** PASS from both. Only line 1's picture and camera changed. Reviews in `Reviews/facts 4.json` and `Reviews/editor 4.json`.
+
+They also caught, outside the script:
+
+- Description and caption gave the 380 km/h target without saying that other reports give 400. Fixed.
+- Option says Nagata wore a helmet, the film shows him bareheaded. The description now says so, and the driving shot of line 6 gets the REENACTMENT stamp.
