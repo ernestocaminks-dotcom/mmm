@@ -101,8 +101,8 @@ class Comments(unittest.TestCase):
         self.drafted("Good question!", "question")
         self.assertIn("automatic list", self.fault(AUTO, "Good question!"))
 
-    def test_the_real_rules_are_closed_and_cannot_be_widened_past_the_limit(self):
-        self.assertEqual(c.rules()["mode"], "closed")                         # change this line only with Ernesto's yes
+    def test_the_real_rules_need_a_yes_per_reply_and_cannot_be_widened_past_the_limit(self):
+        self.assertEqual((c.rules()["mode"], c.rules()["auto_kinds"]), ("approve", set()))   # Ernesto, 2026-12-27. Change this only with a new yes
         with tempfile.TemporaryDirectory() as d:
             p = pathlib.Path(d) / "r.md"
             p.write_text("---\nmode: auto\nauto_kinds: [thanks, question, correction]\n---\n")

@@ -1,17 +1,17 @@
 ---
 type: rules
-mode: closed
+mode: approve
 auto_kinds: []
 daily_limit: 10
 ---
 # Comment replies
 
-**Proposed on 27 December 2026. Not approved by Ernesto yet, so `mode` is `closed` and no public reply goes out.**
+**Approved by Ernesto on 27 December 2026.** Asked "Approve the reply workflow, with your yes on each exact reply?", Ernesto chose "Yes, I approve each reply". `mode` is `approve`: only exact words with their own yes go out. Ernesto also wrote: "Start with Instagram. Draft each response and show me the exact wording. Only send a reply after I explicitly approve those exact words. Do not enable automatic replies or send anything without approval. Keep this approval process until we've tested the quality and reliability of the replies."
 
 | Mode | What it allows | Who turns it on |
 |---|---|---|
-| closed | Nothing is sent. Comments are read and drafts are written | The start |
-| approve | Only a reply whose exact words Ernesto approved in chat | Ernesto, by approving this note |
+| closed | Nothing is sent. Comments are read and drafts are written | Any time, as the stop switch |
+| approve | Only a reply whose exact words Ernesto approved in chat | Ernesto, on 27 December 2026. In use |
 | auto | Also simple thanks and opinions, without a yes for each | Ernesto, later and separately, naming the kinds |
 
 Only Ernesto's words in chat change `mode`, `auto_kinds` or `daily_limit`. Quote them here with the date.
