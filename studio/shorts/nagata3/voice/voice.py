@@ -15,7 +15,9 @@ def phon(t):
         p=subprocess.run(["espeak-ng","-q","--ipa=3" if False else "--ipa","--tie=^","-v","en-us" if L=="en" else "es-419",part],capture_output=True,text=True).stdout.strip().replace("\n"," ")
         for k in sorted(MAP,key=len,reverse=True): p=p.replace(k,MAP[k])
         out.append((" " if out else "")+p.replace("^",""))
-    return "".join(out)
+    p="".join(out)
+    for a,b in D.get("fix",{}).items(): p=p.replace(a,b)   # sounds espeak gets wrong for this voice
+    return p
 wm=WhisperModel("medium" if L=="en" and os.environ.get("WM") else "small",compute_type="int8",cpu_threads=4);n=lambda w:re.sub(r"[^\wáéíóúñ]","",w.lower());res=[]
 for name,text,gap,*_ in D["lines"]:
     ids=[vocab[c] for c in phon(text) if c in vocab]

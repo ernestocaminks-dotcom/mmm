@@ -10,4 +10,3 @@
 - `nagata3_gtr.h`: the gold 2013 GT-R (dark windows, nobody inside). `nagata3_sets.h`: track, speed board, bars, workshop, V12, turbos, radiators.
 - Two Supras, never swap them: `supra()` is the 1998 RB26 car, `v12()` the gold wide-body car of 2008.
 - Both engines are built from the one real RB26 recording (`../nagata1/sound/CREDITS.md`): the V12 is layered higher and smoother, the GT-R lower with an added turbo whistle. Neither is a recording of the real car.
-- The recogniser hears "in Italy" as "and early" in every take; the word is spoken and the caption shows it.

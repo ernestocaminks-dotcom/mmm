@@ -9,7 +9,7 @@ TOTAL=f;T=TOTAL/FPS;at=lambda n,d=0.:K[n][0]/FPS+d;dur=lambda n:(K[n][1]-K[n][0]
 LEAD=.03;W=[];LN=[];t=LEAD
 for l in json.load(open(H/"voice/words.json")): LN.append((l["shot"],t,l["len"]));W+=[(t+a,x,t+l["len"]) for a,x in l["words"]];t+=l["len"]+l["gap"]
 KEEP={"Supra","Option","Smokey","Nagata","British","Italy","Toyota","Century","Celsius","Top","Gear","V12","GT-R"}
-SP=[("222 miles","222 miles",0),("V12 Supra.","V12 Supra",0),("Then,","then",0),("sorry,","SORRY",1),("Smokey Nagata,","SMOKEY NAGATA",1),("the Century.","the Century",0),("two turbos.","TWO TURBOS",1),("217 miles","217 miles",0),("107 Celsius.","107 CELSIUS",1),("five runs,","five runs",0),("236,","236",1),("second radiator.","second radiator",0),("a GT-R.","a GT-R",0),("own GT-R.","own GT-R",0),("sorry for?","sorry for?",0),("revenge match.","REVENGE MATCH",1),("234.","234",1),("249.","249",1),("249 miles","249 miles",0),("So, will he?","SO, WILL HE?",1)]
+SP=[("222 miles","222 miles",0),("V12 Supra.","V12 Supra",0),("Then,","then",0),("sorry,","SORRY",1),("Smokey Nagata,","SMOKEY NAGATA",1),("the Century.","the Century",0),("two turbos.","TWO TURBOS",1),("217 miles","217 miles",0),("107 Celsius.","107 CELSIUS",1),("five runs,","five runs",0),("236,","236",1),("second radiator.","second radiator",0),("a GT-R.","a GT-R",0),("own GT-R.","own GT-R",0),("he sorry for?","he sorry for?",0),("revenge match.","REVENGE MATCH",1),("234.","234",1),("249.","249",1),("249 miles","249 miles",0),("So, will he?","SO, WILL HE?",1)]
 for k,v in dict(OUT=OUT,SH=SH,K=K,TOTAL=TOTAL,T=T,W=W,LN=LN,KEEP=KEEP,SP=SP).items(): setattr(p2,k,v)
 p2.at=at;p2.dur=dur;p2.col=lambda s:p2.ORG if s.startswith('HIS WORDS') else p2.RED if s=='DISPUTED' else p2.GRN
 # ---------------------------------------------------------------- stamps and cards. Every word here is from the locked script
@@ -17,7 +17,7 @@ WH,AM,SF,RED=p2.WH,p2.AM,p2.SF,p2.RED;REP="REPORTED, OPTION";CONV=("OUR CONVERSI
 w=lambda s:next(a for a,x,_ in W if x.startswith(s))
 # text, from, to, y, x, scale
 STAMPS=[(REP,0,at("who"),60,20,.86),("REENACTMENT",0,at("who"),60,585,.86),(REP,at("radrear"),at("streak"),60,40,1),(REP,at("streak"),at("needle"),60,40,1),
-("HIS WORDS",24.99,26.78,60,20,.80),(REP,at("needle",.1),26.78,60,510,.80),(REP,at("bars"),at("ask"),60,40,1),("DISPUTED",33.13,at("bay"),60,40,1),(REP,at("bay"),at("gtr"),60,40,1),
+("HIS WORDS",24.99,26.78,60,20,.80),(REP,at("needle",.1),26.78,60,510,.80),("REENACTMENT",at("eyes"),at("pass"),368,20,.70),(REP,at("bars"),at("ask"),60,40,1),("DISPUTED",at("board"),at("bay"),60,40,1),(REP,at("bay"),at("gtr"),60,40,1),
 (REP,at("gtr"),at("climb"),60,40,1),("HIS WORDS, TOP GEAR, 2020",at("older"),at("folder"),40,40,1)]
 OPEN=[("222 MPH",132,AM),("SORRY",84,WH),("358.22 KM/H = 222.6 MPH",42,WH),CONV,("NARDÒ, ITALY, 2008",42,SF)]
 GAP=[("GT-R: 377.246 KM/H = 234.4 MPH",46,AM),("SUPRA: 222.6",46,WH),("2008 TARGET, PER OPTION: 236",46,RED),CONV]
@@ -28,9 +28,9 @@ CARDS=[("open",0,at("who"),190,OPEN,None),("name",7.75,at("arrest"),190,[("SMOKE
 ("rad1",at("radrear",.1),at("radfront"),190,[("RADIATOR 1",100,WH)],None),("rad2",at("radfront"),at("streak"),190,[("RADIATOR 2",100,AM)],None),
 ("hot",at("streak"),at("needle"),190,[("OVERHEATS",112,RED),("ABOVE 350 KM/H",84,WH),("350 KM/H = 217.5 MPH",46,SF),CONV],None),
 ("w107",24.99,26.78,180,[("WATER:",44,WH),("107°C",104,RED)],44),("w85",at("needle",.1),26.78,180,[("PLAN:",40,SF),("ABOUT 85°C",60,WH)],560),
-("runs",at("bars"),at("ask"),190,[("5 RUNS LISTED,",80,WH),("ALL OVER 350 KM/H",66,AM)],None),("target",33.13,at("bay"),190,[("TARGET, PER OPTION:",48,SF),("380 KM/H = 236 MPH",78,RED),CONV,("OTHER REPORTS: 400 KM/H",38,SF)],None),
+("runs",at("bars"),at("ask"),190,[("5 RUNS LISTED,",80,WH),("ALL OVER 350 KM/H",66,AM)],None),("target",at("board"),at("bay"),190,[("TARGET, PER OPTION:",48,SF),("380 KM/H = 236 MPH",78,RED),CONV,("OTHER REPORTS: 400 KM/H",54,WH)],None),
 ("heat",35.5,at("gtr"),190,[("NOT JUST HEAT?",94,WH)],None),("n2013",at("gtr"),42.17,190,[("NARDÒ, 2013",104,WH)],None),("rev",42.17,at("climb"),190,[("NARDÒ, 2013",56,SF),("REVENGE MATCH",92,AM)],None),
-("g1",43.53,45.03,110,GAP[:1]+GAP[3:],None),("g2",45.03,46.17,110,GAP[:2]+GAP[3:],None),("g3",46.17,at("older"),110,GAP,None),
+("g1",43.53,45.07,110,GAP[:1]+GAP[3:],None),("g3",45.07,at("older"),110,GAP,None),
 ("c249",49.2,at("folder"),170,[("400 KM/H = 249 MPH",72,WH),CONV],None),("none",at("folder",.35),at("last"),110,[("NO VERIFIED",96,WH),("RECORD FOUND",96,WH)],None),("last",at("last"),T,330,[("249?",220,AM)],None)]
 # ---------------------------------------------------------------- heat haze over the hot car: rows and columns of the finished shot sway by a few pixels
 def warp():
@@ -132,7 +132,7 @@ def film(half):
     args+=["-i",OUT/"mix.wav"];flt.append("".join(f"[v{i}]" for i in range(n))+f"concat=n={n}:v=1[c0]");lay=layers();hard=lambda x:abs(x*FPS-round(x*FPS))<.01 and round(x*FPS) in cuts;ends={round(l[3]*FPS) for l in lay}
     for j,(p,x,y,a,b) in enumerate(lay):
         # on a cut a sign is simply there or gone with the picture; elsewhere it fades. Hard in: its own picture starts two frames early
-        L=b-a;hi=hard(a) or p.name in("card_v12b.png","card_g2.png","card_g3.png","card_rev.png");ho=hard(b) or round(b*FPS) in ends;e=2/FPS if hi else 0
+        L=b-a;hi=hard(a) or p.name in("card_v12b.png","card_g3.png","card_rev.png");ho=hard(b) or round(b*FPS) in ends;e=2/FPS if hi else 0
         fx_=("" if hi else ",fade=in:st=0:d=0.1:alpha=1")+("" if ho else f",fade=out:st={L+e-.15:.3f}:d=0.15:alpha=1")
         args+=["-loop","1","-framerate","30","-t",f"{L+e+.1:.3f}","-i",p];flt.append(f"[{n+1+j}:v]format=rgba{fx_},setpts=PTS+{a-e}/TB[s{j}]");flt.append(f"[c{j}][s{j}]overlay=x={x}:y={y}:eof_action=pass:enable='between(t,{a-.01},{b-(.02 if ho and b<T else 0)})'[c{j+1}]")
     flt.append(f"[c{len(lay)}]subtitles={OUT/'subs.ass'}:fontsdir={p2.P1/'assets'},format=yuv420p[o]");out=OUT/("preview.mp4" if half else "nagata_part3.mp4")

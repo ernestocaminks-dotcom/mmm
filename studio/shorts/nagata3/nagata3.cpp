@@ -24,16 +24,16 @@ W eyesShot() { return atWheel(900, true); }
 
 // ================================================================== 2. the apology. One place, used again when the question is answered
 struct Scene { W w; std::shared_ptr<Actor> n; std::shared_ptr<Board> b; std::shared_ptr<Supra> c; };
-Scene apology(bool crew = true) {
+Scene apology(bool crew = true, double right = 1.30) {
   Scene s; s.w = apron(); World& w = *s.w; s.c = w.keep(v12()); s.c->node->pos = {-1.05, 0, -2.35}; s.c->node->rot = euler(0, -0.62, 0); w.add(s.c->node); s.c->headlights(0.15);
   s.b = w.keep(board()); s.b->node->pos = {1.22, 1.35, -4.6}; s.b->node->rot = euler(0, -0.10, 0); w.add(s.b->node);
-  s.n = person(w, "nagata_98", {0.10, 0, 0.10}, 0); if (crew) { struct M { const char* who; vec3 p; double yaw; }; for (auto& m : {M{"worker_a", {-1.08, 0, 0.55}, 1.35}, M{"worker_c", {1.30, 0, 0.50}, -1.35}}) { auto a = person(w, m.who, m.p, m.yaw > 0 ? 0.9 : -0.9, 1, 0.2); a->key({.t = 0, .dur = 0, .face = "deadpan", .pose = "relaxed", .gaze = vec2{m.yaw > 0 ? 0.9 : -0.9, 0}, .yaw = m.yaw}); a->live(w); } }
+  s.n = person(w, "nagata_98", {0.10, 0, 0.10}, 0); if (crew) { struct M { const char* who; vec3 p; double yaw; }; for (auto& m : {M{"worker_a", {-1.08, 0, 0.55}, 1.35}, M{"worker_c", {right, 0, 0.50}, -1.35}}) { auto a = person(w, m.who, m.p, m.yaw > 0 ? 0.9 : -0.9, 1, 0.2); a->key({.t = 0, .dur = 0, .face = "deadpan", .pose = "relaxed", .gaze = vec2{m.yaw > 0 ? 0.9 : -0.9, 0}, .yaw = m.yaw}); a->live(w); } }
   return s;
 }
 constexpr double PX = 0.10;
 void palms(Actor& a, double t, double nod) { a.key({.t = t, .dur = 0.18, .face = "sad", .gaze = vec2{0, 0.35}, .pitch = nod, .gripL = vec3{PX - 0.018, 1.03, 0.30}, .gripR = vec3{PX + 0.018, 1.03, 0.30}}); }
 W sorryShot() {
-  auto s = apology(); auto& a = *s.n; a.key({.t = 0, .dur = 0, .face = "deadpan", .pose = "relaxed", .gaze = vec2{0, 0}, .gripL = vec3{PX - 0.018, 1.00, 0.30}, .gripR = vec3{PX + 0.018, 1.00, 0.30}}); palms(a, 1.05, 0.30); a.key({.t = 1.75, .dur = 0.25, .pitch = 0.05, .gaze = vec2{0, 0}}); a.blink({0.7}); a.live(*s.w);
+  auto s = apology(true, 1.45); auto& a = *s.n; a.key({.t = 0, .dur = 0, .face = "deadpan", .pose = "relaxed", .gaze = vec2{0, 0}, .gripL = vec3{PX - 0.018, 1.00, 0.30}, .gripR = vec3{PX + 0.018, 1.00, 0.30}}); palms(a, 1.05, 0.30); a.key({.t = 1.75, .dur = 0.25, .pitch = 0.05, .gaze = vec2{0, 0}}); a.blink({0.7}); a.live(*s.w);
   s.w->camera = [](double t, Camera& m) { double k = smoothstep(-0.2, 2.2, t); m.pos = {0.35 - 0.22 * k, 1.42, 4.6 - 0.75 * k}; m.lookAt({0.12, 1.78 - 0.08 * k, -1.0}, 0); m.fov = 62; }; return s.w;
 }
 W againShot() {
@@ -87,8 +87,8 @@ W radrearShot() {
   w->camera = [](double t, Camera& m) { double k = smoothstep(0.25, 1.6, t); m.pos = {lerp(2.9, -3.1, k), 1.55, lerp(3.9, 3.5, k)}; m.lookAt({lerp(1.75, -1.75, k), 1.06, 0}, lerp(0.02, -0.02, k)); m.fov = 70; }; return w;
 }
 W radfrontShot() {
-  auto w = hall(); auto c = w->keep(v12()); c->node->rot = euler(0, -PI / 2, 0); w->add(c->node); N r = group({radiator(0.56, 0.24)}); r->dynamic = true; w->add(r); const double HIT = 0.95;
-  w->tick([=](double t, World& q) { double u = smoothstep(0.05, HIT, t), k = u * u; double h = t > HIT ? std::exp(-9 * (t - HIT)) * std::sin(42 * (t - HIT)) : 0; r->rot = euler(0, -PI / 2, 0) * euler(0, 0, 0.5 * (1 - k)); r->pos = {lerp(-0.62, 0, u), lerp(1.10, 0.39, k), lerp(3.35, 2.36, k) + 0.010 * h}; c->headlights(t < 1.22 ? 0 : t < 1.28 ? 1.2 : t < 1.33 ? 0.4 : 1); double l = t < 1.22 ? 0 : 1; q.lamps = {{{-2.4, 2.4, 4.0}, hex("#ffca86"), 2.6, 7}, {{2.6, 2.2, 3.6}, hex("#6f8cff"), 2.6, 7}, {{0, 0.7, 3.6}, hex("#fff0c8"), 0.7 * l, 4}}; q.nearShadow = {{0, 0.7, 1.4}, 6}; });
+  auto w = hall(); auto c = w->keep(v12()); c->node->rot = euler(0, -PI / 2, 0); w->add(c->node); N r = group({radiator(0.50, 0.13)}); r->dynamic = true; w->add(r); const double HIT = 0.95;
+  w->tick([=](double t, World& q) { double u = smoothstep(0.05, HIT, t), k = u * u; double h = t > HIT ? std::exp(-9 * (t - HIT)) * std::sin(42 * (t - HIT)) : 0; r->rot = euler(0, -PI / 2, 0) * euler(0, 0, 0.5 * (1 - k)); r->pos = {lerp(-0.62, 0, u), lerp(1.10, 0.39, k), lerp(3.35, 2.31, k) + 0.010 * h}; c->headlights(t < 1.22 ? 0 : t < 1.28 ? 1.2 : t < 1.33 ? 0.4 : 1); double l = t < 1.22 ? 0 : 1; q.lamps = {{{-2.4, 2.4, 4.0}, hex("#ffca86"), 2.6, 7}, {{2.6, 2.2, 3.6}, hex("#6f8cff"), 2.6, 7}, {{0, 0.7, 3.6}, hex("#fff0c8"), 0.7 * l, 4}}; q.nearShadow = {{0, 0.7, 1.4}, 6}; });
   w->camera = [](double t, Camera& m) { m.pos = {-0.55 + 0.20 * t, 1.05, 5.3 - 0.30 * t}; m.lookAt({-0.02, 0.52, 1.6}, 0.02); m.fov = 50; }; return w;
 }
 // ================================================================== 7. heat
@@ -125,22 +125,22 @@ W boardShot() {
 }
 // ================================================================== 10. more than heat
 struct Bay { W w; std::shared_ptr<Supra> c; std::shared_ptr<Actor> n; N m, r; };
-Bay bay() { Bay b; b.w = apron(); World& w = *b.w; b.c = w.keep(v12(true)); b.c->node->pos = {0, 0, 0}; b.c->node->rot = euler(0, PI + 0.42, 0); w.add(b.c->node); mat4 q = b.c->node->matrix(); N m = group({v12motor()}); m->dynamic = true; b.m = m; m->pos = {1.40, 0.60, 0}; b.c->node->add(m); N r = group({radiator(0.62, 0.20)}); r->dynamic = true; b.r = r; r->pos = {2.00, 0.66, 0}; r->rot = euler(0, 0, 0.12); b.c->node->add(r); b.n = person(w, "nagata_98", {-2.62, 0, -1.25}, 0.25); w.nearShadow = {{-1, 0.8, -0.3}, 6}; (void)q; return b; }
+Bay bay() { Bay b; b.w = apron(); World& w = *b.w; b.c = w.keep(v12(true)); b.c->node->pos = {0, 0, 0}; b.c->node->rot = euler(0, PI + 0.42, 0); w.add(b.c->node); mat4 q = b.c->node->matrix(); N m = group({v12motor()}); m->dynamic = true; b.m = m; m->pos = {1.40, 0.60, 0}; b.c->node->add(m); N r = group({radiator(0.62, 0.20)}); r->dynamic = true; b.r = r; r->pos = {2.00, 0.66, 0}; r->rot = euler(0, 0, 0.12); b.c->node->add(r); b.n = person(w, "nagata_98", {-1.20, 0, -1.45}, -0.25); w.nearShadow = {{-1, 0.8, -0.3}, 6}; (void)q; return b; }
 W bayShot() {
   auto b = bay(); b.c->hood->rot = euler(0, 0, 1.05); b.n->key({.t = 0, .dur = 0, .face = "deadpan", .pose = "relaxed", .gaze = vec2{-0.7, 0.8}, .pitch = 0.25}).key({.t = 0.55, .dur = 0.10, .gaze = vec2{0.1, 0.9}}).key({.t = 1.05, .dur = 0.12, .face = "suspicious", .gaze = vec2{0.9, 0.7}}); b.n->blink({0.5}); b.n->live(*b.w); N rr = b.c->node; (void)rr;
   b.w->camera = [](double t, Camera& m) { m.pos = {-0.95 - 0.16 * t, 1.92, 2.55 - 0.16 * t}; m.lookAt({-1.72, 1.12, -0.35}, 0.02); m.fov = 60; }; return b.w;
 }
 W shutShot() {
   auto b = bay(); auto c = b.c; const double HIT = 0.62; c->node->rot = euler(0, PI + 0.42, 0); b.n->key({.t = 0, .dur = 0, .face = "stern", .pose = "relaxed", .gaze = vec2{0, 0.6}}).key({.t = 0.85, .dur = 0.14, .face = "deadpan", .gaze = vec2{0, 0}}); b.n->live(*b.w);
-  b.w->tick([=](double t, World&) { double u = clamp((t - 0.12) / (HIT - 0.12)), h = t > HIT ? std::exp(-12 * (t - HIT)) * std::sin(45 * (t - HIT)) : 0; c->hood->rot = euler(0, 0, 1.05 * (1 - u * u) + 0.02 * std::fabs(h)); c->node->pos.y = -0.012 * std::fabs(h); b.m->pos.y = lerp(0.60, 0.22, u); b.r->pos.y = lerp(0.66, 0.45, u); b.m->visible = b.r->visible = u < 1; });
-  b.w->camera = cameraPath({{.t = 0, .p = {-1.20, 1.90, 2.30}, .look = vec3{-1.74, 1.14, -0.35}, .fov = 60, .creep = 0.05}, {.t = 1.0, .p = {-2.05, 1.85, 1.75}, .look = vec3{-1.25, 0.95, 0.35}, .fov = 58, .move = 0.8, .creep = 0.08, .ease = "soft"}}); return b.w;
+  b.w->tick([=](double t, World&) { double u = clamp((t - 0.12) / (HIT - 0.12)), h = t > HIT ? std::exp(-12 * (t - HIT)) * std::sin(45 * (t - HIT)) : 0; c->hood->rot = euler(0, 0, 1.05 * (1 - u * u) + 0.02 * std::fabs(h)); c->node->pos.y = -0.012 * std::fabs(h); double z = smoothstep(0.60, 0.88, u), f = lerp(1, 0.40, z); b.m->scl = {1, f, 1}; b.m->pos.y = 0.60 - 0.30 * (1 - f); b.r->scl = {1, f, 1}; b.r->pos.y = 0.66 - 0.12 * (1 - f);   /* flattened, so the engine stays whole until the bonnet hides it */ b.m->visible = b.r->visible = u < 1; });
+  b.w->camera = cameraPath({{.t = 0, .p = {-1.20, 1.90, 2.30}, .look = vec3{-1.74, 1.14, -0.35}, .fov = 60, .creep = 0.05}, {.t = 1.0, .p = {-2.05, 1.85, 1.75}, .look = vec3{-1.38, 1.20, -0.20}, .fov = 58, .move = 0.8, .creep = 0.08, .ease = "soft"}}); return b.w;
 }
 // ================================================================== 11. 2013
 W gtrShot() {
   auto w = ringDawn(); auto c = w->keep(gtr()); circle(*w, c, A0, [](double t) { return 60 + 1.3 * FAST * t; }); w->camera = [=](double t, Camera& m) { mat4 q = c->node->matrix(); double k = smoothstep(0.15, 1.9, t); m.pos = q.point({lerp(3.0, 5.2, k), lerp(1.62, 0.62, k), lerp(0.55, 2.7, k)}) + rumble(t, 0.6) * 0.4; m.lookAt(q.point({lerp(1.25, 0.75, k), lerp(0.80, 1.05, k), 0}), 0.02); m.fov = 58; }; return w;
 }
 W gtrlowShot() {
-  auto w = ringDawn(); auto c = w->keep(gtr()); circle(*w, c, A0, [](double t) { return 300 + 1.35 * FAST * t; }); w->tick([=](double, World& q) { q.lamps = {{c->node->matrix().point({-3.0, 0.7, 0}), hex("#ff3a26"), 0.8, 5}}; }); w->camera = [=](double t, Camera& m) { mat4 q = c->node->matrix(); double k = smoothstep(0, 2.9, t); m.pos = q.point({lerp(-5.4, 1.6, k), lerp(0.50, 0.62, k), lerp(1.9, 3.7, std::sin(PI * 0.5 * k))}) + rumble(t, 0.6) * 0.5; m.lookAt(q.point({lerp(0.2, 0.0, k), 1.10, 0}), lerp(0.08, -0.04, k)); m.fov = 66; }; return w;
+  auto w = ringDawn(); auto c = w->keep(gtr()); circle(*w, c, A0, [](double t) { return 300 + 1.35 * FAST * t; }); w->tick([=](double, World& q) { q.lamps = {{c->node->matrix().point({-3.0, 0.7, 0}), hex("#ffd9a0"), 0.5, 5}}; }); w->camera = [=](double t, Camera& m) { mat4 q = c->node->matrix(); double k = smoothstep(0, 2.9, t); m.pos = q.point({lerp(-5.4, 1.6, k), lerp(0.50, 0.62, k), lerp(1.9, 3.7, std::sin(PI * 0.5 * k))}) + rumble(t, 0.6) * 0.5; m.lookAt(q.point({lerp(0.2, 0.0, k), 1.10, 0}), lerp(0.08, -0.04, k)); m.fov = 66; }; return w;
 }
 // ================================================================== 12. the board again
 W boardWorld(std::shared_ptr<Board>& b) { auto w = apron(); b = w->keep(board()); b->node->pos = {0, 0.30, -2.0}; w->add(b->node); return w; }
