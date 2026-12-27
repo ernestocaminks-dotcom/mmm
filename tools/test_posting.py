@@ -4,7 +4,7 @@ import copy, json, pathlib, subprocess, sys, tempfile, unittest
 
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-import gates, guard
+import gates, guard, keep_research
 from post_package import package
 from post_record import record, set_field
 from vault_check import check, frontmatter
@@ -248,6 +248,12 @@ class Posting(unittest.TestCase):
         self.assertTrue(guard.fault("mcp__x__vidiq_social_post_publish", {}))
         self.assertTrue(guard.fault("mcp__x__update_post", {}))
         self.assertFalse(guard.fault("Bash", {"command": "ls"}))
+
+    def test_tavily_answer_is_kept_word_for_word(self):
+        answer = {"results": [{"url": "https://car-me.jp/articles/8355", "raw_content": "165[225]/6000\n  最高出力 "}]}
+        call = {"tool_name": "mcp__x__tavily_extract", "tool_input": {"urls": ["https://car-me.jp/articles/8355"]}, "tool_response": answer}
+        saved = json.loads(keep_research.keep(call, pathlib.Path(self.tmp.name)).read_text(encoding="utf8"))
+        self.assertEqual((saved["raw_answer"], saved["asked"]), (answer, call["tool_input"]))
 
     def test_vault_check_refuses_production_with_closed_gates(self):
         self.script()
