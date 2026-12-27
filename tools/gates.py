@@ -32,9 +32,17 @@ def script_print(folder):
     return sha([rows(folder, "Script", "#"), rows(folder, "Research", "ID")])
 
 
+def noted_film(folder):
+    """The film's fingerprint as written in the publishing note, for machines that do not have the film (GitHub)."""
+    from vault_check import frontmatter
+    p = folder / f"{folder.name} Publishing.md"
+    return str(frontmatter(p.read_text(encoding="utf8")).get("final_sha") or "") if p.is_file() else ""
+
+
 def final_print(folder):
     from post_package import package
-    _, _, film, texts = package(folder)
+    _, _, film, texts = package(folder)   # posting itself always needs the real film
+    film = film or noted_film(folder)
     return sha([script_print(folder), film, texts]) if film else ""
 
 
@@ -77,6 +85,10 @@ def faults(folder, gate):
             if not isinstance(v, (int, float)) or v < MIN_SCORE:
                 out.append(f"{s} scores {v}, below {MIN_SCORE}")
     if gate == "final":
+        from post_package import package
+        film, noted = package(folder)[2], noted_film(folder)
+        if film and noted != film:
+            out.append(f"final_sha in the publishing note must be {film}")
         for c in FINAL_CHECKS:
             k = (r.get("checks") or {}).get(c) or {}
             if k.get("verdict") != "PASS" or not str(k.get("evidence") or "").strip():

@@ -167,6 +167,8 @@ class Posting(unittest.TestCase):
         (self.dir / "Test 1 Research.md").write_text("| ID | Claim | Label | Sources |\n|---|---|---|---|\n| F1 | x | confirmed | https://a.example |\n", encoding="utf8")
 
     def review(self, gate, change=None):
+        if gate == "final":
+            self.set(final_sha=package(self.dir)[2])
         f = gates.form(self.dir, gate)
         f["verdict"] = "PASS"
         for line in f["lines"].values():
@@ -206,6 +208,19 @@ class Posting(unittest.TestCase):
         self.assertEqual(self.closed(), {"final"})
         self.review("final")
         self.pub.write_text(self.pub.read_text(encoding="utf8").replace("A title", "B title"), encoding="utf8")
+        self.assertEqual(self.closed(), {"final"})
+
+    def test_github_has_no_film_but_can_check_the_gate(self):
+        self.all_reviews()
+        self.film.unlink()
+        self.assertEqual(self.closed(), set())
+        self.assertIn("missing", self.stop())   # and still nothing can be posted
+        self.set(final_sha="0" * 64)
+        self.assertEqual(self.closed(), {"final"})
+
+    def test_noted_film_must_be_the_real_film(self):
+        self.all_reviews()
+        self.set(final_sha="0" * 64)
         self.assertEqual(self.closed(), {"final"})
 
     def test_incomplete_reviews_stay_closed(self):

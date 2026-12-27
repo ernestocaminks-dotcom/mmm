@@ -1,7 +1,8 @@
 ---
 type: publishing
 episode: "[[Nagata 3]]"
-final_file: /mnt/project-files/shorts/nagata-part3/nagata_part3.mp4
+final_file: /mnt/project-files/shorts/nagata-part3/nagata_part3_v2.mp4
+final_sha: c735dc537d47f20cff48f7fdfa0ee0f7e31978825a8fa4d75e463cc4b282b61e
 networks: [youtube, tiktok, instagram]
 youtube_privacy: public
 tiktok: {privacyLevel: PUBLIC_TO_EVERYONE, allowComment: true, allowDuet: true, allowStitch: true, brandOrganic: false, brandedContent: false, consent: true}

@@ -1,0 +1,132 @@
+{
+ "gate": "final",
+ "reviewer": "shorts-quality-controller",
+ "date": "2026-12-27",
+ "verdict": "PASS",
+ "fingerprint": "39be83a6032262cf90f8da806ef96af721908cf6f918590f1b215bf37433b926",
+ "lines": {
+  "1": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/",
+    "https://www.topgear.com/car-news/modified/meet-man-who-attempted-200mph-a-british-motorway",
+    "https://motor-fan.jp/article/35655/"
+   ],
+   "note": "358.22 km/h = 222.59 mph. Option describes him apologising to the whole staff many times for missing the goal."
+  },
+  "2": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.topgear.com/car-news/modified/meet-man-who-attempted-200mph-a-british-motorway",
+    "https://motor-fan.jp/article/157447/",
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/"
+   ],
+   "note": "Arrest 4 November 1998 on the A1; gold RB26 Supra, so a different car. Nardo, lane 3 is 12.648 km round."
+  },
+  "3": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/",
+    "https://www.topgear.com/car-news/modified/meet-man-who-attempted-200mph-a-british-motorway",
+    "https://car-me.jp/articles/8355"
+   ],
+   "note": "1GZ-FE V12 from the Century, one HKS turbo per bank."
+  },
+  "4": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/"
+   ],
+   "note": "Large radiator moved to the rear, small one added in front because water temperature at high speed was a worry."
+  },
+  "5": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/"
+   ],
+   "note": "Overheating above 350 km/h = 217.48 mph."
+  },
+  "6": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/"
+   ],
+   "note": "His words: water rose to 107. He went back out. Runs 353.88, 356.87, 358.22, 355.11, 356.21, all above 350. Plan about 85."
+  },
+  "7": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/",
+    "https://www.topgear.com/car-news/modified/meet-man-who-attempted-200mph-a-british-motorway",
+    "https://www.speedhunters.com/?p=1454"
+   ],
+   "note": "380 km/h = 236.12 mph, the goal Option says he missed. Top Gear and Speedhunters print 400, so DISPUTED is right."
+  },
+  "8": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/"
+   ],
+   "note": "He feels the cause lies somewhere else than water temperature alone, and says he will challenge again."
+  },
+  "9": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://topsecret-jpn.com/about/",
+    "https://carview.yahoo.co.jp/news/detail/d966a7b164477d8a50eecad9376e37dcad71187a/"
+   ],
+   "note": "Company history: 2013, R35 GT-R, 377 km/h at Nardo. Option's article calls it Smokey Nagata's revenge match."
+  },
+  "10": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://motor-fan.jp/article/35655/",
+    "https://car-me.jp/articles/8355",
+    "https://topsecret-jpn.com/about/",
+    "https://motor-fan.jp/weboption/article/86459/"
+   ],
+   "note": "377.246 km/h printed by Motor Fan and Car Prime = 234.41 mph; above 222.59, below 236.12. One later quote from Nagata himself (motor-fan.jp/weboption/article/86459/) says loosely 360 km/h for the 1000 PS car in Italy. The figure to three decimals in two articles and 377 in the company's own history outweigh it. Faster than the Supra and under 380 hold either way."
+  },
+  "11": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.topgear.com/car-news/modified/meet-man-who-attempted-200mph-a-british-motorway",
+    "https://topsecret-jpn.com/about/",
+    "https://motor-fan.jp/article/782281/"
+   ],
+   "note": "Published 20 August 2020: he wants 400 km/h [249 mph] in his R35 GT-R. English and Japanese searches repeated for round 2: no report of it being reached. The company history shows 377 as its highest, and Motor Fan in 2023 calls 400 in an R35 unprecedented."
+  }
+ },
+ "faults": [],
+ "unresolved": [],
+ "checks": {
+  "picture": {
+   "verdict": "PASS",
+   "evidence": "New file scanned whole: 117 frames at 2 per second, signs at 10 per second, 9 frames at full size, every frame from 36.5 to 37.2 s. A frame comparison with v1 shows changes only at the shots named by the producer. GT-R rear gold with red lamps only; bonnet never touches Nagata; engine whole, one frame at about 36.97 s has its corner cut by the bonnet edge and is not noticeable at speed; DISPUTED up 32.23 to 34.8 s; 2008 target up 45.05 to 47.25 s; radiator 2 small and in the grille; REENACTMENT 25.67 to 27.55 s; 222 clear of the crew. Signs and numbers match the script, no plates or logos, no driver shown in 2013. 1080x1920, H.264, 30 fps, 58.40 s, 60.4 MB."
+  },
+  "captions": {
+   "verdict": "PASS",
+   "evidence": "The .srt words equal the locked script word for word, by program. Burned-in captions read at 10 per second in the changed part 24 to 36 s and on the 2 per second frames elsewhere; the rest is unchanged from v1. 'he sorry for?' joined. None covers a face."
+  },
+  "audio": {
+   "verdict": "PASS",
+   "evidence": "-14.1 LUFS, true peak -1.3 dBFS, LRA 1.7. Voice about -14 dB RMS, everything else -17 to -26 dB, closest in line 9 at about 3 dB. One gap at 31.94 to 32.30 s, as scripted, no silence at the end. A person has to listen."
+  },
+  "speech": {
+   "verdict": "PASS",
+   "evidence": "faster-whisper small.en and medium.en without hints on the full mix, and base.en on the clean line: 'Italy' is now heard by all, probability 1.00 in the mix. All words match the script; the few deviations are the usual 'everyone' for 'every one' and one model each on 'since' and 'But' for words heard right by the other. No line end cut."
+  },
+  "sources": {
+   "verdict": "PASS",
+   "evidence": "Option, Top Gear, Motor Fan, Car Prime, company history, carview, Speedhunters and the England story opened again. All 11 lines supported. Helmet line supported by Option's page. 377.246 stands, see line 10. No 400 km/h run found."
+  },
+  "audio_rights": {
+   "verdict": "PASS",
+   "evidence": "Engine page: Creative Commons Attribution license (reuse allowed). YouTube help links CC BY 4.0, whose page allows adapting and commercial use with credit. Credit, licence link and changes are in the description, credit and licence link in the caption. Kokoro: Apache 2.0. Music is our own program, on the producer's word."
+  },
+  "publishing_package": {
+   "verdict": "PASS",
+   "evidence": "All texts read afresh against the facts: disputed target attributed in all three, AI voice and reconstruction stated, driver not claimed. Links to parts 1 and 2 resolve. Description 1218 bytes, caption 474 characters, 5 hashtags each. Settings match Ernesto's TikTok defaults. final_file names v2. Approval fields are empty, as they must be."
+  }
+ }
+}
