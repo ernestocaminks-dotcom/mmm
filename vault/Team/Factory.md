@@ -23,12 +23,15 @@ The team finds, fixes and rechecks its own faults first. See [[Orchestrator#What
 
 Each review is a file in the episode's `Reviews` folder with a fingerprint of what was reviewed. Change one word, one fact or the film and the gate closes until the review is repeated.
 
-**Blocked by a program:**
-- A commit is refused while an episode in production has a closed script gate, or one waiting for Ernesto has a closed final gate.
-- A post is refused unless all four gates are open and the uploaded film, text and settings are the approved ones.
-- The recording tool marks an episode published only when every approved network reports success. The vault check refuses a published episode without a link.
+**Enforced by a program, tested:**
+- `gates.py` opens a gate only for a complete review of the exact current version, by the right agent.
+- `post_package.py` prints a post only when all four gates are open.
+- `post_record.py` marks an episode published only when every approved network reports success.
+- GitHub runs the vault check and the tests on every pull request. A closed gate shows as a red check.
 
-**Rests on the agents doing their job:** the program sees that a line was marked true and which page was named. It cannot see whether the judgement is right, whether the story is good, or how the film sounds. The blocks work in Claude Code sessions that load this repository's settings, not when somebody posts by hand.
+**Written, not yet proven in a live session:** `guard.py` runs before every commit and every post, and refuses the ones that do not match. It loads when a session starts, so it can be proven only in a thread started after this is merged. Until then the Orchestrator runs it by hand.
+
+**Rests on the agents doing their job:** opening the page they list, judging whether a line is true and a story is good, looking at the frames, and running these programs where the guard is not loaded. No program can hear the film. Nothing blocks a post made by hand.
 
 ## The daily run
 
