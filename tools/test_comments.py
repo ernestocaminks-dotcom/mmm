@@ -36,6 +36,18 @@ class Comments(unittest.TestCase):
         self.assertEqual(self.log["instagram:2"]["state"], "sent")            # a reply without an author counts as ours
         self.assertEqual(c.read(self.log, "instagram", IG), [])               # reading twice adds nothing
 
+    def test_an_answer_to_our_reply_is_noticed_once(self):
+        answered = copy.deepcopy(IG)
+        replies = answered["posts"][0]["comments"][1]["replies"]
+        replies.append({"reply_id": "10", "from": "customer", "author": "@viewer_two", "created_time": "x", "third_party_content": "yes!"})
+        self.assertEqual(c.read(self.log, "instagram", answered), ["instagram:10"])
+        self.assertEqual(c.read(self.log, "instagram", answered), [])
+        self.assertEqual(c.draft(self.log, "instagram:10", "opinion", "Love it"), [])
+        c.mark_sending(self.log, "instagram", "10")
+        replies.append({"reply_id": "11", "from": "customer", "author": None, "created_time": "x", "third_party_content": "Love it"})
+        self.assertEqual(c.read(self.log, "instagram", answered), [])
+        self.assertEqual((self.log["instagram:10"]["state"], self.log["instagram:10"]["reply_id"]), ("sent", "11"))
+
     def test_youtube_shape(self):
         top = lambda i, who: {"id": i, "snippet": {"publishedAt": "2026-12-27T00:00:00Z", "textOriginal": "hi", "authorChannelId": {"value": who}}}
         item = lambda i, who, r=(): {"snippet": {"videoId": "v", "topLevelComment": top(i, who)}, "replies": {"comments": list(r)}}

@@ -63,7 +63,7 @@ def instagram(answer):
     for post in answer["posts"]:
         for c in post["comments"]:
             yield ({"id": c["comment_id"], "post": post["permalink"], "when": c["created_time"], "by": who(c), "text": text(c)},
-                   [{"by": who(r), "text": text(r), "id": r["reply_id"]} for r in c.get("replies") or []])
+                   [{"by": who(r), "text": text(r), "id": r["reply_id"], "when": r["created_time"]} for r in c.get("replies") or []])
 
 
 def youtube(answer):
@@ -94,6 +94,18 @@ def read(log, network, answer):
         ours = [r for r in replies if r["by"] == "us" or (r["by"] == "unclear") or r["text"].strip() == (entry.get("reply") or "\0").strip()]
         if ours and entry["state"] != "sent":     # an unclear author counts as ours: missing a reply beats answering twice
             entry.update(state="sent", reply=ours[0]["text"], reply_id=ours[0]["id"], seen=now())
+        known = {e.get("reply_id") for e in log.values()}
+        for r in replies:                         # what came after our reply: a viewer's answer, or the proof of our own next one
+            under = f"{network}:{r['id']}"
+            if r["by"] == "us" or r["id"] in known or under in log or entry["state"] != "sent":
+                continue
+            mine = next((e for e in log.values() if e.get("under") == key and e["state"] == "sending" and e["reply"].strip() == r["text"].strip()), None)
+            if mine:
+                mine.update(state="sent", reply_id=r["id"], seen=now())
+            else:
+                log[under] = {"network": network, "post": c["post"], "when": r.get("when", ""), "read": now(), "text": r["text"], "state": "new",
+                              "under": key, "author_unclear": r["by"] == "unclear"}
+                new.append(under)
     for entry in log.values():
         if entry.get("text") and age_days(entry["read"]) > KEEP_DAYS:
             entry["text"] = ""
@@ -193,7 +205,7 @@ def main(a):
     elif a[0] == "list":
         for k, e in log.items():
             if e["state"] in ("new", "drafted", "sending"):
-                print(e["state"], k, e["post"], "|", e["text"], "| reply:", e.get("reply", ""), "| approved" if e.get("approved") else "")
+                print(e["state"], k, e["post"], "|", e["text"], "| reply:", e.get("reply", ""), "| author not shown, may be us" if e.get("author_unclear") else "", "| approved" if e.get("approved") else "")
         return
     elif a[0] == "draft":
         faults = draft(log, a[1], a[2], a[3], facts)
