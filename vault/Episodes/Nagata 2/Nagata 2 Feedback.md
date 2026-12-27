@@ -758,3 +758,7 @@ After the final review: "make those fixes and giv eme the video nand lets call i
 ## Quality check 4
 
 Version 4, 2026-12-26: PASS. New opening (Supra at speed, display, Supra from behind, court, newspaper), 130 alone on screen while it is spoken, the REPORTED and HOW MANY YEARS? signs clear. Every frame was compared with version 3: outside those sections only sign fades moved, by a frame or so. Speech recognition matches the script, -14.3 LUFS, peak -1.3 dB, 69.67 s. Optional: the car goes dark for about a tenth of a second under the bridge at 0:04.2. Nobody has listened to it.
+
+## Posted by Ernesto, 2026-12-26
+
+Ernesto posted Part 2 by hand; YouTube shows 26 December. No separate written approval of the video was recorded, so `video_approved` rests on Ernesto posting it. The public title is "310 km/h on the Display, 130 mph in Court" plus hashtags. Which file was uploaded was not checked.

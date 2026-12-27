@@ -22,8 +22,10 @@ The main Claude in a project thread runs this. It assigns work, moves files betw
 | 5 Script approval | Ernesto | The script and the open doubts, in chat | Ernesto says yes in chat |
 | 6 Production | shorts-producer | Approved script, [[Visual style]], [[Production method]] | Video, captions and shot list exist |
 | 7 Quality check | shorts-quality-controller | Video, script, research | PASS |
-| 8 Video approval | Ernesto | The video and the post texts, in chat | Ernesto says yes in chat |
-| 9 Published | shorts-publisher | Approved video | Results are noted after 48 hours and 7 days |
+| 8 Video approval | Ernesto | The video, texts, networks and settings, in chat | Ernesto says yes in chat, then it is posted by [[Factory#Posting]] |
+| 9 Published | shorts-publisher | Posted video | Results are noted after 48 hours and 7 days |
+
+The daily run and the posting steps are in [[Factory]].
 
 ## Sending work back
 

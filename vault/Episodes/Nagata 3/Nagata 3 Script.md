@@ -4,8 +4,8 @@ episode: "[[Nagata 3]]"
 ---
 # Nagata 3 Script
 
-> [!warning] Draft 4, not approved
-> Ernesto approved draft 3 on 2026-12-26 and minutes later asked for four corrections, with the corrected script shown before it is locked. Draft 4 applies them. Do not animate it before Ernesto approves it.
+> [!important] Locked
+> Draft 4, locked on 2026-12-27 when Ernesto told us to run Part 3 automatically. Nobody changes a word, sign or stamp without Ernesto's yes in chat.
 
 186 written words, 221 spoken: 63.1 seconds at 3.5 words a second. Counted by program with every figure read in full, "two hundred and twenty-two" as five words, and G T R as three. 2013 and 2020 are "twenty thirteen" and "twenty twenty". The limit is 245.
 
