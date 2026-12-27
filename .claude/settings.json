@@ -2,7 +2,7 @@
   "hooks": {
     "PreToolUse": [
       {
-        "matcher": "Bash|mcp__.*__(publish_post|update_post|retry_delivery|vidiq_social_post_publish|vidiq_video_upload)",
+        "matcher": "Bash|mcp__.*__(publish_post|update_post|retry_delivery|vidiq_social_post_publish|vidiq_video_upload|reply_to_comment|vidiq_reply_to_comment)",
         "hooks": [
           {
             "type": "command",

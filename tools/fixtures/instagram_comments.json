@@ -1,0 +1,5 @@
+{"posts":[{"permalink":"https://www.instagram.com/reel/abcdefgh/","comments":[
+ {"comment_id":"1","from":"customer","author":"@viewer_one","created_time":"2026-12-24T06:31:27+0000","third_party_content":null,"replies":null},
+ {"comment_id":"2","from":"customer","author":"@viewer_two","created_time":"2026-12-24T06:19:35+0000","third_party_content":"I lose more than that for less","replies":[
+  {"reply_id":"9","from":"customer","author":null,"created_time":"2026-12-27T18:31:42+0000","third_party_content":"Our own reply, listed without an author."}]},
+ {"comment_id":"3","from":"you","author":"@ottodidthis","created_time":"2026-12-24T05:18:59+0000","text":"Our own comment","replies":null}]}]}

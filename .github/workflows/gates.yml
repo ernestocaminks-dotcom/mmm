@@ -16,3 +16,5 @@ jobs:
         run: python3 tools/vault_check.py
       - name: The gates, the approval and the results behave
         run: python3 tools/test_posting.py
+      - name: One attempt per post, and no reply without permission
+        run: python3 tools/test_comments.py

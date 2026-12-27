@@ -1,10 +1,12 @@
 """Runs by itself before certain tools in Claude Code (see .claude/settings.json). Exit code 2 stops the tool.
 
 - Posting through 1Social: only a post that matches a package Ernesto approved, including the uploaded film itself.
+- One attempt per network. It is written down before the call, so a lost answer cannot lead to a second post.
 - Forced re-posting, and posting through vidIQ: never.
+- Public replies to comments: only what tools/comments.py allows. Also one attempt each.
 - git commit: not while the vault check fails.
 """
-import hashlib, json, pathlib, re, subprocess, sys, urllib.request
+import datetime, hashlib, json, pathlib, re, subprocess, sys, urllib.request
 
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
@@ -20,6 +22,31 @@ def download_sha(url):
     return h.hexdigest()
 
 
+def attempts(folder):
+    from vault_check import frontmatter
+    return frontmatter((folder / f"{folder.name} Publishing.md").read_text(encoding="utf8")).get("results") or {}
+
+
+def write_attempt(args, episodes):
+    """Called when a post is let through, before it is sent."""
+    from post_package import package
+    from post_record import set_field
+    n = CHANNELS[args["channelIds"][0]]
+    for folder in (p for p in episodes.iterdir() if (p / f"{p.name} Publishing.md").is_file()):
+        if any(p["network"] == n and p["idempotencyKey"] == args["idempotencyKey"] for p in package(folder)[1]["posts"]):
+            pub = folder / f"{folder.name} Publishing.md"
+            sent = {"state": "sent, no answer yet", "url": "", "when": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")}
+            pub.write_text(set_field(pub.read_text(encoding="utf8"), "results", {**attempts(folder), n: sent}), encoding="utf8")
+
+
+def reply_call(tool, args):
+    """(network, comment, text) of a public reply, or None."""
+    if tool.endswith("__reply_to_comment"):
+        return "instagram", args.get("comment_id"), args.get("text")
+    if tool.endswith("__vidiq_reply_to_comment"):
+        return "youtube", args.get("parentCommentId"), args.get("text")
+
+
 def post_fault(args, episodes, fetch=download_sha):
     """Why this publish_post call must not run, or an empty string."""
     from post_package import package
@@ -32,6 +59,8 @@ def post_fault(args, episodes, fetch=download_sha):
         want = next((p for p in post["posts"] if p["network"] == n), None)
         if not want or want["idempotencyKey"] != args.get("idempotencyKey"):
             continue
+        if n in attempts(folder):
+            return f"{folder.name}: {n} was already tried ({attempts(folder)[n]['state']}). Read list_posts, never post again"
         if stop:
             return f"{folder.name}: " + "; ".join(stop)
         if [s.get("text") for s in args.get("segments") or []] != [want["text"]]:
@@ -52,6 +81,9 @@ def post_fault(args, episodes, fetch=download_sha):
 def fault(tool, args):
     if tool.endswith("__publish_post"):
         return post_fault(args, HERE.parent / "vault" / "Episodes")
+    if reply := reply_call(tool, args):
+        import comments
+        return comments.reply_fault(comments.load(), comments.rules(), *reply)
     if tool.endswith("__update_post"):
         return "a post is not changed after the approval"
     if tool.endswith("__retry_delivery") and args.get("force"):
@@ -67,7 +99,15 @@ def fault(tool, args):
 if __name__ == "__main__":
     call = json.load(sys.stdin)
     try:
-        why = fault(call.get("tool_name", ""), call.get("tool_input") or {})
+        tool, args = call.get("tool_name", ""), call.get("tool_input") or {}
+        why = fault(tool, args)
+        if not why and tool.endswith("__publish_post"):
+            write_attempt(args, HERE.parent / "vault" / "Episodes")
+        if not why and (reply := reply_call(tool, args)):
+            import comments
+            log = comments.load()
+            comments.mark_sending(log, *reply[:2])
+            comments.save(log)
     except Exception as e:   # a guard that breaks must stop the post, not wave it through
         why = f"the guard itself failed: {e!r}"
     if why:

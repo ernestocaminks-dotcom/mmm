@@ -19,6 +19,8 @@ type: home
 |---|---|
 | [[Workflow.canvas\|Workflow]] | The nine stages and who does what |
 | [[Team]] | The seven agents and who reviews whom |
+| [[Publishing record]] | Every video on every network, with its result |
+| [[Comment replies]] | What the team may answer to viewers, and what needs a yes |
 | [[Orchestrator]] | The procedure for running an episode |
 | [[Factory]] | The daily run, and how an approved film gets posted |
 | [[Channel identity]], [[Script rules]], [[Visual style]], [[Production method]], [[Approvals and spending]] | The permanent rules, one copy each |

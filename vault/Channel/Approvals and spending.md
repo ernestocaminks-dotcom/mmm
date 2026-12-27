@@ -11,7 +11,7 @@ type: rules
 4. Ernesto's TikTok defaults, 2026-12-27: public, comments, Duets and Stitches on, promotional content off unless the post genuinely needs the disclosure. The music terms are never accepted before the audio rights are checked. Defaults and terms are shown in the approval question.
 5. Report each network's result as returned. "Unknown" is not success.
 6. Scripts need no approval from Ernesto. They need the facts and editor gates in [[Factory#Quality gates]].
-7. Replies to comments and direct messages need a yes on the exact text.
+7. Replies to comments and direct messages need a yes on the exact text. Public replies follow [[Comment replies]].
 
 ## Spending
 
