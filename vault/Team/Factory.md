@@ -49,7 +49,7 @@ Once a day the Orchestrator:
 
 1. The Publisher fills the note from the Publishing template. Defaults for TikTok: public, comments, Duets and Stitches on, promotional off unless the post needs the disclosure.
 2. Check the licence of every voice, song and effect on its own page and fill `audio_rights_checked`. Only then may `consent` for TikTok's music terms be true.
-3. The Quality Controller reviews that exact film and package.
+3. Write the film's `sha256sum` as `final_sha` in the publishing note, because GitHub checks the gate without having the film. The Quality Controller reviews that exact film and package.
 4. Run `python3 tools/post_package.py "<episode>" --stamp`. Send Ernesto the film, every text, the networks, who can see it, the TikTok settings and TikTok's music sentence. The question says that yes means it is posted.
 5. After the yes: date in `video_approved`, the two fingerprints in the Publishing note, Ernesto's words in the feedback note.
 6. Run `python3 tools/post_package.py "<episode>"`. Anything other than a printed post means stop.

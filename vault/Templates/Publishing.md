@@ -2,6 +2,7 @@
 type: publishing
 episode:
 final_file:
+final_sha:
 networks: [youtube, tiktok, instagram]
 youtube_privacy: public
 tiktok: {privacyLevel: PUBLIC_TO_EVERYONE, allowComment: true, allowDuet: true, allowStitch: true, brandOrganic: false, brandedContent: false, consent: false}
