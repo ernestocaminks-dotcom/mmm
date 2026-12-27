@@ -1,0 +1,114 @@
+{
+ "gate": "editor",
+ "reviewer": "shorts-retention-editor",
+ "date": "2026-12-27",
+ "verdict": "PASS",
+ "fingerprint": "e99027c6aa5ea04dc7b07c87a53acf7d9e99ab919201d11edae84cd05df2c6e6",
+ "lines": {
+  "1": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/",
+    "https://motor-fan.jp/article/35655/"
+   ],
+   "note": "358.22 km/h and the repeated apologies, credited to Option."
+  },
+  "2": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.topgear.com/car-news/modified/meet-man-who-attempted-200mph-a-british-motorway",
+    "https://motor-fan.jp/article/157447/",
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/"
+   ],
+   "note": "Arrest, the RB26 Supra as a different car, the Italian track."
+  },
+  "3": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/",
+    "https://www.topgear.com/car-news/modified/meet-man-who-attempted-200mph-a-british-motorway"
+   ],
+   "note": "Century V12, two turbos."
+  },
+  "4": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/"
+   ],
+   "note": "Small front radiator added over high-speed water temperature."
+  },
+  "5": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/"
+   ],
+   "note": "Overheating above 350 km/h, credited."
+  },
+  "6": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/"
+   ],
+   "note": "107 is his quote; he goes out again; five listed speeds, all over 350 km/h."
+  },
+  "7": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/",
+    "https://topsecret-jpn.com/wp-content/uploads/ts8012v-supra-03.jpg",
+    "https://www.topgear.com/car-news/modified/meet-man-who-attempted-200mph-a-british-motorway",
+    "https://car-me.jp/articles/8355"
+   ],
+   "note": "Goal 380 per Option, apologies for not achieving the record. 400 in Top Gear and Car Prime, and I saw NARDO 400 on the door in Option's photo. DISPUTED is right."
+  },
+  "8": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/"
+   ],
+   "note": "He suspects another cause and promises to try again."
+  },
+  "9": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://topsecret-jpn.com/about/",
+    "https://carview.yahoo.co.jp/news/detail/d966a7b164477d8a50eecad9376e37dcad71187a/"
+   ],
+   "note": "2013 from the company; revenge match from Option's replay text."
+  },
+  "10": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://motor-fan.jp/article/35655/",
+    "https://news4cars.wordpress.com/2013/03/30/377-kmh-in-20-54-sec-top-secrets-gtr-r35-sets-speed-redord-in-nardo-italy/",
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/"
+   ],
+   "note": "377.246 km/h, 234 mph, lies between 358.22 and 380."
+  },
+  "11": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.topgear.com/car-news/modified/meet-man-who-attempted-200mph-a-british-motorway"
+   ],
+   "note": "The article is from 2020 and quotes his wish for 400 km/h, 249 mph, in his R35. The voice now dates the report, not the interview. 'We found no verified record' matches my searches earlier on 2026-12-27."
+  }
+ },
+ "faults": [],
+ "unresolved": [],
+ "scores": {
+  "hook": 9,
+  "clarity": 8,
+  "escalation": 8,
+  "payoff": 8,
+  "next_one": 8
+ },
+ "notes": {
+  "basis": "My judgement, not measured results. All sources listed were opened again in this round.",
+  "hook": "Speed against apology, understood at once.",
+  "clarity": "Many figures, each tied to a mark on screen. Keep line 7's 400 clearly smaller than 236.",
+  "escalation": "Worry, overheating, more runs, the miss, the return. Line 8 is quiet but short.",
+  "payoff": "Line 7 answers the hook, line 10 adds the near miss.",
+  "next_one": "8, only just: an open question, but no next story and no date. The weakest part.",
+  "before_publishing": "Repeat the search behind line 11 just before posting."
+ }
+}

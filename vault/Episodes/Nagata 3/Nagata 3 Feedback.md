@@ -172,3 +172,18 @@ Draft 4 reviews, 2026-12-26: retention passed with no fixes. Accuracy passed lin
 ## Ernesto, 2026-12-27
 
 "all good [...] and do part 3 work in autipilot and automatic", written in the project chat after the corrected script was posted there. Read as a yes to draft 4 and to producing it without check-ins. It does not approve the video or the post.
+
+## Script gates, 2026-12-27, drafts 4 to 6
+
+First run of the new gates, on a script that had passed the old reviews and was already in production.
+
+| Round | Gate | Result | Caught | Fixed |
+|---|---|---|---|---|
+| 1 | facts | SEND BACK | Line 7's sign showed the 380 target as undisputed. Option's own photo has NARDO 400 on the car's door | Sign names Option for 380, shows 400 from other reports, stamp DISPUTED |
+| 1 | editor | SEND BACK | Line 11 ran 14 seconds and answered its own question, "next one" scored 7 | Shorter, ends on an open question |
+| 2 | facts | SEND BACK | "In 2020, he told Top Gear": 2020 is the publication year. Photos on the page carry an October 2019 camera date. Missed in round 1 | "In 2020, Top Gear reported" |
+| 2 | editor | SEND BACK | The same fault, found separately. Also missed in round 1 | Same |
+| 3 | facts | PASS | Nothing | |
+| 3 | editor | PASS, scores 9, 8, 8, 8, 8 | Nothing | |
+
+The 400 on the sign does not undo Ernesto's correction of 2026-12-26: that was to remove the spoken "Others say even higher" unless a source exists. It stays out of the voice.

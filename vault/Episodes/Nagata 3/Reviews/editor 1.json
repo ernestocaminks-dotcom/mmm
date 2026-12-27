@@ -1,0 +1,120 @@
+{
+ "gate": "editor",
+ "reviewer": "shorts-retention-editor",
+ "date": "2026-12-27",
+ "verdict": "SEND BACK",
+ "fingerprint": "8053d8ac0d8edcd54dd5d9ba25f9f83a2da8da822711f79b1bf46d40761f5146",
+ "lines": {
+  "1": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/",
+    "https://motor-fan.jp/article/35655/"
+   ],
+   "note": "358.22 km/h is 222.6 mph. Option describes repeated apologies to all the staff, after the runs. The credit to Option is spoken."
+  },
+  "2": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.topgear.com/car-news/modified/meet-man-who-attempted-200mph-a-british-motorway",
+    "https://motor-fan.jp/article/157447/",
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/"
+   ],
+   "note": "Arrest after the A1(M) run, the RB26 Supra as a different car, and Nardo in Italy are all on the pages."
+  },
+  "3": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/",
+    "https://www.topgear.com/car-news/modified/meet-man-who-attempted-200mph-a-british-motorway"
+   ],
+   "note": "Century V12 and two turbos."
+  },
+  "4": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/"
+   ],
+   "note": "Option gives high-speed water temperature as the reason for the added front radiator."
+  },
+  "5": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/"
+   ],
+   "note": "Option puts the overheating above 350 km/h (217.5 mph). The voice credits it."
+  },
+  "6": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/"
+   ],
+   "note": "107 is his own quote; he goes back out after it; five listed speeds, 353.88 to 358.22, third highest. 85 is Option's design figure."
+  },
+  "7": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/"
+   ],
+   "note": "Option ties the apologies to not achieving the record and gives the goal as 380 km/h, 236.1 mph. One report, credited."
+  },
+  "8": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/"
+   ],
+   "note": "He suspects a cause other than water temperature and says he will improve the car and try again."
+  },
+  "9": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://topsecret-jpn.com/about/",
+    "https://carview.yahoo.co.jp/news/detail/d966a7b164477d8a50eecad9376e37dcad71187a/"
+   ],
+   "note": "Company history gives 2013 and the R35; Option's replay text calls it his revenge match. The driver is rightly not named."
+  },
+  "10": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://motor-fan.jp/article/35655/",
+    "https://news4cars.wordpress.com/2013/03/30/377-kmh-in-20-54-sec-top-secrets-gtr-r35-sets-speed-redord-in-nardo-italy/",
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/"
+   ],
+   "note": "377.246 km/h is 234.4 mph: above 358.22, below 380. The target is labelled 2008, correctly."
+  },
+  "11": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.topgear.com/car-news/modified/meet-man-who-attempted-200mph-a-british-motorway",
+    "https://motor-fan.jp/article/66762/",
+    "https://kuruma-news.jp/post/1001022",
+    "https://www.slashgear.com/1463429/jdm-speed-demon-smokey-nagata-history"
+   ],
+   "note": "Top Gear, August 2020: his wish for 400 km/h in his R35. My own English and Japanese searches on 2026-12-27 showed no such run; this supports only 'we found no verified record'. True as worded; the fault here is retention."
+  }
+ },
+ "faults": [
+  "Line 11, retention, about 0:49 to 1:03: 50 spoken words, 14 seconds, on one slow push. It says 249 in full twice, asks 'Has he done it?' and answers no at once, so the film ends on a conditional promise with no question open. Rewrite: \"In 2020, he told Top Gear he wants 249. We found no verified record of Nagata reaching it in his own GT-R. If he does, we'll check it, then tell it here. So, will he?\" 42 spoken words for the line, 213 for the script. No new fact; the record statement keeps its limit; the picture and signs can stay, with 249? landing on the last words."
+ ],
+ "unresolved": [],
+ "scores": {
+  "hook": 9,
+  "clarity": 8,
+  "escalation": 8,
+  "payoff": 8,
+  "next_one": 7
+ },
+ "notes": {
+  "basis": "Scores are my judgement as an editor, not measured results.",
+  "hook": "Speed and apology contradict each other at once, and it works without part 2.",
+  "clarity": "Clear for a newcomer. Many figures (222, 217, 107, 236, 234, 249), but each is tied to a visible mark. 217 comes twice in lines 5 and 6; the second use is needed for the five runs.",
+  "escalation": "Worry, second radiator, overheating, 107, more runs. Line 2 is background at the risky 0:07 mark, but the blue lights carry it. Line 8 is the quietest beat and short.",
+  "payoff": "Line 7 answers the hook's question directly and line 10 adds a second near miss.",
+  "next_one": "7: the last question is closed before the ending. See the fault.",
+  "did_not_open": [
+   "https://www.speedhunters.com/?p=2687",
+   "https://www.speedhunters.com/?p=1454",
+   "https://dsportmag.com/the-scene/tour/top-secret-shop-tour-interview-with-smokey-nagata/ (bot check only)"
+  ]
+ }
+}

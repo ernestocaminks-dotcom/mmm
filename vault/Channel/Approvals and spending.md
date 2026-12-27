@@ -8,9 +8,10 @@ type: rules
 1. Nothing is published without Ernesto's yes in chat for that episode's final film, its texts, networks and settings. An older yes does not cover a new version.
 2. That yes is enough: the [[Orchestrator]] then posts it through 1Social, following [[Factory#Posting]]. No other agent posts. Ernesto asked for this on 2026-12-27.
 3. The question must say who will be able to see the post. Yes means it goes out.
-4. TikTok needs Ernesto's own choice of who can see the post, comments, duets, stitches and whether it promotes anything, plus agreement to its music terms. They are shown in the same question; nobody chooses for Ernesto.
+4. Ernesto's TikTok defaults, 2026-12-27: public, comments, Duets and Stitches on, promotional content off unless the post genuinely needs the disclosure. The music terms are never accepted before the audio rights are checked. Defaults and terms are shown in the approval question.
 5. Report each network's result as returned. "Unknown" is not success.
-6. Replies to comments and direct messages need a yes on the exact text.
+6. Scripts need no approval from Ernesto. They need the facts and editor gates in [[Factory#Quality gates]].
+7. Replies to comments and direct messages need a yes on the exact text.
 
 ## Spending
 

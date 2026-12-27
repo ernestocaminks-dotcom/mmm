@@ -3,15 +3,32 @@ type: team
 ---
 # Factory
 
-How a Short goes from topic to posted with Ernesto only approving. The [[Orchestrator]] runs it; the nine stages do not change.
+How a Short goes from topic to posted with Ernesto approving only the finished video. The [[Orchestrator]] runs it; the nine stages do not change.
 
 ## What Ernesto does
 
-1. **Script:** approves or asks for changes.
-2. **Finished video:** watches it with sound, then approves the post. That one approval covers the film, the texts, the networks and the settings shown with it, and the post goes out.
-3. **Pinned comment:** pastes it and pins it in the YouTube app. No connected tool can do this.
+1. **Finished video:** watches it with sound, then approves it with its texts, networks and settings. That yes posts it.
+2. **Pinned comment:** pastes it and pins it in the YouTube app. No connected tool can do this.
 
-Everything else runs without asking, except credits, and anything that would change the channel's direction.
+The team finds, fixes and rechecks its own faults first. See [[Orchestrator#What reaches Ernesto]].
+
+## Quality gates
+
+| Gate | Who, never the author | Opens when |
+|---|---|---|
+| facts | Researcher, started fresh | Every line is TRUE AS WORDED and a source was opened for it |
+| editor | Script Editor | Its own check of every line passes, and hook, clarity, escalation, payoff and next one score 8 or more |
+| final | Quality Controller | Every spoken line, plus picture, captions, audio, speech, sources, audio rights and publishing package pass, each with written evidence |
+| approval | Ernesto | The yes matches the exact film, texts, networks and settings |
+
+Each review is a file in the episode's `Reviews` folder with a fingerprint of what was reviewed. Change one word, one fact or the film and the gate closes until the review is repeated.
+
+**Blocked by a program:**
+- A commit is refused while an episode in production has a closed script gate, or one waiting for Ernesto has a closed final gate.
+- A post is refused unless all four gates are open and the uploaded film, text and settings are the approved ones.
+- The recording tool marks an episode published only when every approved network reports success. The vault check refuses a published episode without a link.
+
+**Rests on the agents doing their job:** the program sees that a line was marked true and which page was named. It cannot see whether the judgement is right, whether the story is good, or how the film sounds. The blocks work in Claude Code sessions that load this repository's settings, not when somebody posts by hand.
 
 ## The daily run
 
@@ -27,14 +44,21 @@ Once a day the Orchestrator:
 
 ## Posting
 
-1. The Publisher fills the note from the Publishing template. The Quality Controller passes that exact file.
-2. The Orchestrator runs `python3 tools/post_package.py "<episode>" --stamp` and sends Ernesto the film, every text, the networks, who can see it, the TikTok choices and TikTok's music sentence. The question says that yes means it is posted.
-3. After the yes: put the date in `video_approved`, the two fingerprints in the Publishing note, and Ernesto's words in the feedback note. If the film or a text changed since the question, ask again.
-4. Run `python3 tools/post_package.py "<episode>"`. Anything other than a printed post means stop.
-5. Look at the channel's page and 1Social's list first, in case Ernesto already posted it.
-6. Upload the film to 1Social, run its preview, then publish each network with the printed `idempotencyKey`.
-7. Report each network as returned. "Unknown" is not success and is never repeated blindly.
-8. Record the link and date, move the episode to stage 9, and send Ernesto the pinned comment to paste.
+1. The Publisher fills the note from the Publishing template. Defaults for TikTok: public, comments, Duets and Stitches on, promotional off unless the post needs the disclosure.
+2. Check the licence of every voice, song and effect on its own page and fill `audio_rights_checked`. Only then may `consent` for TikTok's music terms be true.
+3. The Quality Controller reviews that exact film and package.
+4. Run `python3 tools/post_package.py "<episode>" --stamp`. Send Ernesto the film, every text, the networks, who can see it, the TikTok settings and TikTok's music sentence. The question says that yes means it is posted.
+5. After the yes: date in `video_approved`, the two fingerprints in the Publishing note, Ernesto's words in the feedback note.
+6. Run `python3 tools/post_package.py "<episode>"`. Anything other than a printed post means stop.
+7. Look at the channel's page and 1Social's list, in case Ernesto already posted it.
+8. Upload the film, run the preview, then publish one network per call with the printed `idempotencyKey`.
+9. Save each answer as a file and run `python3 tools/post_record.py "<episode>" <files>`. Read again with `list_posts` until nothing is waiting. Never post a second time because an answer is late.
+10. When it says PUBLISHED, send Ernesto the links and the pinned comment.
+
+**Found in the test of 27 December 2026:**
+- The private YouTube post was held back because 1Social's shared daily upload allowance was used up. It retries by itself after midnight Pacific time, so a YouTube post can land hours after the yes.
+- TikTok reported success for a private post but returned no link and did not repeat the settings.
+- Instagram has no private option, so its first real post is its first full test.
 
 ## What stays outside
 

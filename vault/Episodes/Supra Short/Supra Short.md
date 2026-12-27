@@ -9,7 +9,7 @@ next_step: "Correct the pinned comment: the 10-year ban does not match the court
 rejections: 0
 retention_pass:
 accuracy_pass:
-script_approved:
+script_locked:
 quality_pass:
 video_approved:
 published:

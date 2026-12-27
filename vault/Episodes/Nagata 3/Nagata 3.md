@@ -6,10 +6,10 @@ stage: "6 Production"
 owner: "Producer"
 waiting_on: "Producer"
 next_step: "Finish the film, then quality check"
-rejections: 4
-retention_pass: 2026-12-26
-accuracy_pass: 2026-12-26
-script_approved: 2026-12-27
+rejections: 6
+retention_pass: 2026-12-27
+accuracy_pass: 2026-12-27
+script_locked: 2026-12-27
 quality_pass:
 video_approved:
 published:

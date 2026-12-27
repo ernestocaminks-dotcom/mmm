@@ -9,6 +9,7 @@ the texts changes afterwards, they no longer match and the post is refused.
 import hashlib, json, pathlib, re, subprocess, sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import gates
 from vault_check import frontmatter
 
 EPISODES = pathlib.Path(__file__).resolve().parent.parent / "vault" / "Episodes"
@@ -36,18 +37,20 @@ def probe(film):
     return d["streams"][0]["width"], d["streams"][0]["height"], float(d["format"]["duration"])
 
 
-def package(folder):
+def package(folder, with_gates=False):
     name = folder.name
     note = frontmatter((folder / f"{name}.md").read_text(encoding="utf8"))
     raw = (folder / f"{name} Publishing.md").read_text(encoding="utf8")
     pub = frontmatter(raw)
     title, description = block(raw, "Title"), block(raw, "Description")
+    results = pub.get("results") or {}
     caption, comment = block(raw, "TikTok and Instagram caption"), block(raw, "Pinned comment")
     networks = pub.get("networks") or []
     tiktok = pub.get("tiktok") or {}
     texts = {"youtube": f"{title}\n\n{description}", "tiktok": caption, "instagram": caption}
     # settings are part of what Ernesto approves, so they are in the fingerprint too
-    texts_sha = sha(json.dumps([texts, comment, networks, tiktok, pub.get("youtube_privacy")], sort_keys=True).encode())
+    texts_sha = sha(json.dumps([texts, comment, networks, tiktok, pub.get("youtube_privacy"), str(pub.get("audio_rights_checked"))],
+                               sort_keys=True).encode())
 
     stop = []
     film = pathlib.Path(str(pub.get("final_file") or ""))
@@ -68,11 +71,18 @@ def package(folder):
         stop.append(f"the stage is '{note.get('stage')}', not '8 Video approval'")
     if note.get("published") or note.get("video_url"):
         stop.append("it is already published")
-    stop += [f"{g} is empty" for g in ("script_approved", "quality_pass", "video_approved") if not note.get(g)]
+    stop += [f"{g} is empty" for g in ("script_locked", "quality_pass", "video_approved") if not note.get(g)]
+    if not pub.get("audio_rights_checked"):
+        stop.append("audio_rights_checked is empty: check the licence of every voice, song and effect first")
+    if results:   # a second post of the same film is worse than a late one
+        stop.append(f"1Social already has an answer for {sorted(results)}: read it again with post_record.py, never post again")
     if film_sha and pub.get("approved_film") != film_sha:
         stop.append("Ernesto has not approved this exact film")
     if pub.get("approved_texts") != texts_sha:
         stop.append("Ernesto has not approved these exact texts and settings")
+
+    if with_gates:
+        stop += gates.script_faults(folder) + [f"final: {f}" for f in gates.faults(folder, "final")]
 
     if not networks or set(networks) - set(NETWORKS):
         stop.append(f"networks must be some of {sorted(NETWORKS)}")
@@ -101,7 +111,7 @@ def package(folder):
 if __name__ == "__main__":
     if len(sys.argv) < 2:
         sys.exit(__doc__)
-    stop, post, film_sha, texts_sha = package(EPISODES / sys.argv[1])
+    stop, post, film_sha, texts_sha = package(EPISODES / sys.argv[1], with_gates=True)
     if "--stamp" in sys.argv:
         print(f"approved_film: {film_sha}\napproved_texts: {texts_sha}")
     elif stop:

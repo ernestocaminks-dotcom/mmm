@@ -3,12 +3,15 @@ usage: python3 tools/vault_check.py [vault folder]      exit code 1 when somethi
 import json, pathlib, re, sys
 import yaml
 
-STAGES = ["1 Topic", "2 Research", "3 Script", "4 Script review", "5 Script approval",
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import gates
+
+STAGES = ["1 Topic", "2 Research", "3 Script", "4 Script review", "5 Script lock",
           "6 Production", "7 Quality check", "8 Video approval", "9 Published"]
 LABELS = {"confirmed", "corroborated", "disputed", "unverified", "unknown"}
 REQUIRED = ["title", "stage", "owner", "waiting_on", "next_step", "rejections", "updated"]
 # field that must hold a date once an episode is past the stage
-GATES = [("retention_pass", 4), ("accuracy_pass", 4), ("script_approved", 5), ("quality_pass", 7), ("video_approved", 8)]
+GATES = [("retention_pass", 4), ("accuracy_pass", 4), ("script_locked", 5), ("quality_pass", 7), ("video_approved", 8), ("published", 8), ("video_url", 8)]
 WORDS_PER_SECOND = 3.5
 
 
@@ -134,6 +137,12 @@ def check(vault):
                     errors.append(f"{name} line {r['#']}: {i} is not in the fact table")
                 elif facts[i].get("Label") == "unknown":
                     errors.append(f"{name} line {r['#']}: uses {i}, which is labelled unknown")
+        # Nagata 2 was made before the gates existed; every other episode needs them
+        if name != "Nagata 2":
+            if stage > 5:
+                errors += [f"{name}: is past the script lock but {f}" for f in gates.script_faults(p.parent)]
+            if stage == 8:
+                errors += [f"{name}: waits for Ernesto but final: {f}" for f in gates.faults(p.parent, "final")]
         words = sum(spoken_words(r["Narration"]) for r in script)
         seconds = words / WORDS_PER_SECOND
         notes.append(f"{name}: {words} spoken words, about {seconds:.0f} s")

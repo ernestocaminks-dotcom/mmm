@@ -9,7 +9,7 @@ next_step: "Note results at 48 hours and 7 days"
 rejections: 10
 retention_pass: 2026-12-26
 accuracy_pass: 2026-12-26
-script_approved: 2026-12-26
+script_locked: 2026-12-26
 quality_pass: 2026-12-26
 video_approved: 2026-12-26
 published: 2026-12-26

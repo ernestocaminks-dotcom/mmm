@@ -9,7 +9,7 @@ next_step: "Note results after 48 hours (27 December) and 7 days (1 January)"
 rejections: 0
 retention_pass:
 accuracy_pass:
-script_approved: 2026-12-25
+script_locked: 2026-12-25
 quality_pass:
 video_approved: 2026-12-25
 published: 2026-12-25
