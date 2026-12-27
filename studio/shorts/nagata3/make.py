@@ -9,15 +9,15 @@ TOTAL=f;T=TOTAL/FPS;at=lambda n,d=0.:K[n][0]/FPS+d;dur=lambda n:(K[n][1]-K[n][0]
 LEAD=.03;W=[];LN=[];t=LEAD
 for l in json.load(open(H/"voice/words.json")): LN.append((l["shot"],t,l["len"]));W+=[(t+a,x,t+l["len"]) for a,x in l["words"]];t+=l["len"]+l["gap"]
 KEEP={"Supra","Option","Smokey","Nagata","British","Italy","Toyota","Century","Celsius","Top","Gear","V12","GT-R"}
-SP=[("222 miles","222 miles",0),("V12 Supra.","V12 Supra",0),("Then,","then",0),("sorry,","SORRY",1),("Smokey Nagata,","SMOKEY NAGATA",1),("the Century.","the Century",0),("two turbos.","TWO TURBOS",1),("217 miles","217 miles",0),("107 Celsius.","107 CELSIUS",1),("five runs,","five runs",0),("236,","236",1),("second radiator.","second radiator",0),("a GT-R.","a GT-R",0),("own GT-R.","own GT-R",0),("sorry for?","sorry for?",0),("revenge match.","REVENGE MATCH",1),("234.","234",1),("249.","249",1),("249 miles","249 miles",0)]
+SP=[("222 miles","222 miles",0),("V12 Supra.","V12 Supra",0),("Then,","then",0),("sorry,","SORRY",1),("Smokey Nagata,","SMOKEY NAGATA",1),("the Century.","the Century",0),("two turbos.","TWO TURBOS",1),("217 miles","217 miles",0),("107 Celsius.","107 CELSIUS",1),("five runs,","five runs",0),("236,","236",1),("second radiator.","second radiator",0),("a GT-R.","a GT-R",0),("own GT-R.","own GT-R",0),("sorry for?","sorry for?",0),("revenge match.","REVENGE MATCH",1),("234.","234",1),("249.","249",1),("249 miles","249 miles",0),("So, will he?","SO, WILL HE?",1)]
 for k,v in dict(OUT=OUT,SH=SH,K=K,TOTAL=TOTAL,T=T,W=W,LN=LN,KEEP=KEEP,SP=SP).items(): setattr(p2,k,v)
-p2.at=at;p2.dur=dur;p2.col=lambda s:p2.ORG if s.startswith('HIS WORDS') else p2.GRN
+p2.at=at;p2.dur=dur;p2.col=lambda s:p2.ORG if s.startswith('HIS WORDS') else p2.RED if s=='DISPUTED' else p2.GRN
 # ---------------------------------------------------------------- stamps and cards. Every word here is from the locked script
 WH,AM,SF,RED=p2.WH,p2.AM,p2.SF,p2.RED;REP="REPORTED, OPTION";CONV=("OUR CONVERSION",34,SF)
 w=lambda s:next(a for a,x,_ in W if x.startswith(s))
 # text, from, to, y, x, scale
 STAMPS=[(REP,0,at("who"),60,20,.86),("REENACTMENT",0,at("who"),60,585,.86),(REP,at("radrear"),at("streak"),60,40,1),(REP,at("streak"),at("needle"),60,40,1),
-("HIS WORDS",24.3,26.78,60,20,.80),(REP,at("needle",.1),26.78,60,510,.80),(REP,at("bars"),at("ask"),60,40,1),(REP,32.30,at("bay"),60,40,1),(REP,at("bay"),at("gtr"),60,40,1),
+("HIS WORDS",24.99,26.78,60,20,.80),(REP,at("needle",.1),26.78,60,510,.80),(REP,at("bars"),at("ask"),60,40,1),("DISPUTED",33.13,at("bay"),60,40,1),(REP,at("bay"),at("gtr"),60,40,1),
 (REP,at("gtr"),at("climb"),60,40,1),("HIS WORDS, TOP GEAR, 2020",at("older"),at("folder"),40,40,1)]
 OPEN=[("222 MPH",132,AM),("SORRY",84,WH),("358.22 KM/H = 222.6 MPH",42,WH),CONV,("NARDÒ, ITALY, 2008",42,SF)]
 GAP=[("GT-R: 377.246 KM/H = 234.4 MPH",46,AM),("SUPRA: 222.6",46,WH),("2008 TARGET, PER OPTION: 236",46,RED),CONV]
@@ -28,10 +28,10 @@ CARDS=[("open",0,at("who"),190,OPEN,None),("name",7.75,at("arrest"),190,[("SMOKE
 ("rad1",at("radrear",.1),at("radfront"),190,[("RADIATOR 1",100,WH)],None),("rad2",at("radfront"),at("streak"),190,[("RADIATOR 2",100,AM)],None),
 ("hot",at("streak"),at("needle"),190,[("OVERHEATS",112,RED),("ABOVE 350 KM/H",84,WH),("350 KM/H = 217.5 MPH",46,SF),CONV],None),
 ("w107",24.99,26.78,180,[("WATER:",44,WH),("107°C",104,RED)],44),("w85",at("needle",.1),26.78,180,[("PLAN:",40,SF),("ABOUT 85°C",60,WH)],560),
-("runs",at("bars"),at("ask"),190,[("5 RUNS LISTED,",80,WH),("ALL OVER 350 KM/H",66,AM)],None),("target",33.13,at("bay"),190,[("TARGET: 380 KM/H",76,RED),("= 236 MPH",76,WH),CONV],None),
+("runs",at("bars"),at("ask"),190,[("5 RUNS LISTED,",80,WH),("ALL OVER 350 KM/H",66,AM)],None),("target",33.13,at("bay"),190,[("TARGET, PER OPTION:",48,SF),("380 KM/H = 236 MPH",78,RED),CONV,("OTHER REPORTS: 400 KM/H",38,SF)],None),
 ("heat",35.5,at("gtr"),190,[("NOT JUST HEAT?",94,WH)],None),("n2013",at("gtr"),42.17,190,[("NARDÒ, 2013",104,WH)],None),("rev",42.17,at("climb"),190,[("NARDÒ, 2013",56,SF),("REVENGE MATCH",92,AM)],None),
 ("g1",43.53,45.03,110,GAP[:1]+GAP[3:],None),("g2",45.03,46.17,110,GAP[:2]+GAP[3:],None),("g3",46.17,at("older"),110,GAP,None),
-("c249",49.2,at("folder"),170,[("400 KM/H = 249 MPH",72,WH),CONV],None),("none",51.62,at("last"),110,[("NO VERIFIED",96,WH),("RECORD FOUND",96,WH)],None),("last",at("last"),T,330,[("249?",220,AM)],None)]
+("c249",49.2,at("folder"),170,[("400 KM/H = 249 MPH",72,WH),CONV],None),("none",at("folder",.35),at("last"),110,[("NO VERIFIED",96,WH),("RECORD FOUND",96,WH)],None),("last",at("last"),T,330,[("249?",220,AM)],None)]
 # ---------------------------------------------------------------- heat haze over the hot car: rows and columns of the finished shot sway by a few pixels
 def warp():
     from scipy.ndimage import map_coordinates
@@ -109,12 +109,12 @@ def sound():
     a=at("gtr");d=43.53-a;put(a,fade(v6([(0,196),(1.9,262),(2.06,214),(4.4,282),(4.6,250),(d,300)],d,31),.02,.008),.95,e);P("gtr",0,.28,"whoosh",.7);P("gtrlow",.2,.22,"whoosh",.9);put(43.53,fx("thud",.3),.45);P("gap",.05,.18,"low",1.2)
     # 11: a low note picks up and keeps rising
     a=at("older");d=T-a;y=bp(p2.drive([(0,112),(3,126),(7,170),(d-2,214),(d,262)],d,33),40,1900)*np.interp(tt(d),[0,.8,5,9.3,d],[0,.30,.34,.50,1.0]);put(a,fade(y,.05,.01),.85,e)
-    P("slot",.1,.22,"low",1.2);P("folder",.02,.25,"card",.2);P("folder",.70,.40,"paper",.45);P("folder",1.06,.30,"card",.16);P("last",0,.24,"whoosh",.9);P("last",.3,.14,"riser",1.76)
+    P("slot",.1,.22,"low",1.2);P("folder",.02,.25,"card",.2);P("folder",.70,.40,"paper",.45);P("folder",1.06,.30,"card",.16);P("last",0,.24,"whoosh",.9);P("last",.05,.14,"riser",1.28)
     def rms(x): b=x[:len(x)//2400*2400].reshape(-1,2400);q=np.sqrt((b**2).mean(1));return np.sqrt((q[q>q.max()*.06]**2).mean())
     m=music();s=(s+.75*e)[:N];k=rms(s);R=rms(v);env=np.convolve(np.abs(v),np.ones(4800)/4800,"same");duck=1-.45*np.clip(env/(.6*R),0,1)
     m*=.24*R/rms(m);s*=.30*R/k;cap=.55*np.abs(v).max();s=cap*np.tanh(s/cap);m*=duck;s*=1-.35*(1-duck)/.45
     print("music %.1f dB, effects %.1f dB against the voice"%(20*np.log10(rms(m)/R),20*np.log10(rms(s)/R)));mix=v+s+m;mix[-int(.05*SR):]*=np.linspace(1,0,int(.05*SR));sf.write(OUT/"raw.wav",mix/max(1,np.abs(mix).max()/.95),SR);sf.write(OUT/"effects_only.wav",s/np.abs(s).max()*.9,SR)
-    subprocess.run(["ffmpeg","-y","-v","error","-i",OUT/"raw.wav","-af","loudnorm=I=-14:TP=-1.5:LRA=9,volume=2.0dB,alimiter=limit=0.84:level=false","-ar",str(SR),OUT/"mix.wav"],check=True)
+    subprocess.run(["ffmpeg","-y","-v","error","-i",OUT/"raw.wav","-af","loudnorm=I=-14:TP=-1.5:LRA=9,volume=2.6dB,alimiter=limit=0.84:level=false","-ar",str(SR),OUT/"mix.wav"],check=True)
 def layers():
     """every sign as (picture, x, y, from, to), in the order they lie on the film"""
     L=[]

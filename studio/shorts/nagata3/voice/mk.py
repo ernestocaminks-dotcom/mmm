@@ -17,9 +17,10 @@ L=[
 ("more","He says he suspects more than heat. And he promises to try again.",.15),
 ("gtr","In 2013, his company returns with a GT-R. Option calls it his revenge match.",.10),
 ("hits2","It hits 234. Faster than the Supra. Still under that old target.",.22),
-("wants","In 2020, he told Top Gear he wants 249. Has he done it?",.15),
-("none","We found no verified record of Nagata reaching 249 miles an hour in his own GT-R.",.12),
-("end","If he does, we'll check it, then tell it here.",0)]
+("wants","In 2020, Top Gear reported he wants 249 miles an hour.",.15),
+("none","We found no verified record of Nagata reaching it in his own GT-R.",.12),
+("end","If he does, we'll check it, then tell it here.",.20),
+("will","So, will he?",0)]
 SAY={"222":"two hundred twenty-two","V12":"V twelve","217":"two seventeen","107 Celsius":"one hundred and seven Celsius","236":"two thirty-six","234":"two thirty-four","249":"two forty-nine","2013":"twenty thirteen","2020":"twenty twenty","GT-R":"G T R","Supra":"Sooprah","Option lists":"Option, lists","It hits 234":"It, hits 234"}
 json.dump({"en":{"voice":"am_puck","speed":1.18,"say":SAY,"lines":L}},open("s.json","w"))
 print(sum(len(l[1].split()) for l in L),"words",sum(l[2] for l in L),"s of air")
