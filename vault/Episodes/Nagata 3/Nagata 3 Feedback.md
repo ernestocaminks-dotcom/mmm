@@ -213,3 +213,11 @@ They also caught, outside the script:
 
 - Description and caption gave the 380 km/h target without saying that other reports give 400. Fixed.
 - Option says Nagata wore a helmet, the film shows him bareheaded. The description now says so, and the driving shot of line 6 gets the REENACTMENT stamp.
+
+## Final gate, round 2, 2026-12-27, film version 2
+
+**Verdict:** PASS, no must-fix faults. Full review in `Reviews/final 2.json`. All four film faults and the five smaller ones are fixed and checked on the frames. Sound -14.1 LUFS, peak -1.3 dB.
+
+Accepted: one frame near 36.97 s where the bonnet edge cuts the engine corner; no marked line or heat shimmer at 20.3 to 23.7 s.
+
+Not checked by anyone: how it sounds by ear.

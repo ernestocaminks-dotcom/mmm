@@ -2,15 +2,15 @@
 type: "episode"
 title: "The Apology at 222 mph"
 series: "Smokey Nagata"
-stage: "7 Quality check"
-owner: "Quality Controller"
-waiting_on: "Quality Controller"
-next_step: "Final gate on the finished film"
+stage: "8 Video approval"
+owner: "Ernesto"
+waiting_on: "Ernesto"
+next_step: "Ernesto approves the finished video and exact package"
 rejections: 7
 retention_pass: 2026-12-27
 accuracy_pass: 2026-12-27
 script_locked: 2026-12-27
-quality_pass:
+quality_pass: 2026-12-27
 video_approved:
 published:
 video_url:
