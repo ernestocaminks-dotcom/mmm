@@ -5,7 +5,7 @@ episode: "[[Nagata 3]]"
 # Nagata 3 Script
 
 > [!important] Locked
-> Draft 6, 2026-12-27: line 11 dates the article, not the interview. Draft 5: line 11 shortened and line 7's sign corrected after the first facts and editor reviews. Draft 4 was locked the same day when Ernesto told us to run Part 3 automatically. A change needs both script gates again.
+> Draft 7, 2026-12-27: line 1's picture matches the film. Draft 6: line 11 dates the article, not the interview. Draft 5: line 11 shortened and line 7's sign corrected after the first facts and editor reviews. Draft 4 was locked the same day when Ernesto told us to run Part 3 automatically. A change needs both script gates again.
 
 184 written words, 215 spoken: 61.4 seconds at 3.5 words a second. Counted by program with every figure read in full, "two hundred and twenty-two" as five words, and G T R as three. 2013 and 2020 are "twenty thirteen" and "twenty twenty". The limit is 245.
 
@@ -13,7 +13,7 @@ Fact IDs belong to [[Nagata 3 Research]] unless another note is named.
 
 | # | Narration | Facts | Picture | Camera | On-screen text | Sound |
 |---|---|---|---|---|---|---|
-| 1 | This man hits 222 miles an hour in a V12 Supra. Then, Option magazine reports, he tells his crew sorry, again and again. | F1, F4, F5, F12, F13, F24, F33, F34 | Early morning, the sun already up. The gold wide-body Supra stands still, heat shimmering off it, 222 lit on the board beside it. Nagata stands in front, facing his crew, face grave, palms together. Nobody celebrates. | One unbroken move for the first 5 seconds: medium-wide with man, car and board all big, slow push to his face | From the first frame: 222 MPH, large, and SORRY above him. Small: 358.22 KM/H = 222.6 MPH, OUR CONVERSION. Trackside sign: NARDÒ, ITALY, 2008. Stamps: REPORTED, OPTION and REENACTMENT | A V12 winding down, then ticking metal and wind |
+| 1 | This man hits 222 miles an hour in a V12 Supra. Then, Option magazine reports, he tells his crew sorry, again and again. | F1, F4, F5, F12, F13, F24, F33, F34 | The gold wide-body Supra at speed on the ring, then Nagata at its wheel. Cut on "Then": early morning, the car stands still, 222 lit on the board beside it, Nagata in front facing his crew, face grave, hands together. Nobody celebrates. | Low beside the moving car, cut to his face at the wheel, cut to medium-wide with man, car and board, slow push to his face | From the first frame: 222 MPH, large, and SORRY above him. Small: 358.22 KM/H = 222.6 MPH, OUR CONVERSION. Trackside sign: NARDÒ, ITALY, 2008. Stamps: REPORTED, OPTION and REENACTMENT | A V12 winding down, then ticking metal and wind |
 | 2 | This is Smokey Nagata, once arrested after a British motorway run. This time, he's on a test track in Italy. | F12, F13, F33, F38; [[Nagata 2 Research]] F4, F23 | Start on his face from line 1. Blue light sweeps over it and shows the 1998 gold Supra behind him. The light turns to sunrise, and the wide-body gold V12 Supra rolls onto an empty circular test track. | Match move from his face through blue light to sunrise, rising to show the ring | SMOKEY NAGATA. ENGLAND, 1998, then TEST TRACK, ABOUT 12.6 KM ROUND. A DIFFERENT SUPRA beside the second car | One siren chirp, cut to open air |
 | 3 | That V12 comes from a Toyota limousine, the Century. Plus two turbos. | F24, F25 | A long black saloon's bonnet opens, the V12 lifts out, swings across and drops into the gold Supra. Two turbos click on, one, two. | Follow the engine from one car to the other | TOYOTA CENTURY V12 + 2 TURBOS. No turbo model name | Chain hoist, heavy clunk, two clicks |
 | 4 | Option says heat is already a worry, so they add a second radiator. | F17 | The big radiator is moved to the rear, a small one slides in at the front. | Slide along the car, back to front | RADIATOR 1, RADIATOR 2. Stamp: REPORTED, OPTION | Two metal clicks, then the engine fires |
@@ -55,6 +55,10 @@ Ernesto's four corrections, 2026-12-26:
 
 - **Line 11:** ends on an open question instead of asking and answering at once. "No verified record" and "his own GT-R" stay.
 - **Line 7 sign:** the target is disputed, so the 400 other reports give is on the sign. The voice is unchanged.
+
+## Changes from draft 6
+
+- **Line 1, picture and camera only:** the film opens on the car at speed and cuts to the apology on "Then". This follows Ernesto's rule of 2026-12-25 that every Short opens on the action. No word, sign or stamp changed.
 
 ## Limits for the Producer
 

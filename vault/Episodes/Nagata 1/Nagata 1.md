@@ -5,7 +5,7 @@ series: "Smokey Nagata"
 stage: "9 Published"
 owner: "Publisher"
 waiting_on: "Publisher"
-next_step: "Note results after 48 hours (27 December) and 7 days (1 January)"
+next_step: "Studio screenshot asked 2026-12-27; public views again at 7 days (1 January)"
 rejections: 0
 retention_pass:
 accuracy_pass:
@@ -14,14 +14,14 @@ quality_pass:
 video_approved: 2026-12-25
 published: 2026-12-25
 video_url: "https://www.youtube.com/shorts/dKdeLeOPMBU"
-views:
-views_note:
+views: 85
+views_note: "Public YouTube views read 2026-12-27 23:05 UTC, about 49 hours after posting"
 engaged_views:
 stayed_pct:
 avg_viewed_pct:
 subs_gained:
 legacy: true
-updated: 2026-12-25
+updated: 2026-12-27
 ---
 # Nagata 1: The Secret Two Men Kept
 

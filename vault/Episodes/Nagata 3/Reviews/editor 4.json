@@ -1,0 +1,116 @@
+{
+ "gate": "editor",
+ "reviewer": "shorts-retention-editor",
+ "date": "2026-12-27",
+ "verdict": "PASS",
+ "fingerprint": "dab2f47495a39562e5053837fc4fd0fbbca9e18a371fc4d02d57398b8e7c6989",
+ "lines": {
+  "1": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/",
+    "https://motor-fan.jp/article/35655/"
+   ],
+   "note": "Speed and repeated apologies, credited to Option. The new picture is supported: Option names Nagata as the driver, and the apology comes after the runs."
+  },
+  "2": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.topgear.com/car-news/modified/meet-man-who-attempted-200mph-a-british-motorway",
+    "https://motor-fan.jp/article/157447/",
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/"
+   ],
+   "note": "Arrest, the RB26 Supra as a different car, the Italian track."
+  },
+  "3": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/",
+    "https://www.topgear.com/car-news/modified/meet-man-who-attempted-200mph-a-british-motorway"
+   ],
+   "note": "Century V12, two turbos."
+  },
+  "4": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/"
+   ],
+   "note": "Small front radiator added over high-speed water temperature."
+  },
+  "5": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/"
+   ],
+   "note": "Overheating above 350 km/h, credited."
+  },
+  "6": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/"
+   ],
+   "note": "107 is his quote; he goes out again; five listed speeds, all over 350 km/h."
+  },
+  "7": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/",
+    "https://www.topgear.com/car-news/modified/meet-man-who-attempted-200mph-a-british-motorway",
+    "https://car-me.jp/articles/8355"
+   ],
+   "note": "Goal 380 per Option, apologies for not achieving the record; 400 in Top Gear and Car Prime."
+  },
+  "8": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/"
+   ],
+   "note": "He suspects another cause and promises to try again."
+  },
+  "9": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://topsecret-jpn.com/about/",
+    "https://carview.yahoo.co.jp/news/detail/d966a7b164477d8a50eecad9376e37dcad71187a/"
+   ],
+   "note": "2013 from the company; revenge match from Option's replay text."
+  },
+  "10": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://motor-fan.jp/article/35655/",
+    "https://news4cars.wordpress.com/2013/03/30/377-kmh-in-20-54-sec-top-secrets-gtr-r35-sets-speed-redord-in-nardo-italy/",
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/"
+   ],
+   "note": "377.246 km/h, 234 mph, lies between 358.22 and 380."
+  },
+  "11": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.topgear.com/car-news/modified/meet-man-who-attempted-200mph-a-british-motorway"
+   ],
+   "note": "The 2020 article quotes his wish for 400 km/h, 249 mph, in his R35. 'We found no verified record' rests on my searches of 2026-12-27, not repeated in this round."
+  }
+ },
+ "faults": [],
+ "unresolved": [],
+ "scores": {
+  "hook": 8,
+  "clarity": 8,
+  "escalation": 8,
+  "payoff": 8,
+  "next_one": 8
+ },
+ "notes": {
+  "basis": "My judgement, not measured results. Every listed source was opened again in this round. Of the film, only stills from the first 7 seconds were seen; this is not a review of the finished video.",
+  "hook": "8, was 9. Without sound: a moving car and 222 MPH at once, his face at about 1.5 seconds, the apology at about 4. The order speed, man, sorry is clear. But SORRY sits over a speeding car for about 4 seconds before the picture explains it, and it is much smaller than 222 in a panel of five text rows.",
+  "clarity": "Many figures, each tied to a mark on screen.",
+  "escalation": "Worry, overheating, more runs, the miss, the return. Line 8 is quiet but short.",
+  "payoff": "Line 7 answers the hook, line 10 adds the near miss.",
+  "next_one": "8, only just: an open question, but no next story and no date.",
+  "for_the_final_reviewer": [
+   "Option says he wore a helmet, racing suit and gloves for the attempt. The film shows him at the wheel with a bare head and bare hands. The script does not ask for that and REENACTMENT is on screen, so it is no script fault, but it differs from the source.",
+   "In the stills around 4.5 seconds a crew member's face touches the 222 on the board. The large 222 above keeps it readable."
+  ]
+ }
+}
