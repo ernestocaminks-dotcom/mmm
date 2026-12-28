@@ -10,7 +10,7 @@ rejections: 7
 retention_pass: 2026-12-27
 accuracy_pass: 2026-12-27
 script_locked: 2026-12-27
-quality_pass: 2026-12-27
+quality_pass: 2026-12-28
 video_approved:
 published:
 video_url:
@@ -21,7 +21,7 @@ stayed_pct:
 avg_viewed_pct:
 subs_gained:
 legacy: false
-updated: 2026-12-27
+updated: 2026-12-28
 ---
 # Nagata 3: The Apology at 222 mph
 

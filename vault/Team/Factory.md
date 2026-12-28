@@ -31,7 +31,9 @@ Each review is a file in the episode's `Reviews` folder with a fingerprint of wh
 
 **Written, not yet proven in a live session:** `guard.py` runs before every commit and every post, and refuses the ones that do not match. It loads when a session starts, so it can be proven only in a thread started after this is merged. Until then the Orchestrator runs it by hand.
 
-**Rests on the agents doing their job:** opening the page they list, judging whether a line is true and a story is good, looking at the frames, and running these programs where the guard is not loaded. No program can hear the film. Nothing blocks a post made by hand.
+**What GitHub does with the video:** nothing with the file itself. The repository is public and the film is not published, so the film is not there. GitHub only compares the fingerprint written in the note with the one in the review, and shows a warning that says so. The real file is opened by `post_package.py`, which refuses a missing, changed or damaged film, and by the guard, which compares the uploaded file.
+
+**Rests on the agents doing their job:** opening the page they list, judging whether a line is true and a story is good, looking at the frames, and running these programs where the guard is not loaded. Two audio models listen to the film (`tools/listen.py`); they catch a wrong or cut-off word, not taste and not a hole of a quarter of a second, so a person's ears are still better. Nothing blocks a post made by hand.
 
 ## The daily run
 
@@ -49,7 +51,7 @@ Once a day the Orchestrator:
 
 1. The Publisher fills the note from the Publishing template. Defaults for TikTok: public, comments, Duets and Stitches on, promotional off unless the post needs the disclosure.
 2. Check the licence of every voice, song and effect on its own page and fill `audio_rights_checked`. Only then may `consent` for TikTok's music terms be true.
-3. Write the film's `sha256sum` as `final_sha` in the publishing note, because GitHub checks the gate without having the film. The Quality Controller reviews that exact film and package.
+3. Write the film's `sha256sum` as `final_sha` in the publishing note, because GitHub checks the gate without having the film. Run `python3 tools/film_check.py "<episode>"`, which decodes the real file to the end, and `tools/listen.py`. The Quality Controller reviews that exact film and package.
 4. Run `python3 tools/post_package.py "<episode>" --stamp`. Send Ernesto the film, every text, the networks, who can see it, the TikTok settings and TikTok's music sentence. The question says that yes means it is posted.
 5. After the yes: date in `video_approved`, the two fingerprints in the Publishing note, Ernesto's words in the feedback note.
 6. Run `python3 tools/post_package.py "<episode>"`. Anything other than a printed post means stop.
@@ -67,7 +69,7 @@ Once a day the Orchestrator:
 
 - **Pinned comment, caption file and cover on YouTube:** by hand. The captions are already burned into the film.
 - **Studio numbers** such as "stayed to watch": a screenshot, or vidIQ at 5 credits a lookup, with a yes.
-- **Listening:** Claude cannot hear the film.
+- **Listening:** Claude cannot hear the film itself. `tools/listen.py` has two free audio models do it, on a machine with 15 GB of memory. The older take with a known fault and a clip with its end cut off are played too, to prove the listener notices.
 
 ## Why not ten a day
 

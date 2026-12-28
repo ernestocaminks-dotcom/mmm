@@ -1,6 +1,6 @@
 """Checks the vault: links, board, canvas, and that no episode skipped a gate.
 usage: python3 tools/vault_check.py [vault folder]      exit code 1 when something is wrong"""
-import json, pathlib, re, sys
+import json, os, pathlib, re, sys
 import yaml
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
@@ -143,6 +143,9 @@ def check(vault):
                 errors += [f"{name}: is past the script lock but {f}" for f in gates.script_faults(p.parent)]
             if stage == 8:
                 errors += [f"{name}: waits for Ernesto but final: {f}" for f in gates.faults(p.parent, "final")]
+                film = frontmatter(part("Publishing")).get("final_file")
+                if not film or not pathlib.Path(str(film)).is_file():
+                    notes.append(f"VIDEO FILE NOT CHECKED HERE, {name}: only its recorded fingerprint was compared with the review")
         words = sum(spoken_words(r["Narration"]) for r in script)
         seconds = words / WORDS_PER_SECOND
         notes.append(f"{name}: {words} spoken words, about {seconds:.0f} s")
@@ -155,7 +158,7 @@ if __name__ == "__main__":
     vault = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else pathlib.Path(__file__).resolve().parent.parent / "vault"
     errors, notes, count = check(vault)
     for n in notes:
-        print("     ", n)
+        print("::warning::" + n if n.startswith("VIDEO FILE") and os.environ.get("GITHUB_ACTIONS") else f"      {n}")
     for e in errors:
         print("FIX  ", e)
     print(f"{count} files, {len(errors)} problems")
