@@ -36,3 +36,6 @@ The two private posting tests of 27 December are not listed: TikTok delivered, Y
 | 2026-12-26 23:08 | Nagata 2 | youtube | posted | https://www.youtube.com/shorts/qXAur5MXSVk | Ernesto |
 | 2026-12-27 00:33 | Nagata 2 | instagram | posted | https://www.instagram.com/reel/DhbpaHhImuJ/ | Ernesto |
 | 2026-12-27 00:38 | Nagata 2 | tiktok | posted | https://www.tiktok.com/@otto.did.what/video/7723776561316367629 | Ernesto |
+| 2026-12-28 02:40 | Nagata 3 | youtube | waiting |  | 1Social |
+| 2026-12-28 02:42 | Nagata 3 | tiktok | posted | https://www.tiktok.com/@otto.did.what/video/7724179297514065183 | 1Social |
+| 2026-12-28 02:42 | Nagata 3 | instagram | posted | https://www.instagram.com/reel/DhedAjRKCGJ/ | 1Social |
