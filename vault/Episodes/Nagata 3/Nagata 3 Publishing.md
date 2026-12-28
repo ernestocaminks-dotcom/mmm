@@ -9,7 +9,7 @@ tiktok: {privacyLevel: PUBLIC_TO_EVERYONE, allowComment: true, allowDuet: true, 
 audio_rights_checked: 2026-12-27
 approved_film: "c735dc537d47f20cff48f7fdfa0ee0f7e31978825a8fa4d75e463cc4b282b61e"
 approved_texts: "3306697709a1d851abe77b236f88fed995c7431927c7b613d4a79f357d8ef962"
-results: {"youtube": {"state": "waiting", "url": "", "post": "e4e91307-a6e8-470f-a75a-2851324d98d6", "delivery": "b8977dfc-5130-4475-9be9-d7bc0f13aad8", "note": "", "retry": "2026-12-28T09:34:30.907Z"}, "tiktok": {"state": "posted", "url": "https://www.tiktok.com/@otto.did.what/video/7724179297514065183", "post": "ff36be29-86a4-48c9-b134-7d6cc1fa33b7", "delivery": "2c902781-df53-48ff-8fea-65d81bf9fde8", "note": "", "retry": ""}, "instagram": {"state": "posted", "url": "https://www.instagram.com/reel/DhedAjRKCGJ/", "post": "de2375e5-5e2b-48a4-860d-7a2725f40a32", "delivery": "13c3d9c9-f785-45af-9855-a1c5c6e19358", "note": "", "retry": ""}}
+results: {"youtube": {"state": "posted", "url": "https://www.youtube.com/shorts/361hTfJJPo0", "post": "e4e91307-a6e8-470f-a75a-2851324d98d6", "delivery": "b8977dfc-5130-4475-9be9-d7bc0f13aad8", "note": "", "retry": ""}, "tiktok": {"state": "posted", "url": "https://www.tiktok.com/@otto.did.what/video/7724179297514065183", "post": "ff36be29-86a4-48c9-b134-7d6cc1fa33b7", "delivery": "2c902781-df53-48ff-8fea-65d81bf9fde8", "note": "", "retry": ""}, "instagram": {"state": "posted", "url": "https://www.instagram.com/reel/DhedAjRKCGJ/", "post": "de2375e5-5e2b-48a4-860d-7a2725f40a32", "delivery": "13c3d9c9-f785-45af-9855-a1c5c6e19358", "note": "", "retry": ""}}
 ---
 # Nagata 3 Publishing
 

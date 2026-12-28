@@ -7,7 +7,7 @@ sys.path.insert(0, str(HERE))
 import gates, guard, keep_research
 from film_check import film_faults
 from post_package import package
-from post_record import record, set_field
+from post_record import record, set_field, read
 from vault_check import check, frontmatter
 
 REAL = json.loads((HERE / "fixtures/receipt_waiting.json").read_text(encoding="utf8"))
@@ -118,6 +118,23 @@ class Posting(unittest.TestCase):
         self.approve()
         done, states = self.run_record(real)
         self.assertEqual((done, states), (False, {"tiktok": "posted"}))   # the other two networks are missing
+
+    def test_real_private_youtube_success_is_read_but_never_published(self):
+        real = json.loads((HERE / "fixtures/receipt_youtube_succeeded.json").read_text(encoding="utf8"))
+        wanted = {"youtube": {"network": "youtube", "text": real["broadcasts"][0]["segments"][0]["text"], "settings": {"privacyStatus": "private"}}}
+        self.assertEqual(read([real], wanted)["youtube"]["url"], "https://www.youtube.com/shorts/6ohBWNqMLY8")
+        self.assertEqual(read([real], wanted)["youtube"]["state"], "posted")
+        wanted["youtube"]["settings"] = {"privacyStatus": "public"}
+        self.assertEqual(read([real], wanted)["youtube"]["state"], "wrong settings")
+
+    def test_youtube_answer_without_privacy_means_public(self):
+        r = self.receipt("youtube")
+        r["broadcast"].pop("youtube")
+        self.assertEqual(self.run_record(r)[1]["youtube"], "posted")
+        self.set(youtube_privacy="unlisted")
+        self.approve()
+        self.set(results={})
+        self.assertEqual(self.run_record(r)[1]["youtube"], "wrong settings")
 
     def test_link_can_be_added_after_success_only(self):
         rest = [self.receipt("tiktok"), self.receipt("instagram")]

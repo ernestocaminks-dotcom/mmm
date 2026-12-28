@@ -48,6 +48,8 @@ def mismatch(broadcast, wanted):
     sent = broadcast.get(wanted["network"])
     if sent is None and wanted["network"] == "tiktok":
         return found   # 1Social does not repeat the TikTok settings in its answer; tools/guard.py checked them on the way out
+    if sent is None and wanted["network"] == "youtube":
+        sent = {"privacyStatus": "public"}   # seen 2026-12-28: 1Social names the privacy only when it is not its default, public
     sent = sent or {}
     if any(sent.get(k) != v for k, v in wanted["settings"].items()):
         found.append("settings")
