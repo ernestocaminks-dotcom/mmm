@@ -113,7 +113,12 @@ if __name__ == "__main__":
     if len(sys.argv) < 2:
         sys.exit(__doc__)
     stop, post, film_sha, texts_sha = package(EPISODES / sys.argv[1], with_gates=True)
+    if film_sha:
+        from film_check import film_faults   # opens the real file, every frame and every sound sample
+        stop += [f"the film: {f}" for f in film_faults(post["film"])]
     if "--stamp" in sys.argv:
+        if not film_sha or any(s.startswith("the film: ") for s in stop):
+            sys.exit("NO STAMP\n" + "\n".join(f"- {s}" for s in stop))
         print(f"approved_film: {film_sha}\napproved_texts: {texts_sha}")
     elif stop:
         sys.exit("DO NOT POST\n" + "\n".join(f"- {s}" for s in stop))

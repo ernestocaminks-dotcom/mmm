@@ -5,6 +5,7 @@ import copy, json, pathlib, subprocess, sys, tempfile, unittest
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import gates, guard, keep_research
+from film_check import film_faults
 from post_package import package
 from post_record import record, set_field
 from vault_check import check, frontmatter
@@ -217,6 +218,27 @@ class Posting(unittest.TestCase):
         self.assertIn("missing", self.stop())   # and still nothing can be posted
         self.set(final_sha="0" * 64)
         self.assertEqual(self.closed(), {"final"})
+
+    def test_vault_check_says_when_the_film_was_not_checked(self):
+        self.all_reviews()
+        self.note.write_text(self.note.read_text(encoding="utf8").replace("---\n", "---\ntype: episode\n", 1), encoding="utf8")
+        self.assertNotIn("VIDEO FILE NOT CHECKED", " ".join(check(self.dir.parent)[1]))
+        self.film.unlink()
+        self.assertIn("VIDEO FILE NOT CHECKED", " ".join(check(self.dir.parent)[1]))
+
+    def test_real_file_check_sees_a_damaged_black_or_silent_film(self):
+        def film(picture, sound="sine=f=300,volume=-1dB"):
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", picture, "-f", "lavfi", "-i", sound, "-t", "4",
+                            "-c:v", "libx264", "-preset", "ultrafast", "-c:a", "aac", str(self.film)], check=True)
+        film("testsrc2=s=1080x1920:r=30", "sine=f=300,volume=8dB")
+        self.assertEqual(film_faults(self.film), [])
+        data = self.film.read_bytes()
+        self.film.write_bytes(data[:len(data) // 3])
+        self.assertTrue(film_faults(self.film))
+        film("color=black:s=1080x1920:r=30", "sine=f=300,volume=8dB")
+        self.assertIn("black", " ".join(film_faults(self.film)))
+        film("testsrc2=s=1080x1920:r=30", "anullsrc")
+        self.assertIn("loudness", " ".join(film_faults(self.film)))
 
     def test_noted_film_must_be_the_real_film(self):
         self.all_reviews()

@@ -118,7 +118,7 @@ Divided by 1.609344. Mark them OUR CONVERSION on screen.
 - **Date:** Option's text says 16 March 2008, 6 am, but credits its April 2008 issue, normally on sale earlier. The Speedhunters feature says April. Say 2008.
 - **Years to the return:** company and News4Cars say 2013, five years on; Option's replay says six years. Say 2013.
 - **Speed:** Automachi prints 357.9 and Top Gear 222.4 mph. Use 358.22.
-- **GT-R speed:** 377.246 in two articles and 377 in the company history. In [one Motor Fan article](https://motor-fan.jp/weboption/article/86459/) Nagata says loosely 360 km/h in Italy. Found at the final gate, 2026-12-27. Keep 377.246: both numbers sit above the Supra and below 380.
+- **GT-R speed:** 377.246 in two articles and 377 in the company history. In [one Motor Fan article](https://motor-fan.jp/weboption/article/86459/) Nagata says loosely 360 km/h in Italy. Found at the final gate, 2026-12-27. Fast Car, Careta and the subtitles of Option's own film give 377.242. 377.246 is printed on a photo of the run that News4Cars posted in March 2013, and in Motor Fan and Car Prime. Both give 234.4 mph. Keep 377.246: the numbers sit above the Supra and below 380.
 - **Power:** 850 and 943 PS (Option), 930 bhp (Top Gear 2020), 943 bhp (Top Gear 2017), and 600 bhp in the early Speedhunters feature.
 - **First gold car:** his R33 (GT-R Magazine) or a customer's R32 before it (Motor Fan). Do not name a first.
 - **What gold means:** gold medals (Motor Fan, GT-R Magazine, Top Gear) and reserved for the best projects (DSPORT). These fit together.

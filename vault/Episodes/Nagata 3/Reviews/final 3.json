@@ -1,0 +1,138 @@
+{
+ "gate": "final",
+ "reviewer": "shorts-quality-controller",
+ "date": "2026-12-28",
+ "verdict": "PASS",
+ "fingerprint": "39be83a6032262cf90f8da806ef96af721908cf6f918590f1b215bf37433b926",
+ "lines": {
+  "1": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/",
+    "https://www.topgear.com/car-news/modified/meet-man-who-attempted-200mph-a-british-motorway",
+    "https://motor-fan.jp/article/35655/"
+   ],
+   "note": "358.22 km/h = 222.59 mph. Option describes him apologising to the whole staff many times for missing the goal."
+  },
+  "2": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.topgear.com/car-news/modified/meet-man-who-attempted-200mph-a-british-motorway",
+    "https://motor-fan.jp/article/157447/",
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/"
+   ],
+   "note": "Arrest 4 November 1998 on the A1; gold RB26 Supra, so a different car. Nardo, lane 3 is 12.648 km round. The page prints one lap of lane 3 as 12.648 km, confirmed again; the sign says ABOUT 12.6."
+  },
+  "3": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/",
+    "https://www.topgear.com/car-news/modified/meet-man-who-attempted-200mph-a-british-motorway",
+    "https://car-me.jp/articles/8355"
+   ],
+   "note": "1GZ-FE V12 from the Century, one HKS turbo per bank."
+  },
+  "4": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/"
+   ],
+   "note": "Large radiator moved to the rear, small one added in front because water temperature at high speed was a worry."
+  },
+  "5": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/"
+   ],
+   "note": "Overheating above 350 km/h = 217.48 mph."
+  },
+  "6": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/"
+   ],
+   "note": "His words: water rose to 107. He went back out. Runs 353.88, 356.87, 358.22, 355.11, 356.21, all above 350. Plan about 85."
+  },
+  "7": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/",
+    "https://www.topgear.com/car-news/modified/meet-man-who-attempted-200mph-a-british-motorway",
+    "https://www.speedhunters.com/?p=1454"
+   ],
+   "note": "380 km/h = 236.12 mph, the goal Option says he missed. Top Gear and Speedhunters print 400, so DISPUTED is right."
+  },
+  "8": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/"
+   ],
+   "note": "He feels the cause lies somewhere else than water temperature alone, and says he will challenge again."
+  },
+  "9": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://topsecret-jpn.com/about/",
+    "https://carview.yahoo.co.jp/news/detail/d966a7b164477d8a50eecad9376e37dcad71187a/"
+   ],
+   "note": "Company history: 2013, R35 GT-R, 377 km/h at Nardo. Option's article calls it Smokey Nagata's revenge match."
+  },
+  "10": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://motor-fan.jp/article/35655/",
+    "https://car-me.jp/articles/8355",
+    "https://topsecret-jpn.com/about/",
+    "https://news4cars.wordpress.com/2013/03/30/377-kmh-in-20-54-sec-top-secrets-gtr-r35-sets-speed-redord-in-nardo-italy/",
+    "https://www.fastcar.co.uk/cars/1100bhp-top-secret-nissan-gt-r/"
+   ],
+   "note": "377.246 km/h = 234.41 mph; above 222.59, below 236.12. Sources differ in the last digit: 377.246 in Motor Fan, Car Prime and lettering on a photograph posted in March 2013, beside the timed acceleration; 377.242 in Fast Car (2026), Careta (2023) and, by report, the subtitles of Option's film. The oldest dated evidence says 377.246, so the sign stands. Both give 234.4 mph."
+  },
+  "11": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.topgear.com/car-news/modified/meet-man-who-attempted-200mph-a-british-motorway",
+    "https://topsecret-jpn.com/about/",
+    "https://carbuzz.com/top-secret-revives-supra-body-kit-december-2026/",
+    "https://www.yahoo.com/lifestyle/slideshows/everything-jdm-fans-know-smokey-063500889.html"
+   ],
+   "note": "Published 20 August 2020: he wants 400 km/h [249 mph] in his R35 GT-R. Searched again in English and Japanese on 2026-12-28: no report of it being reached. CarBuzz of 25 December 2026 mentions only 222 mph at Nardo."
+  }
+ },
+ "faults": [],
+ "unresolved": [],
+ "checks": {
+  "picture": {
+   "verdict": "PASS",
+   "evidence": "film_check.py decoded the real file to the end, sha c735dc53, no faults. Signs read at 10 per second over the whole film, 18 more frames looked at, 12.0 s at full size: ABOUT 12.6 KM ROUND. Signs, stamps and numbers match the script. Same file as round 2, where every changed shot was checked frame by frame."
+  },
+  "captions": {
+   "verdict": "PASS",
+   "evidence": "All burned-in captions read at 10 per second for the full 58.4 s; the words follow the locked script. The .srt equals the script word for word, compared by program again today. None covers a face."
+  },
+  "audio": {
+   "verdict": "PASS",
+   "evidence": "film_check.py passes loudness and peak; -14.1 LUFS and -1.3 dBFS measured on this same file in round 2. One gap at 31.94 to 32.30 s, as scripted. No silence at the end."
+  },
+  "listening": {
+   "verdict": "PASS",
+   "evidence": "Two audio models heard the film without being told the words. Voxtral Mini 3B, 10.6 to 13.3 s: film 'This time he's on a test track in Italy.', control v1 'This time he's on test early.' It passed the control. Qwen3-Omni 30B, same clip: 'Italy' for both, so it missed the control there. On a shorter clip without the context (12.25 s) it heard 'In Italy.' in v2 and 'Back in early.' in v1. Ending: both 'So will he.', and both noticed the cut version ('So we'll'). 19 more clips over all line changes: Qwen wrote every line, except 'But' for 'So' at 30.96 s. In line 9 it hears engine and tyre noise overlap 'GT-R' and 'revenge match' but still writes the words. In the whole film it claimed a cut-off sentence after '217 miles an hour'; two closer clips and the level of the clean voice show only a pause of about 0.1 s. Voxtral drops or garbles words, so its misses do not count as faults. Not judged by a person: tone, taste, short holes in the voice."
+  },
+  "speech": {
+   "verdict": "PASS",
+   "evidence": "faster-whisper small.en and medium.en on the full mix of this same file: all words match. Repeated on short clips today: 'in Italy' in v2 against 'early' or nonsense in v1. 'So' in 'So what's he sorry for?' (30.96 s) is soft: medium.en hears 'But'. The meaning is the same."
+  },
+  "sources": {
+   "verdict": "PASS",
+   "evidence": "Option, Top Gear, Motor Fan twice, Car Prime, company history, carview, news4cars with its photographs and Speedhunters (stored copy) opened again on 2026-12-28. All 11 lines supported."
+  },
+  "audio_rights": {
+   "verdict": "PASS",
+   "evidence": "Engine page: Creative Commons Attribution license (reuse allowed). YouTube help links CC BY 4.0, whose page allows commercial use and adapting with credit. Kokoro model card: Apache-licensed weights. Credit, link and licence are in both texts. Music is our own program, on the producer's word."
+  },
+  "publishing_package": {
+   "verdict": "PASS",
+   "evidence": "All texts read again against the facts and each other; unchanged since round 2. Disputed target attributed in all three, AI voice and reconstruction stated, driver not claimed. Links to parts 1 and 2 and the engine video resolve. final_sha matches the file. Settings match Ernesto's TikTok defaults. Approval fields are empty."
+  }
+ }
+}

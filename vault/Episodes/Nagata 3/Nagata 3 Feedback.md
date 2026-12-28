@@ -221,3 +221,24 @@ They also caught, outside the script:
 Accepted: one frame near 36.97 s where the bonnet edge cuts the engine corner; no marked line or heat shimmer at 20.3 to 23.7 s.
 
 Not checked by anyone: how it sounds by ear.
+
+## Final gate, round 3, 2026-12-28, same film (version 2)
+
+**Verdict:** PASS, `Reviews/final 3.json`. Asked by Ernesto: an audio-capable reviewer listens, and all final checks again.
+
+| Clip | Qwen3-Omni 30B | Voxtral Mini 3B |
+|---|---|---|
+| "Italy", this film | "In Italy." | "in Italy." |
+| "Italy", first version, known fault | "Back in early." on a short clip, "Italy" on a longer one | "on test early." |
+| Ending | "So will he." | "So will he." |
+| Ending cut off on purpose | "So we'll" | "So we'll" |
+
+- Qwen wrote down all 11 lines correctly. Voxtral drops words, so only its "Italy" and ending count.
+- Qwen said the whole film has a cut after "217 miles an hour". Closer clips and the level show a normal pause of 0.1 s.
+- A third model (Qwen2.5-Omni 7B) missed the faults put in on purpose, so its answers do not count.
+- None of them hears a hole of a quarter of a second, tone or taste. Listen by ear at 12.5, 31, 38 to 43 s and the ending.
+- The sign at 11.1 to 12.9 s already reads ABOUT 12.6 KM ROUND. Option prints 12.648 km. Version 3 of the film words it differently and is not used.
+
+## Ernesto's approval, 2026-12-28
+
+Chose "Approve and post now" on the card for this exact video and package, at 02:39 UTC (21:39 on the 27th in New York).

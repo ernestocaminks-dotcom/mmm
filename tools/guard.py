@@ -16,7 +16,8 @@ CHANNELS = {"828cdfce-2279-447d-aa8f-2a7fdb9765b2": "youtube", "e3eb8fd3-d06a-49
 
 def download_sha(url):
     h = hashlib.sha256()
-    with urllib.request.urlopen(url, timeout=120) as r:
+    # 1Social's storage answers 403 to Python's default name, and a guard that cannot look stops the post
+    with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "shorts-guard/1.0"}), timeout=120) as r:
         while chunk := r.read(1 << 20):
             h.update(chunk)
     return h.hexdigest()

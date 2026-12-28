@@ -13,7 +13,7 @@ EPISODES = pathlib.Path(__file__).resolve().parent.parent / "vault" / "Episodes"
 REVIEWERS = {"facts": "shorts-researcher", "editor": "shorts-retention-editor", "final": "shorts-quality-controller"}
 SCRIPT_GATES = ("facts", "editor")
 SCORES = ("hook", "clarity", "escalation", "payoff", "next_one")
-FINAL_CHECKS = ("picture", "captions", "audio", "speech", "sources", "audio_rights", "publishing_package")
+FINAL_CHECKS = ("picture", "captions", "audio", "listening", "speech", "sources", "audio_rights", "publishing_package")
 MIN_SCORE = 8
 
 
