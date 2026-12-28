@@ -24,3 +24,18 @@ Public numbers from YouTube pages, read with `popular.py`. They change every day
 5. Even winners miss often, so make several different bets.
 
 **YouTube's money rules** ([source](https://support.google.com/youtube/answer/1311392?hl=en)): no template videos, no same situation with the same outcome over and over. A series is fine when every episode has its own story. Shorts money needs 1,000 subscribers and 10M valid Shorts views in 90 days ([source](https://support.google.com/youtube/answer/72851?hl=en)).
+
+## Car history Shorts (read 28 December 2026)
+
+Views read with `popular.py`. Search only shows a sample, and the upload dates were not read.
+
+| Story | Views | Reading |
+|---|---|---|
+| First Suzuki Jimny, "150 a year", in Japanese | [1.9M](https://www.youtube.com/shorts/K7oQqZlhY9o) | A boss proved right against his own company |
+| First Jimny, not designed by Suzuki, in Japanese | [319k](https://www.youtube.com/shorts/KgmhEAVY6SY) | Same car, other angle |
+| Honda, GM and the Impala | [724k](https://www.youtube.com/shorts/Dh81OLiGQrM), [354k](https://www.youtube.com/shorts/CFR-XWOrU18), [50k](https://www.youtube.com/shorts/ZGCBTeuTqkM), [28k](https://www.youtube.com/shorts/moytjT7OHIU) | Strong story, already crowded |
+| The man who invented drifting | [1.6M](https://www.youtube.com/shorts/gmTJj41Vsyo), [525k](https://www.youtube.com/shorts/mozRBOH04ew) | Strong story, already told |
+| Skyline passes the Porsche, 1964, in English | [1.3k](https://www.youtube.com/shorts/9roPxpQXb2g), [1.2k](https://www.youtube.com/shorts/f0NQPMdZO18), [1.2k](https://www.youtube.com/shorts/f6_3k0taBbU) | The usual angle is weak and told three times |
+| The same Porsche, repaired with a rival's help, in Japanese | [19k](https://www.youtube.com/shorts/EALRS5-hOqM) | The channel's recent median was 9.8k over 48 Shorts |
+
+- The wording "JDM legend true story" is weak: median 812 views over 25 Shorts, none over 1M.

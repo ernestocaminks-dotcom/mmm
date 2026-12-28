@@ -5,7 +5,7 @@ series: "Smokey Nagata"
 stage: "9 Published"
 owner: "Publisher"
 waiting_on: "Publisher"
-next_step: "Note results at 48 hours and 7 days"
+next_step: "Public views again at 7 days (2 January)"
 rejections: 10
 retention_pass: 2026-12-26
 accuracy_pass: 2026-12-26
@@ -14,14 +14,14 @@ quality_pass: 2026-12-26
 video_approved: 2026-12-26
 published: 2026-12-26
 video_url: "https://www.youtube.com/shorts/qXAur5MXSVk"
-views: 2116
-views_note: "Public YouTube views read 2026-12-27, less than 48 hours after posting"
+views: 2745
+views_note: "Public YouTube views read 2026-12-28 21:38 UTC, about 2 days after posting; the hour it was posted is not known"
 engaged_views:
 stayed_pct:
 avg_viewed_pct:
 subs_gained:
 legacy: false
-updated: 2026-12-27
+updated: 2026-12-28
 ---
 # Nagata 2: 310 km/h on the Display, 130 mph in Court
 
