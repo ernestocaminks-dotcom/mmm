@@ -23,7 +23,7 @@ OPEN=[("222 MPH",132,AM),("SORRY",84,WH),("358.22 KM/H = 222.6 MPH",42,WH),CONV,
 GAP=[("GT-R: 377.246 KM/H = 234.4 MPH",46,AM),("SUPRA: 222.6",46,WH),("2008 TARGET, PER OPTION: 236",46,RED),CONV]
 # name, from, to, y, rows, x (None = centred)
 CARDS=[("open",0,at("who"),190,OPEN,None),("name",7.75,at("arrest"),190,[("SMOKEY NAGATA",92,WH)],None),("eng",at("arrest"),at("track"),190,[("ENGLAND, 1998",96,WH)],None),
-("ring",at("track"),at("lift"),190,[("A DIFFERENT SUPRA",76,AM),("TEST TRACK",50,WH),("ONE LAP: ABOUT 12.6 KM",50,WH)],None),
+("ring",at("track"),at("lift"),190,[("A DIFFERENT SUPRA",76,AM),("TEST TRACK,",50,WH),("ABOUT 12.6 KM ROUND",50,WH)],None),
 ("v12a",at("lift",.1),15.62,150,[("TOYOTA CENTURY V12",72,WH)],None),("v12b",15.62,at("radrear"),150,[("TOYOTA CENTURY V12",72,WH),("+ 2 TURBOS",96,AM)],None),
 ("rad1",at("radrear",.1),at("radfront"),190,[("RADIATOR 1",100,WH)],None),("rad2",at("radfront"),at("streak"),190,[("RADIATOR 2",100,AM)],None),
 ("hot",at("streak"),at("needle"),190,[("OVERHEATS",112,RED),("ABOVE 350 KM/H",84,WH),("350 KM/H = 217.5 MPH",46,SF),CONV],None),
