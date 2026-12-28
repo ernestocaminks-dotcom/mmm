@@ -62,6 +62,8 @@ Once a day the Orchestrator:
 
 **Found in the test of 27 December 2026:**
 - The private YouTube post was held back because 1Social's shared daily upload allowance was used up. It retries by itself after midnight Pacific time, so a YouTube post can land hours after the yes.
+- It went out by itself on 28 December at 08:56 UTC, about 14 hours late, private, once, with its link and the exact text. Checked: YouTube refuses the page to strangers.
+- 1Social's answer names YouTube's privacy only when it is not public. Open the link from outside the account to confirm that a public post is public.
 - TikTok reported success for a private post but returned no link and did not repeat the settings.
 - Instagram has no private option, so its first real post is its first full test.
 
