@@ -238,3 +238,7 @@ Not checked by anyone: how it sounds by ear.
 - A third model (Qwen2.5-Omni 7B) missed the faults put in on purpose, so its answers do not count.
 - None of them hears a hole of a quarter of a second, tone or taste. Listen by ear at 12.5, 31, 38 to 43 s and the ending.
 - The sign at 11.1 to 12.9 s already reads ABOUT 12.6 KM ROUND. Option prints 12.648 km. Version 3 of the film words it differently and is not used.
+
+## Ernesto's approval, 2026-12-28
+
+Chose "Approve and post now" on the card for this exact video and package, at 02:39 UTC (21:39 on the 27th in New York).
