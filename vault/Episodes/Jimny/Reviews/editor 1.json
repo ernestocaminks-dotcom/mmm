@@ -1,0 +1,119 @@
+{
+ "gate": "editor",
+ "reviewer": "shorts-retention-editor",
+ "date": "2026-12-29",
+ "verdict": "SEND BACK",
+ "fingerprint": "e19c4d18a5fa6f946ba5cd2826687ac9f1177d5d887baa4500b5be551eec6d84",
+ "lines": {
+  "1": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://driver-web.jp/articles/detail/27867"
+   ],
+   "note": "Interview p3: Ono dropped the sedan he drove into a ditch-like place, told him to look, and the 360 cc car pulled it out with one rope. The interviewer calls it a demonstration. One account; the voice credits it. Fault is clarity."
+  },
+  "2": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.mikipress.com/m-base-archive/2020/05/94-1.html",
+    "https://www.jahfa.jp/wp/wp-content/uploads/2020/12/2020-suzuki.pdf",
+    "https://jikayosha.jp/2026/02/09/294234"
+   ],
+   "note": "Ono, Hope, the ON and poor sales are all on the pages."
+  },
+  "3": {
+   "verdict": "NEEDS WORDING",
+   "opened": [
+    "https://driver-web.jp/articles/detail/27867",
+    "https://president.jp/articles/-/102878"
+   ],
+   "note": "Loss and Tokyo posting supported. Interview p1 says he need not work (shigoto shinakute ii kara), so sit still in Tokyo. 'Don't work' turns that release into a ban."
+  },
+  "4": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://driver-web.jp/articles/detail/27867"
+   ],
+   "note": "Interview p1, his account."
+  },
+  "5": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://driver-web.jp/articles/detail/27867"
+   ],
+   "note": "Interview p1: he took the eighth-station claim for untrue, then stayed at a hot spring at the foot because he dislikes cold. The line rightly gives no cause."
+  },
+  "6": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://driver-web.jp/articles/detail/27867"
+   ],
+   "note": "Interview p1: seen later on 8 mm film, moving like a cicada up a trunk. The next sentence there, that this taught him what four-wheel drive meant, is not used."
+  },
+  "7": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://driver-web.jp/articles/detail/27867",
+    "https://www.smmfound.suzuki/founder/"
+   ],
+   "note": "Interview p2: 150 a year from his own people, with the designers called in; 300 a month from him. Purchase also in the foundation chronology. The biography excerpt has 300 a year and 500 a month; the description says forecasts differ."
+  },
+  "8": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://driver-web.jp/articles/detail/27867"
+   ],
+   "note": "Interview p3: asked for the main ground for thinking it would sell, he answers with the ditch. He also gives the market reason, which the line leaves out."
+  },
+  "9": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.smmfound.suzuki/founder/",
+    "https://president.jp/articles/-/102878",
+    "https://www.mikipress.com/m-base-archive/2020/05/94-1.html"
+   ],
+   "note": "April 1970; 4,926 sold in Japan in 1970 (excerpt p4); reworked with Suzuki parts."
+  },
+  "10": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://driver-web.jp/articles/detail/27867",
+    "https://www.suzuki.co.jp/release/a/2025/0130/pdf/press_information.pdf"
+   ],
+   "note": "Interview p4: about double. Suzuki PDF: 3.5 million reached in October 2024, and 'over 3.5 million' on the next page. The sign's wording is looser than the voice; see faults."
+  },
+  "11": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.mikipress.com/m-base-archive/2020/05/94-1.html",
+    "https://www.jahfa.jp/wp/wp-content/uploads/2020/12/2020-suzuki.pdf"
+   ],
+   "note": "Both say Mitsubishi was approached first and did not take it. The texts are nearly the same, so close to one source. Fault is the ending."
+  }
+ },
+ "faults": [
+  "Line 11, ending, about 0:52 to 0:57: 'So who else said no to a winner?' and shot 32 (a sheet sliding off a car) promise an episode nobody has chosen. It also reads as a rhetorical question, so it gives no clear reason to comment. Rewrite: \"Histories say Hope tried Mitsubishi first. Mitsubishi passed. Which other hit got turned down? Name one, and we'll check it.\" Last sign: WHICH HIT GOT TURNED DOWN? Replace the covered cars in shot 32 with the little car at the closed gate and the rope running to the first frame. The promise is only to check, which the pinned comment already makes.",
+  "Line 1, hook, 0:00 to 0:06: 'a Suzuki boss says' cuts the stunt in half, just before the payoff word 'so'. On first hearing it is unclear who drops, who says and who is 'this man'. Rewrite: \"This man drops his own car into a ditch so this tiny thing can drag it out. That's how a Suzuki boss tells it.\" The credit follows at once, and HIS WORDS stays on screen from the first frame.",
+  "Line 3, accuracy, about 0:12 to 0:17: The source says he did not have to work, not that he must not. 'The boss' told to sit still is also confusing: he sounds like the top man. Rewrite: \"The boss, Osamu Suzuki, is back from America with a loss. He says he was told: no need to work, just sit still.\" Keep MANAGING DIRECTOR on the sign.",
+  "Lines 7 and 9, about 0:29 to 0:45: 150 a year and 300 a month arrive in one sentence, and the change of unit slips past. Then 'nearly five thousand' comes without the number it beats. 'He got Suzuki to buy' is also unclear, because he is called Suzuki too. Rewrite: Line 7: \"He talked his company into buying the design. His engineers, he says, expected about 150 sales a year. Him? 300 a month.\" Line 9: \"Reworked, it goes on sale in 1970 as the Suzuki Jimny. That year, Japan buys not 150, but nearly five thousand.\" Change the sign BOUGHT to SUZUKI BUYS THE DESIGN, and show 150 on the stack as it falls in shot 27.",
+  "Line 8, payoff, about 0:37: 'That ditch' brings back the picture but not the reason: why would one ditch mean sales? The answer is on interview page 3 and is missing from F31. Rewrite: After the Researcher adds it to F31: \"Why? Mainly, he says, that ditch. Back then, snow country had plenty of cars stuck like that.\"",
+  "Lines 3 to 8, 'he says' six times: It becomes a tic: lines 4 and 5 open the same way, and line 6 stops for it before the film. The credit must stay, but it can move and change form. Rewrite: Line 4: \"He thought every car was four-wheel drive, he says. They all had four wheels.\" Line 5: keep. Line 6: \"Then he saw it on film. To him, it crept up like a cicada on a tree.\" HIS WORDS stays on through lines 3 to 8.",
+  "Lines 9 to 11, about 0:40 to 0:57, sag: Four endings in a row: launch and sales, loss repaid, 3.5 million, Mitsubishi. The 3.5 million breaks the line that closes the story of the man told to sit still. Rewrite: Line 10: \"He says it paid back that American loss about twice over.\" Leave 3.5 million to the sign in shot 30.",
+  "Line 2, about 0:06 to 0:10, the risky zone: Three short sentences of names and background straight after the hook. Rewrite: \"Sadayoshi Ono's company, Hope, built this little four-wheel drive. It's selling badly.\"",
+  "Line 10 sign and description: Suzuki says 3.5 million was REACHED in October 2024. 'More than' tied to that month is stronger than the page. Rewrite: Sign: 3.5 MILLION REACHED, OCTOBER 2024. Description: \"3.5 million Jimnys reached in October 2024, all generations, Suzuki (Japanese)\".",
+  "Title, caption and pinned comment: The title is true but flat and drops the ditch, the one thing the viewer sees. The caption opens on a name a newcomer does not know. The pinned comment buries its question under amusement rides and asks for a source, which is homework. Rewrite: Title: \"The Ditch Behind the First Suzuki Jimny\". Caption opening: \"A man drops his own car into a ditch so a tiny 4x4 can pull it out. That's how Osamu Suzuki of Suzuki told it.\" Keep the rest from \"That 4x4 was selling badly.\" Pinned: \"Which other hit car did one company turn down first? Name one and we'll check it. One thing that didn't fit: Hope, the small company behind the original, also made amusement rides, and stayed in that business after it left car making. Source: Osamu Suzuki's biography, excerpt in President Online.\""
+ ],
+ "unresolved": [],
+ "scores": {
+  "hook": 7,
+  "clarity": 6,
+  "escalation": 7,
+  "payoff": 7,
+  "next_one": 5
+ },
+ "notes": {
+  "basis": "Scores and swipe points are my judgement as an editor, not measured results.",
+  "length": "With every rewrite the script is about 203 words, near 58 seconds, the owner's upper limit. Nearer 50: cut line 10 (11 words), shorten line 5 to \"He says he doubted it could climb high up Mount Fuji, and sat out the climb in a hot spring.\" (2 words) and drop \"Back then,\" from line 8 (2 words). That leaves about 188 words, near 54 seconds. I would not go lower: the next cuts are attribution, the Fuji film or the reason for the bet.",
+  "reading_limits": "gazoo.com, the JAHFA passage and the Fuji trail page were read through the page reader. japan-forward.com was blocked. I read the research note only after judging the lines."
+ }
+}
