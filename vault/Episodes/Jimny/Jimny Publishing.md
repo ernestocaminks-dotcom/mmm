@@ -5,18 +5,24 @@ final_file:
 final_sha:
 networks: [youtube, tiktok, instagram]
 youtube_privacy: public
-tiktok: {privacyLevel: PUBLIC_TO_EVERYONE, allowComment: true, allowDuet: true, allowStitch: true, brandOrganic: false, brandedContent: false, consent: false}
-audio_rights_checked:
+tiktok: {privacyLevel: PUBLIC_TO_EVERYONE, allowComment: true, allowDuet: true, allowStitch: true, brandOrganic: false, brandedContent: false, consent: true}
+audio_rights_checked: 2026-12-29
 approved_film:
 approved_texts:
 results: {}
 ---
 # Jimny Publishing
 
+The YouTube upload is not made for kids.
+`consent` means the music sentence is part of the package Ernesto approves. It counts only with that yes.
+
 ## Audio rights
 
 | Sound | Source | Licence | Allows this use, checked on the page |
 |---|---|---|---|
+| Narrator, "am_puck" | [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M), run on our machine | Apache 2.0 | Yes, model card read 2026-12-29 |
+| Both car engines | [two-stroke Trabant engine 01.wav](https://freesound.org/people/blukotek/sounds/412819/), blukotek, adapted | Creative Commons 0 | Yes, licence read on the page 2026-12-29. No credit required, given anyway |
+| Music and all other effects | Our own program, no samples | Ours | Yes |
 
 ## Texts
 
@@ -36,6 +42,8 @@ Hope, the ON and the offer to Mitsubishi, M-BASE (Japanese): https://www.mikipre
 3.5 million Jimnys reached in October 2024, all generations, Suzuki (Japanese): https://www.suzuki.co.jp/release/a/2025/0130/pdf/press_information.pdf
 
 Scenes are animated reconstructions, not archive footage. The characters are our own designs, not likenesses. The colour of Hope's car is our choice: we found no record of it. The narrator is an AI voice.
+
+Engine sound: "two-stroke Trabant engine 01.wav" by blukotek on Freesound (CC0). It is a Trabant, not a recording of Hope's car or the Jimny.
 
 #Suzuki #Jimny #JDM #4x4 #CarHistory
 

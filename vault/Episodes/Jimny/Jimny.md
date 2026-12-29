@@ -4,8 +4,8 @@ title: "The Ditch Story Behind the First Suzuki Jimny"
 series:
 stage: "6 Production"
 owner: "Producer"
-waiting_on: "Producer"
-next_step: "Shots, stills, render, voice and mix"
+waiting_on: Producer
+next_step: "Finish the full-size render, then the full video and audio check"
 rejections: 2
 retention_pass: 2026-12-29
 accuracy_pass: 2026-12-29

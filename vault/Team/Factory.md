@@ -35,14 +35,18 @@ Each review is a file in the episode's `Reviews` folder with a fingerprint of wh
 
 **Rests on the agents doing their job:** opening the page they list, judging whether a line is true and a story is good, looking at the frames, and running these programs where the guard is not loaded. Two audio models listen to the film (`tools/listen.py`); they catch a wrong or cut-off word, not taste and not a hole of a quarter of a second, so a person's ears are still better. Nothing blocks a post made by hand.
 
+## No stops between stages
+
+Every Short runs from topic to finished film and posting package without a pause: research, script, fact check, story review, picture, voice, sound, edit and full quality check. Ordinary faults are fixed inside the team. Every gate still has to open, and nothing is posted without Ernesto's yes. The daily run is a safety net that restarts work that stopped, not the pace of the work. Set by Ernesto on 2026-12-28.
+
 ## The daily run
 
 Once a day the Orchestrator:
 
 1. Reads Ernesto's new messages and runs `python3 tools/vault_check.py`.
 2. Records public views of every video that reached 48 hours or 7 days, free. Missing Studio numbers stay empty.
-3. Moves the current episode one step forward, or finishes the step that is stuck.
-4. Starts a new topic only when no episode is in stages 1 to 7 and no approval is waiting.
+3. Takes the current episode as far as it goes: every remaining stage, one after another, until the finished film and package are in front of Ernesto. It never stops between stages to ask or report.
+4. Starts a new topic only when no episode is in stages 1 to 7 and no approval is waiting, and takes that one straight through too.
 5. Writes to Ernesto only when something needs a yes, was posted, or is broken. Otherwise it stays silent.
 
 **Limits:** one episode in production at a time, no credits, and never a post without the approval below. If the same step fails on two runs in a row, it stops and says so.

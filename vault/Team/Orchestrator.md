@@ -25,7 +25,7 @@ The main Claude in a project thread runs this. It assigns work, moves files betw
 | 8 Video approval | Ernesto | The video, texts, networks and settings, in chat | Ernesto says yes in chat, then it is posted by [[Factory#Posting]] |
 | 9 Published | shorts-publisher | Posted video | Results are noted after 48 hours and 7 days |
 
-The daily run and the posting steps are in [[Factory]].
+Go from each stage to the next without stopping, up to stage 8. The daily run and the posting steps are in [[Factory]].
 
 ## Sending work back
 
