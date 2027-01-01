@@ -151,3 +151,7 @@ I reached this verdict before opening the facts review's round 3.
 - **Remarks left:** the sedan is muddy before it lands; a pillar fills the screen for a third of a second at 41 s; the engineer's hand looks large for three frames.
 - **Needs a person's ears:** tone, the name Sadayoshi, and the hard loop at the end.
 - **Time lost:** work stood still from 29 December to 1 January because of the weekly Claude usage limit.
+
+## Ernesto, 2027-01-01
+
+Chose "Hold it" on the finished film and package. Nothing was posted. No reason given. It needs a new yes before it goes out.

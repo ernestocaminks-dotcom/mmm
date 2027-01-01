@@ -5,7 +5,7 @@ series:
 stage: "8 Video approval"
 owner: "Ernesto"
 waiting_on: Ernesto
-next_step: "Yes or no to the finished film and its posting package"
+next_step: "On hold since 2027-01-01 by Ernesto: post only after a new yes"
 rejections: 4
 retention_pass: 2026-12-29
 accuracy_pass: 2026-12-29
