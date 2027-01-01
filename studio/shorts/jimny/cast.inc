@@ -10,7 +10,7 @@ static void suzukiSuit(Canvas& c, const Body& b, double yaw) { suit(c, b, yaw, "
 /** Under the eyes only a soft line on each cheek: a slim face. */
 static void slim(Canvas& c, double yaw, double pitch) { for (int s : {-1, 1}) { vec3 p = onHead(s * 38, 44, yaw, pitch); if (p.z > 12) line(c, {{p.x, p.y - 11}, {p.x - s * 5, p.y}, {p.x - s * 3, p.y + 12}}, rgba(Rgba("#a8683f"), 0.55), 3); } }
 /** Bath: bare shoulders, a folded towel on the head. */
-static void bare(Canvas& c, const Body& b, double yaw) { const double x = front(yaw); for (int s : {-1, 1}) line(c, {{x + s * 8, 16}, {x + s * 28, 10}}, rgba(Rgba("#a8683f"), 0.7), 3); }
+static void bare(Canvas& c, const Body& b, double yaw) { const double x = front(yaw); c.fillStyle(Rgba("#f3c49a")); c.fillRect(-300, -80, 600, 700); for (int s : {-1, 1}) line(c, {{x + s * 8, 16}, {x + s * 28, 10}}, rgba(Rgba("#a8683f"), 0.7), 3); }
 static void towel(Canvas& c, double yaw, double pitch) {
   slim(c, yaw, pitch); const Rgba ink(INK); const double x = clamp(yaw, -1.2, 1.2) * 12, y = -112 + pitch * 20;
   for (int i = 1; i >= 0; i--) piece(c, [&] { c.beginPath(); c.roundRect(x - 52 + i * 3, y - 10 + i * 17, 104 - i * 6, 21, 9); }, Rgba(i ? "#dfe6f0" : "#fbfaf4"), ink, 4, 6); line(c, {{x - 44, y - 2}, {x + 44, y - 2}}, Rgba("#5b8fd0"), 5, false);
@@ -49,7 +49,7 @@ static void workCap(Canvas& c, double yaw, double pitch) {
 }
 //---ROWS---
     auto suzuki = [&](const char* name) { Cast c; c.name = name; c.body = {.wt = 50, .wm = 55, .wb = 57, .h = 196, .col = "#232a3e"}; c.hair = combedBack(); c.legs = 250; c.h = 1.0; c.outfit = suzukiSuit; c.extra = slim; c.skin = "#f3c49a"; c.nose = "#dc8f64"; c.noseW = 10; c.noseH = 13; c.ears = true; c.eyeX = 29; c.browY = -5; c.brow = "#1b1720"; c.cut = {{{-3.4, 0}, {1.2, 90}, {0.8, 45}, {0.6, 12}, {0.4, -8}}}; return c; };
-    add(suzuki("suzuki")); { Cast c = suzuki("suzuki_bath"); c.body.col = "#e9b88e"; c.outfit = bare; c.extra = towel; add(c); }
+    add(suzuki("suzuki")); { Cast c = suzuki("suzuki_bath"); c.body.col = "#f3c49a"; c.body.wt = 62; c.body.wm = 66; c.body.wb = 66; c.outfit = bare; c.extra = towel; add(c); }
     { Cast c; c.name = "ono"; c.body = {.wt = 58, .wm = 68, .wb = 72, .h = 184, .cr = .66, .ch = .16, .col = "#a9723c"}; c.legs = 218; c.outfit = onoCoat; c.extra = onoHead; c.skin = "#e8b088"; c.ears = true; add(c); }
     { Cast c; c.name = "customer"; c.body = {.wt = 54, .wm = 62, .wb = 65, .h = 184, .col = "#4a7f66"}; c.hair = parted("#5a3c2a", "#2e1c12", "#93694a", 2); c.legs = 232; c.outfit = customerFront; c.skin = "#f1bd92"; c.nose = "#dd9068"; c.noseW = 16; c.noseH = 11; c.ears = true; c.eyeX = 31; add(c); Cast d = c; d.name = "customer_back"; d.hair.on = false; d.nose = ""; d.outfit = customerBack; d.extra = customerHead; add(d); }
     { Cast c; c.name = "engineer"; c.body = {.wt = 58, .wm = 70, .wb = 74, .h = 194, .col = "#e9e3cf"}; c.hair = parted("#8a8790", "#55525e", "#c4c2cc", 14); c.legs = 224; c.outfit = engineerCoat; c.glasses.on = true; c.eyeX = 33; c.skin = "#efb98f"; c.nose = "#d98a62"; c.noseW = 18; c.noseH = 13; c.ears = true; add(c); }

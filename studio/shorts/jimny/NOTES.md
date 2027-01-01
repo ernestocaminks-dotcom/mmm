@@ -14,3 +14,4 @@ render.sh = all shots in parallel (--half for drafts); make.py [sound|cards|half
 - Round 2 done: 30 half-size shots, out/preview.mp4 (copy /tmp/jimny_sheets/preview.mp4) looked at as contact sheets. Mix -14.2 LUFS, -1.5 dBTP. Production.md in the vault. voice/takes2.py = third pass (It's, A month, Reworked).
 - Full film: apply_cast.py must have run on the engine (/tmp/eng2 has it). ./render.sh ; python3 make.py ; python3 hear.py
 - Round 3: ditch opening and gate restaged (part_ditch.inc, part_end.inc only); sheet fix3.jpg
+- Round 4: pat (part_home.inc) with Ono himself instead of the giant hand; spring (part_fuji.inc, suzuki_bath in cast.inc) lower, matt skin, foam ring. Both rendered full size, film rebuilt; sheet fix4.jpg. Old files: /tmp/jimny_old/r4

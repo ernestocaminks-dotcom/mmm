@@ -6,7 +6,7 @@ stage: "6 Production"
 owner: "Producer"
 waiting_on: Producer
 next_step: "Finish the full-size render, then the full video and audio check"
-rejections: 2
+rejections: 3
 retention_pass: 2026-12-29
 accuracy_pass: 2026-12-29
 script_locked: 2026-12-29

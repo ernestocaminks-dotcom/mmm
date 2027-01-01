@@ -1,8 +1,8 @@
 ---
 type: publishing
 episode: "[[Jimny]]"
-final_file:
-final_sha:
+final_file: /mnt/project-files/shorts/jimny/jimny_v2.mp4
+final_sha: 5e9a49c33cf78724b0fc990ec728e1f8d4f5a014127c34b484854569957b20a0
 networks: [youtube, tiktok, instagram]
 youtube_privacy: public
 tiktok: {privacyLevel: PUBLIC_TO_EVERYONE, allowComment: true, allowDuet: true, allowStitch: true, brandOrganic: false, brandedContent: false, consent: true}
@@ -39,7 +39,6 @@ Osamu Suzuki's interview, Driver Web (Japanese): https://driver-web.jp/articles/
 The purchase and the dates, Suzuki foundation chronology (Japanese): https://www.smmfound.suzuki/founder/
 Hope, the ON and the offer to Mitsubishi, M-BASE (Japanese): https://www.mikipress.com/m-base-archive/2020/05/94-1.html
 4,926 sold in Japan in 1970, biography excerpt, President Online (Japanese): https://president.jp/articles/-/102878
-3.5 million Jimnys reached in October 2024, all generations, Suzuki (Japanese): https://www.suzuki.co.jp/release/a/2025/0130/pdf/press_information.pdf
 
 Scenes are animated reconstructions, not archive footage. The characters are our own designs, not likenesses. The colour of Hope's car is our choice: we found no record of it. The narrator is an AI voice.
 

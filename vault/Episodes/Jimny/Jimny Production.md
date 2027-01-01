@@ -30,7 +30,7 @@ The prompt is what the scene file draws. Start and length come from `jimny_timin
 | 3 | rope | 1.87, 0.70 | Same move, close along the rope as it snaps tight | ONE ROPE | same | rope twang |
 | 4 | dig | 2.57, 0.93 | Same move, low at the back wheel: it spins, dirt flies | same | same | two-stroke strains |
 | 5 | lurch | 3.50, 1.77 | Same move pulls back: the sedan comes up on the road behind the small car | same | same | mud, engine eases |
-| 6 | pat | 5.27, 3.10 | Quarter circle round the small car; a hand pats it, the canvas roof drops on. No doors, two seats | SADAYOSHI ONO, HOPE MOTOR, then 360 CC, 4 WHEELS DRIVEN | REENACTMENT | hand on tin, canvas |
+| 6 | pat | 5.27, 3.10 | Ono from behind, bigger than the bonnet, stands at the nose and pats it twice, then steps out of frame; quarter circle round the small car, the canvas roof drops on. No doors, two seats | SADAYOSHI ONO, HOPE MOTOR, then 360 CC, 4 WHEELS DRIVEN | REENACTMENT | hand on tin, canvas |
 | 7 | badly | 8.37, 1.37 | Locked. A customer looks at a blank tag, turns and leaves; the car stays | same | same | steps going away |
 | 8 | boss | 9.73, 1.50 | Suzuki drops a suitcase on a desk, push to his face | OSAMU SUZUKI, MANAGING DIRECTOR | none | suitcase thud |
 | 9 | loss | 11.23, 1.57 | The case is open, a red line falls out of it to the floor | AMERICA: LOSS | none | falling note |
@@ -39,7 +39,7 @@ The prompt is what the scene file draws. Start and length come from `jimny_timin
 | 12 | two | 17.53, 1.17 | Only the two back wheels glow, his finger stops | DRIVEN: 2 | HIS WORDS | flat clunk |
 | 13 | toy | 18.70, 2.33 | A hand sets a toy of the car on a paper Fuji, below the top; he shakes his head | 8TH STATION, ABOVE 3,000 M | HIS WORDS, REENACTMENT | paper tap, low string |
 | 14 | tail | 21.03, 1.23 | The car drives off towards the mountain, driver dark from behind. No snow on Fuji | same | same | engine fades |
-| 15 | spring | 22.27, 1.97 | He sinks into a hot spring to his chin, the mountain behind him | none | same | water |
+| 15 | spring | 22.27, 1.97 | He sits chest-deep in a hot spring, a ring of foam round him, and sinks to his chin, the mountain behind him | none | same | water |
 | 16 | lamp | 24.23, 1.20 | A projector lamp fires in a dark room and lights his face | 8 MM FILM, FOOTAGE NOT FOUND | same | projector |
 | 17 | crawl | 25.43, 1.20 | On film: the car creeps up a steep bare slope | same | same | slow two-stroke |
 | 18 | cicada | 26.63, 1.23 | Match cut: a cicada takes the same slow steps up a trunk | same | same | one cicada call |
