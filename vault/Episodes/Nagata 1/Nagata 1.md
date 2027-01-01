@@ -5,7 +5,7 @@ series: "Smokey Nagata"
 stage: "9 Published"
 owner: "Publisher"
 waiting_on: "Publisher"
-next_step: "Public views again at 7 days (1 January)"
+next_step: "None: 7-day views noted"
 rejections: 0
 retention_pass:
 accuracy_pass:
@@ -14,8 +14,8 @@ quality_pass:
 video_approved: 2026-12-25
 published: 2026-12-25
 video_url: "https://www.youtube.com/shorts/dKdeLeOPMBU"
-views: 85
-views_note: "Public YouTube views read 2026-12-27 23:05 UTC, about 49 hours after posting"
+views: 110
+views_note: "Public YouTube views read 2027-01-01 13:15 UTC, 7 days after posting; 85 at 49 hours"
 engaged_views: 38
 stayed_pct: 52.8
 avg_viewed_pct: 35

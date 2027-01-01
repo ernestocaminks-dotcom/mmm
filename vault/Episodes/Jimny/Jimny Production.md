@@ -14,7 +14,7 @@ Work folder: `studio/shorts/jimny` in the repository. The finished film is in th
 |---|---|
 | Scene | `jimny.cpp`, `part_*.inc`, `jimny_cars.h`, `jimny_sets.h`, `cast.inc` |
 | Shot lengths | `jimny.cpp`, copied by `timing.py` into `jimny_timing.txt` |
-| Voice | `voice/mk.py`, `voice/takes.py`, `voice/takes2.py`; takes in `out/voice/` |
+| Voice | `voice/mk.py`, `voice/takes.py`, `voice/takes2.py`, `voice/takes3.py` (a clearer "The" in "The boss"); takes in `out/voice/` |
 | Render | `render.sh` (`--half` for a draft), pictures in `out/jimny/shots/` |
 | Cut, signs, captions, sound | `make.py`; film `out/jimny.mp4`, subtitles `out/jimny.srt`, draft `out/preview.mp4` |
 | Speech check | `hear.py` |
@@ -34,20 +34,20 @@ The prompt is what the scene file draws. Start and length come from `jimny_timin
 | 7 | badly | 8.37, 1.37 | Locked. A customer looks at a blank tag, turns and leaves; the car stays | same | same | steps going away |
 | 8 | boss | 9.73, 1.50 | Suzuki drops a suitcase on a desk, push to his face | OSAMU SUZUKI, MANAGING DIRECTOR | none | suitcase thud |
 | 9 | loss | 11.23, 1.57 | The case is open, a red line falls out of it to the floor | AMERICA: LOSS | none | falling note |
-| 10 | still | 12.80, 2.47 | High view. An arm sweeps telephone and papers off, he sits at a bare desk | TOKYO | HIS WORDS, REENACTMENT, OUR TRANSLATION | paper, clock |
+| 10 | still | 12.80, 2.47 | High view. One arm shoves the telephone off, draws back, shoves the papers off and goes, its hand in view all the time; he sits at a bare desk | TOKYO | HIS WORDS, REENACTMENT, OUR TRANSLATION | paper, clock |
 | 11 | count | 15.27, 2.27 | He counts the wheels of a parked sedan; 1, 2, 3, 4 light up on them | numbers in the picture | HIS WORDS | four ticks |
 | 12 | two | 17.53, 1.17 | Only the two back wheels glow, his finger stops | DRIVEN: 2 | HIS WORDS | flat clunk |
-| 13 | toy | 18.70, 2.33 | A hand sets a toy of the car on a paper Fuji, below the top; he shakes his head | 8TH STATION, ABOVE 3,000 M | HIS WORDS, REENACTMENT | paper tap, low string |
-| 14 | tail | 21.03, 1.23 | The car drives off towards the mountain, driver dark from behind. No snow on Fuji | same | same | engine fades |
+| 13 | toy | 18.70, 2.33 | A hand from the left, clear of his face, sets a toy of the car on a paper Fuji, below the top; he shakes his head | 8TH STATION, ABOVE 3,000 M | HIS WORDS, REENACTMENT | paper tap, low string |
+| 14 | tail | 21.03, 1.23 | The car drives off towards the mountain, driver dark from behind, a little dust beside the wheels. No snow on Fuji | same | same | engine fades |
 | 15 | spring | 22.27, 1.97 | He sits chest-deep in a hot spring, a ring of foam round him, and sinks to his chin, the mountain behind him | none | same | water |
 | 16 | lamp | 24.23, 1.20 | A projector lamp fires in a dark room and lights his face | 8 MM FILM, FOOTAGE NOT FOUND | same | projector |
 | 17 | crawl | 25.43, 1.20 | On film: the car creeps up a steep bare slope | same | same | slow two-stroke |
 | 18 | cicada | 26.63, 1.23 | Match cut: a cicada takes the same slow steps up a trunk | same | same | one cicada call |
 | 19 | buy | 27.87, 1.77 | Two-shot: Ono from behind hands rolled drawings over the table, Suzuki takes them to his chest | SUZUKI BUYS THE DESIGN | same | paper slide |
-| 20 | one | 29.63, 3.87 | An engineer sets down three toy cars (one toy is 50 cars), nods, squares the stack | ENGINEERS: 150 A YEAR | same | small clicks |
+| 20 | one | 29.63, 3.87 | An engineer sets down three toy cars with his own arm (one toy is 50 cars), nods, squares the stack | ENGINEERS: 150 A YEAR | same | small clicks |
 | 21 | him | 33.50, 2.13 | Suzuki pushes a stack of six beside it | HIM: 300 A MONTH, small HIS BOOK: 500 A MONTH | same | heavier click |
 | 22 | month | 35.63, 0.77 | Eleven more stacks slam down behind, fast pull back | same | same | eleven in a fast roll |
-| 23 | why | 36.40, 1.77 | The rope snaps tight, whip along it to Suzuki's face | THE MAIN REASON | same | silence under "Why?", rope twang |
+| 23 | why | 36.40, 1.77 | The rope snaps tight, whip along it to Suzuki, the camera rises first so that his face stays below the sign | THE MAIN REASON | same | silence under "Why?", rope twang |
 | 24 | snow | 38.17, 2.47 | The road turns white; car after car nose down beside it. The only snow in the film | SNOW COUNTRY | same | wind |
 | 25 | jimny | 40.63, 1.83 | The car passes a pillar and comes out as the first Jimny, yellow, open sides; the engine drops in | JIMNY, ON SALE APRIL 1970, only once the yellow car is out | none | light two-stroke fires |
 | 26 | pour | 42.47, 3.03 | Yellow, green and beige Jimnys pour over the table | 4,926 SOLD IN JAPAN, 1970 | REPORTED | many engines |

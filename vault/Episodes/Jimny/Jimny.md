@@ -2,15 +2,15 @@
 type: "episode"
 title: "The Ditch Story Behind the First Suzuki Jimny"
 series:
-stage: "6 Production"
-owner: "Producer"
-waiting_on: Producer
-next_step: "Finish the full-size render, then the full video and audio check"
-rejections: 3
+stage: "8 Video approval"
+owner: "Ernesto"
+waiting_on: Ernesto
+next_step: "Yes or no to the finished film and its posting package"
+rejections: 4
 retention_pass: 2026-12-29
 accuracy_pass: 2026-12-29
 script_locked: 2026-12-29
-quality_pass:
+quality_pass: 2027-01-01
 video_approved:
 published:
 video_url:
@@ -21,7 +21,7 @@ stayed_pct:
 avg_viewed_pct:
 subs_gained:
 legacy: false
-updated: 2026-12-29
+updated: 2027-01-01
 ---
 # Jimny: the boss told to sit still
 

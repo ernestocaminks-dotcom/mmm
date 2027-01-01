@@ -1,8 +1,8 @@
 ---
 type: publishing
 episode: "[[Jimny]]"
-final_file: /mnt/project-files/shorts/jimny/jimny_v2.mp4
-final_sha: 5e9a49c33cf78724b0fc990ec728e1f8d4f5a014127c34b484854569957b20a0
+final_file: /mnt/project-files/shorts/jimny/jimny_v4.mp4
+final_sha: 8749282f7a57d967cf944e325832d954b24b9ebeae11931a6209579e559ac7b2
 networks: [youtube, tiktok, instagram]
 youtube_privacy: public
 tiktok: {privacyLevel: PUBLIC_TO_EVERYONE, allowComment: true, allowDuet: true, allowStitch: true, brandOrganic: false, brandedContent: false, consent: true}

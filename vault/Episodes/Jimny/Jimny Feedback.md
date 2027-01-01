@@ -140,3 +140,14 @@ The research note was not changed in this round.
 - **Length:** not judged here; the Orchestrator is measuring the voice. Any cut changes the script and needs both script gates again.
 
 I reached this verdict before opening the facts review's round 3.
+
+## Quality Controller, three rounds, 2026-12-29 to 2027-01-01
+
+**Verdict:** round 1 SEND BACK, round 2 SEND BACK, round 3 PASS on `jimny_v4.mp4`. Full reviews in `Reviews/final 1.json` to `final 3.json`.
+
+- **Round 1:** see-through wheel, a jumping arm, a gap in the Jimny's bonnet, a swallowed "The". All fixed, with four smaller picture faults.
+- **Round 2:** the redrawn engineer's arm jumped. Fixed.
+- **Before that, found by the Orchestrator at full size:** an arm that looked like a log and a body cut off above the water. The half-size draft had hidden both.
+- **Remarks left:** the sedan is muddy before it lands; a pillar fills the screen for a third of a second at 41 s; the engineer's hand looks large for three frames.
+- **Needs a person's ears:** tone, the name Sadayoshi, and the hard loop at the end.
+- **Time lost:** work stood still from 29 December to 1 January because of the weekly Claude usage limit.

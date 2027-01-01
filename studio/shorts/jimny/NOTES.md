@@ -15,3 +15,8 @@ render.sh = all shots in parallel (--half for drafts); make.py [sound|cards|half
 - Full film: apply_cast.py must have run on the engine (/tmp/eng2 has it). ./render.sh ; python3 make.py ; python3 hear.py
 - Round 3: ditch opening and gate restaged (part_ditch.inc, part_end.inc only); sheet fix3.jpg
 - Round 4: pat (part_home.inc) with Ono himself instead of the giant hand; spring (part_fuji.inc, suzuki_bath in cast.inc) lower, matt skin, foam ring. Both rendered full size, film rebuilt; sheet fix4.jpg. Old files: /tmp/jimny_old/r4
+- Round 5 (final check faults 1-8): all source edits and the voice splice (voice/takes3.py) done, stills looked at; next: full renders tail still toy why one jimny pour topple line, make.py, hear.py, sheets fix5_*
+- R5: sound re-mixed with the new The; renders done: tail why toy still jimny; running one pour topple line
+- R5: all nine shots rendered, film built; now sheets fix5_*
+- Round 5 done: nine shots rendered, film and sound rebuilt, sheets fix5_* opened, no fault found. Old files: /tmp/jimny_old/r5
+- Round 6: oneShot() only: one unbroken path for car and hand, third toy lower, first car in view from frame 1; sheets fix6_1/2 (every frame). Old files: /tmp/jimny_old/r6

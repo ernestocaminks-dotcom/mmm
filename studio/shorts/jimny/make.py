@@ -20,11 +20,11 @@ w=lambda s,k=0:[a for a,x,_ in W if x.startswith(s)][k]
 # ---------------------------------------------------------------- stamps and cards. Every word is from the locked script
 WH,AM,SF,RED=p2.WH,p2.AM,p2.SF,p2.RED;HW,RE,RP="HIS WORDS","REENACTMENT","REPORTED"
 both=lambda a,b,y=48:[(HW,a,b,y,20,.86),(RE,a,b,y,575,.86)]; one=lambda s,a,b,x=None:[(s,a,b,48,x if x is not None else (575 if s==RE else 20),.86)]
-STAMPS=[*both(0,at("pat")),*one(RE,at("pat"),at("boss")),*both(at("still"),at("count"),30),("OUR TRANSLATION",at("still"),at("count"),128,20,.80),*one(HW,at("count"),at("toy")),*both(at("toy"),at("buy")),*both(at("buy"),at("why")),*both(at("why"),at("jimny")),*one(RP,at("pour"),at("topple")),*one(HW,at("topple"),at("gate")),*one(RP,at("gate"),at("last")),*one(RE,at("last"),T)]
+STAMPS=[*both(0,at("pat")),*one(RE,at("pat"),at("boss")),*both(at("still"),at("count"),30),("OUR TRANSLATION",at("still"),at("count"),122,20,.80),*one(HW,at("count"),at("toy")),*both(at("toy"),at("buy")),*both(at("buy"),at("why")),*both(at("why"),at("jimny")),*one(RP,at("pour"),at("topple")),*one(HW,at("topple"),at("gate")),*one(RP,at("gate"),at("last")),*one(RE,at("last"),T)]
 B150=w("150");H300=w("300.")-.08;CT=w("country")-.05
 CARDS=[("open",0,at("rope"),205,[("HIS OWN CAR.",100,WH),("ON PURPOSE.",100,AM)],None),("rope",at("rope"),at("pat"),205,[("ONE ROPE",112,WH)],None),
 ("ono",at("pat"),w("built"),205,[("SADAYOSHI ONO,",80,AM),("HOPE MOTOR",80,WH)],None),("spec",w("built"),at("boss"),205,[("360 CC",100,WH),("4 WHEELS DRIVEN",72,AM)],None),
-("boss",at("boss"),at("loss"),205,[("OSAMU SUZUKI,",80,AM),("MANAGING DIRECTOR",62,WH)],None),("loss",at("loss"),at("still"),205,[("AMERICA: LOSS",92,RED)],None),("tokyo",at("still"),at("count"),265,[("TOKYO",58,WH)],762),
+("boss",at("boss"),at("loss"),205,[("OSAMU SUZUKI,",80,AM),("MANAGING DIRECTOR",62,WH)],None),("loss",at("loss"),at("still"),205,[("AMERICA: LOSS",92,RED)],None),("tokyo",at("still"),at("count"),200,[("TOKYO",58,WH)],728),
 ("two",at("two"),at("toy"),190,[("DRIVEN: 2",100,AM)],None),("fuji",at("toy",.35),at("spring"),205,[("8TH STATION",92,WH),("ABOVE 3,000 M",56,AM)],None),
 ("film",at("lamp"),at("buy"),205,[("8 MM FILM",96,WH),("FOOTAGE NOT FOUND",56,AM)],None),
 ("buy",at("buy"),at("one"),205,[("SUZUKI BUYS",92,WH),("THE DESIGN",92,AM)],None),("eng",B150-.05,at("him"),205,[("ENGINEERS:",50,SF),("150 A YEAR",92,WH)],None),

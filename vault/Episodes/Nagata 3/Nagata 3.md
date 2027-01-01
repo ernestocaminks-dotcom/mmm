@@ -5,7 +5,7 @@ series: "Smokey Nagata"
 stage: "9 Published"
 owner: "Publisher"
 waiting_on: "Publisher"
-next_step: "Note results at 48 hours and 7 days"
+next_step: "Views again at 7 days (4 January)"
 rejections: 7
 retention_pass: 2026-12-27
 accuracy_pass: 2026-12-27
@@ -14,8 +14,8 @@ quality_pass: 2026-12-28
 video_approved: "2026-12-28"
 published: "2026-12-28"
 video_url: "https://www.youtube.com/shorts/361hTfJJPo0"
-views:
-views_note:
+views: 20042
+views_note: "YouTube, from 1Social, read 2027-01-01 09:17 UTC, 4 days after posting (the 48-hour reading was missed: usage limit). 338 likes. Instagram 1,681 views, 47 likes. TikTok not reported"
 engaged_views:
 stayed_pct:
 avg_viewed_pct:
