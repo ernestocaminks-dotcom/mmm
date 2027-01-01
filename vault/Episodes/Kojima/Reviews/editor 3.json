@@ -1,0 +1,144 @@
+{
+ "gate": "editor",
+ "reviewer": "shorts-retention-editor",
+ "date": "2027-01-01",
+ "verdict": "PASS",
+ "fingerprint": "79c0dd1f13f0d5e3bc128a3f3ba62e4b5cce9a61ecb451b12bfd38205b726b92",
+ "lines": {
+  "1": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.autosport.com/f1/news/grand-prix-gold-japan-1976-5080356/5080356/",
+    "https://www.motorsportmagazine.com/archive/article/december-1976/34/japanese-grand-prix-4"
+   ],
+   "note": "Crash in Friday afternoon practice; race on Sunday. RACE: IN 2 DAYS holds."
+  },
+  "2": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.motorsportmagazine.com/archive/article/december-1976/34/japanese-grand-prix-4",
+    "https://www.as-web.jp/f1/182204/2"
+   ],
+   "note": "No injuries; damage reached the metal body."
+  },
+  "3": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.motorsportmagazine.com/archive/article/december-1976/34/japanese-grand-prix-4",
+    "https://www.wjsm.co.jp/article/race/a1177"
+   ],
+   "note": "Fourth in the first session, first Formula 1 appearance. Kojima founded the firm after going home to Kyoto."
+  },
+  "4": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.autosport.com/f1/news/grand-prix-gold-japan-1976-5080356/5080356/"
+   ],
+   "note": "'A spare chassis was ready to build up', they let it be known; a single sheet of aluminium that evening. 'Ready for assembly' says the same in plainer words. One report, credited aloud."
+  },
+  "5": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://car-me.jp/ahead/articles/9945"
+   ],
+   "note": "His own later words."
+  },
+  "6": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.tipo-mag.com/nakaji_column011/",
+    "https://www.as-web.jp/f1/182204/2",
+    "https://motorz.jp/race/101176/"
+   ],
+   "note": "Neighbouring garages helped; 'unpaid' is the driver's quote in Motorz."
+  },
+  "7": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.speedshopkubo.com/blog/9/",
+    "https://www.tipo-mag.com/nakaji_column011/",
+    "https://www.autosport.com/f1/news/grand-prix-gold-japan-1976-5080356/5080356/"
+   ],
+   "note": "Two nights; seen at work all Saturday."
+  },
+  "8": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://car-me.jp/ahead/articles/9945",
+    "https://www.autosport.com/f1/news/grand-prix-gold-japan-1976-5080356/5080356/"
+   ],
+   "note": "40 hours after the crash; back on Sunday morning."
+  },
+  "9": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://car-me.jp/ahead/articles/9945"
+   ],
+   "note": "The noticing is the magazine's narration; the first telling is his quote in December 2012. Each half has the right credit."
+  },
+  "10": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.motorsportmagazine.com/archive/article/december-1976/34/japanese-grand-prix-4",
+    "https://motorsports.jaf.or.jp/results/search/1976/race/1976-9999-41"
+   ],
+   "note": "Friday's 1:13.88 still good for tenth on the grid; diabolical conditions at the start."
+  },
+  "11": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.motorsportmagazine.com/archive/article/february-2001/32/big-in-japan-2",
+    "https://car-me.jp/ahead/articles/9945",
+    "https://www.as-web.jp/f1/182204/2"
+   ],
+   "note": "The driver's own account."
+  },
+  "12": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://motorsports.jaf.or.jp/results/search/1976/race/1976-9999-41",
+    "https://www.autosport.com/f1/news/grand-prix-gold-japan-1976-5080356/5080356/"
+   ],
+   "note": "11th, 66 laps; all below retired. The evening sun in shot 23 is in Autosport."
+  },
+  "13": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://car-me.jp/ahead/articles/9945"
+   ],
+   "note": "'A little petrol was leaking'; nervous during the race that it would burn. His words, credited by 'tells him'."
+  },
+  "14": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://car-me.jp/ahead/articles/9945",
+    "https://www.as-web.jp/f1/182204/2"
+   ],
+   "note": "'I didn't know'; he knew it was not a proper car, so he did not want to drive; thinking of everyone's feelings he could not do that. 'Everyone who'd helped' is our reading of 'everyone', supported by autosport web. A paraphrase: no quotation marks."
+  },
+  "15": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [],
+   "note": "A question, no claim."
+  }
+ },
+ "faults": [],
+ "unresolved": [],
+ "scores": {
+  "hook": 9,
+  "clarity": 8,
+  "escalation": 8,
+  "payoff": 8,
+  "next_one": 8
+ },
+ "notes": {
+  "round": 3,
+  "basis": "Scores are my judgement as an editor, not measured results.",
+  "changes_checked": "Lines 3, 4 and 10 read as intended; the sign in shot 8 matches line 4; shot 27 now says slightly out of line. All 15 lines and 30 shots were read again.",
+  "length": "206 spoken words by the vault program, one over the 205 set for rounds 1 and 2. About 55.7 seconds by the writer's estimate, inside the 55 to 70 of the script rules, so not a fault.",
+  "watch": "Line 14 is still the weakest spot: cut on each sentence, as the Producer limits now say.",
+  "sources": "Pages reopened in this round. Autosport refuses direct download and was read live through the web reader. Formula1.com's lap list and Ultimatecarpage, cited in the pinned comment, were not opened.",
+  "independence": "facts 1.json and facts 2.json were not opened. The script itself lists the writer's reasons and some facts-review points.",
+  "resealed": "2027-01-01: resealed because row F36 of the research note, not used in the script, now carries its two links instead of 'above'. A diff against the reviewed version shows no other table change; the links are the same as in F34."
+ }
+}

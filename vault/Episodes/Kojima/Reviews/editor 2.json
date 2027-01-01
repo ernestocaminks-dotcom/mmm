@@ -1,0 +1,149 @@
+{
+ "gate": "editor",
+ "reviewer": "shorts-retention-editor",
+ "date": "2027-01-01",
+ "verdict": "PASS",
+ "fingerprint": "",
+ "lines": {
+  "1": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.autosport.com/f1/news/grand-prix-gold-japan-1976-5080356/5080356/",
+    "https://www.motorsportmagazine.com/archive/article/december-1976/34/japanese-grand-prix-4"
+   ],
+   "note": "Crash in Friday afternoon practice; race on Sunday. RACE: IN 2 DAYS holds."
+  },
+  "2": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.motorsportmagazine.com/archive/article/december-1976/34/japanese-grand-prix-4",
+    "https://www.as-web.jp/f1/182204/2"
+   ],
+   "note": "No injuries; damage reached the metal body."
+  },
+  "3": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.motorsportmagazine.com/archive/article/december-1976/34/japanese-grand-prix-4",
+    "https://www.wjsm.co.jp/article/race/a1177"
+   ],
+   "note": "Fourth in the first session, first Formula 1 appearance. Kojima founded the firm after going home to Kyoto."
+  },
+  "4": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.autosport.com/f1/news/grand-prix-gold-japan-1976-5080356/5080356/"
+   ],
+   "note": "'They let it be known, a spare chassis was ready to build up'; a single sheet of aluminium that evening. One report, credited aloud."
+  },
+  "5": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://car-me.jp/ahead/articles/9945"
+   ],
+   "note": "His own later words."
+  },
+  "6": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.tipo-mag.com/nakaji_column011/",
+    "https://www.as-web.jp/f1/182204/2",
+    "https://motorz.jp/race/101176/"
+   ],
+   "note": "Neighbouring garages helped; 'unpaid' is the driver's quote in Motorz."
+  },
+  "7": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.speedshopkubo.com/blog/9/",
+    "https://www.tipo-mag.com/nakaji_column011/",
+    "https://www.autosport.com/f1/news/grand-prix-gold-japan-1976-5080356/5080356/"
+   ],
+   "note": "Two nights; seen at work all Saturday."
+  },
+  "8": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://car-me.jp/ahead/articles/9945",
+    "https://www.autosport.com/f1/news/grand-prix-gold-japan-1976-5080356/5080356/"
+   ],
+   "note": "40 hours after the crash; back on Sunday morning."
+  },
+  "9": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://car-me.jp/ahead/articles/9945"
+   ],
+   "note": "The noticing is the magazine's narration; the first telling is his quote in December 2012. Each half has the right credit."
+  },
+  "10": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.motorsportmagazine.com/archive/article/december-1976/34/japanese-grand-prix-4",
+    "https://motorsports.jaf.or.jp/results/search/1976/race/1976-9999-41"
+   ],
+   "note": "Friday's 1:13.88 good for tenth; diabolical conditions at the start."
+  },
+  "11": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.motorsportmagazine.com/archive/article/february-2001/32/big-in-japan-2",
+    "https://car-me.jp/ahead/articles/9945",
+    "https://www.as-web.jp/f1/182204/2"
+   ],
+   "note": "The driver's own account."
+  },
+  "12": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://motorsports.jaf.or.jp/results/search/1976/race/1976-9999-41",
+    "https://www.autosport.com/f1/news/grand-prix-gold-japan-1976-5080356/5080356/"
+   ],
+   "note": "11th, 66 laps; all below retired. The evening sun in shot 23 is in Autosport."
+  },
+  "13": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://car-me.jp/ahead/articles/9945"
+   ],
+   "note": "'A little petrol was leaking'; nervous during the race that it would burn. His words, credited by 'tells him'."
+  },
+  "14": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://car-me.jp/ahead/articles/9945",
+    "https://www.as-web.jp/f1/182204/2"
+   ],
+   "note": "'I didn't know'; he knew it was not a proper car, so he did not want to drive; thinking of everyone's feelings he could not do that. 'Everyone who'd helped' is our reading of 'everyone', supported by autosport web. A paraphrase: no quotation marks."
+  },
+  "15": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [],
+   "note": "A question, no claim."
+  }
+ },
+ "faults": [],
+ "unresolved": [],
+ "scores": {
+  "hook": 9,
+  "clarity": 8,
+  "escalation": 8,
+  "payoff": 8,
+  "next_one": 8
+ },
+ "optional": [
+  "Not faults. Take both together or neither; the total stays 205, but any change closes the gate.",
+  "Line 3: \"That morning, the car was fourth fastest, at this small Kyoto team's first Formula 1 race.\" 'It' follows 'metal body' and points at the wrong thing for a moment.",
+  "Line 4: \"One reporter writes: the team says a spare body is ready for assembly. Visitors look in. It's one sheet of metal.\" Same claim, easier on the ear than 'ready to build up'."
+ ],
+ "notes": {
+  "round": 2,
+  "basis": "Scores and swipe points are my judgement as an editor, not measured results.",
+  "not_followed": "The reasons hold. Line 9's split credit is more exact than my rewrite, which put the magazine's narration in the mechanic's mouth. 'Would you have raced it?' is fairer than my question, is arguable, and runs into frame 1.",
+  "watch": "Weakest spot: line 14, about 8 seconds and three sentences on one source. Three signs and four shots carry it; the Producer must cut on each sentence. Next: line 9, two credits in 6 seconds.",
+  "pictures": "Drawable and varied. Shares the loop with the Jimny and a results board with Nagata 2 and 3; not a fault. Shot 27's crooked wheels rest on Motorz's narration of bad alignment.",
+  "housekeeping": "The Researcher should add 'he knew it was not a proper car' to F30 and the evening sun to F28. I read both on the pages.",
+  "sources": "All pages reopened in this round. Autosport refuses direct download and was read live through the web reader. The fastest-lap paragraph in the pinned comment was not fully checked: Formula1.com's lap list and Ultimatecarpage were not opened.",
+  "independence": "facts 1.json was not opened. Draft 2 itself lists the writer's reasons and some facts-review points, and I saw them."
+ }
+}
