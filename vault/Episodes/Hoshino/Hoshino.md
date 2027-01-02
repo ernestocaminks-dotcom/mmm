@@ -2,10 +2,10 @@
 type: "episode"
 title: "Hoshino, Fuji 1985"
 series:
-stage: "3 Script"
-owner: "Scriptwriter"
-waiting_on: "Scriptwriter"
-next_step: "Script with a fact ID on every line"
+stage: "4 Script review"
+owner: "Retention Editor"
+waiting_on: "Retention Editor"
+next_step: "Two separate reviews: facts, and retention"
 rejections: 0
 retention_pass:
 accuracy_pass:
