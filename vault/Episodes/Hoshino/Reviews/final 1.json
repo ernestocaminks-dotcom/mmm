@@ -1,0 +1,166 @@
+{
+ "gate": "final",
+ "reviewer": "shorts-quality-controller",
+ "date": "2027-01-02",
+ "verdict": "SEND BACK",
+ "fingerprint": "cf0e6192e12b1cd6cb4af54c123ad414b2e7e430d505cd27e9023d6cba856b3c",
+ "lines": {
+  "1": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://motorsports.jaf.or.jp/results/search/1985/race/1985-9999-89",
+    "https://web.motormagazine.co.jp/_ct/17258178",
+    "https://plaza.rakuten.co.jp/norizowimpul/diary/202001050001"
+   ],
+   "note": "Winner with 62 laps. The caption says his anger had not settled even at the press conference. One publisher, credited aloud, stamped REPORTED."
+  },
+  "2": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.motorsportmagazine.com/archive/article/november-1985/21/world-endurance-championship/",
+    "https://motorsports.jaf.or.jp/results/search/1985/race/1985-9999-89"
+   ],
+   "note": "Motor Sport: Stuck took pole, did a massive double spin in the warm-up and called conditions absolutely undriveable. Magazine stamp readable on both shots, 3.47 to 7.07 s."
+  },
+  "3": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://ameblo.jp/machinehero/entry-12624342780.html",
+    "https://motorsports.jaf.or.jp/results/search/1985/race/1985-9999-89",
+    "https://www.motorsportmagazine.com/archive/article/november-1985/21/world-endurance-championship/"
+   ],
+   "note": "The words are true: the ticket, read on the photo, prints an 11:00 race start, JAF gives 13:55. The picture is not: see the clock fault."
+  },
+  "4": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.motorsportmagazine.com/archive/article/november-1985/21/world-endurance-championship/",
+    "https://www.as-web.jp/racing-on/687050",
+    "https://motorsports.jaf.or.jp/results/search/1985/race/1985-9999-89"
+   ],
+   "note": "Motor Sport: the race goes ahead, shorter. autosport web: two hours or 76 laps. JAF: 226 laps planned."
+  },
+  "5": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.motorsportmagazine.com/archive/article/november-1985/21/world-endurance-championship/",
+    "https://www.racingsportscars.com/results/Fuji-1985-10-06.html",
+    "https://www.as-web.jp/racing-on/687050",
+    "https://ameblo.jp/jkatais/entry-12617659300.html"
+   ],
+   "note": "Laps from 0 to 11 before the withdrawals. Voice true. The green car at the fork is a fault, see faults."
+  },
+  "6": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.motorsportmagazine.com/archive/article/november-1985/21/world-endurance-championship/"
+   ],
+   "note": "Dunlops aquaplaning, drivers helpless. Bell at the prize-giving: three serious accidents in recent events."
+  },
+  "7": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.racingsportscars.com/results/Fuji-1985-10-06.html",
+    "https://www.motorsportmagazine.com/archive/article/november-1985/21/world-endurance-championship/",
+    "https://motorz.jp/race/36830"
+   ],
+   "note": "Numbers 27, 48, 85, 86 withdrawn for weather. His tyres coped efficiently; Motorz: aquaplaning on almost every lap. The tyre that lifts once fits."
+  },
+  "8": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://web.motormagazine.co.jp/_ct/17258178",
+    "https://www.as-web.jp/racing-on/687050",
+    "https://www.racingsportscars.com/results/Fuji-1985-10-06.html",
+    "https://plaza.rakuten.co.jp/norizowimpul/diary/202001050001",
+    "https://ameblo.jp/jkatais/entry-12617659300.html"
+   ],
+   "note": "Third in qualifying. Both works Porsches 0 laps, in on lap 1. LEFT ON LAP 1 holds."
+  },
+  "9": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.racingsportscars.com/results/Fuji-1985-10-06.html",
+    "https://www.racingsportscars.com/photo/Fuji-1985-10-06.html",
+    "https://www.as-web.jp/racing-on/687050"
+   ],
+   "note": "Sixteen classified. Hagiwara and Matsumoto listed as not starting."
+  },
+  "10": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://web.motormagazine.co.jp/_ct/17258178",
+    "https://www.as-web.jp/racing-on/687050",
+    "https://motorz.jp/race/36830"
+   ],
+   "note": "The caption: they never held the wheel because of his angry runaway drive. autosport web: kept in because he knew the road surface. Motorz's third version is in the description."
+  },
+  "11": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://motorsports.jaf.or.jp/results/search/1985/race/1985-9999-89",
+    "https://www.racingsportscars.com/results/Fuji-1985-10-06.html",
+    "https://www.as-web.jp/racing-on/687050",
+    "https://web.motormagazine.co.jp/_ct/17258178"
+   ],
+   "note": "62 laps in 2:01:10.79, next on 61. Both magazines: first Japanese to win a four-wheel world championship race. The 347 winners were not counted again; the page opened today lists races only."
+  },
+  "12": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://web.motormagazine.co.jp/_ct/17258178"
+   ],
+   "note": "Both points in the order of the caption. Paraphrase, OUR TRANSLATION on screen. The green board, the crowd figure and the two teammates are in its photo."
+  },
+  "13": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://motorsports.jaf.or.jp/results/search/1985/race/1985-9999-89",
+    "https://www.motorsportmagazine.com/archive/article/november-1985/21/world-endurance-championship/",
+    "https://web.motormagazine.co.jp/_ct/17258178"
+   ],
+   "note": "83,100 on JAF, in Motor Sport as the organisers' figure, and on the board in the photo."
+  }
+ },
+ "faults": [
+  "7.07 to 10.27 s, shots 5 and 6: the clock runs from 11:00 to about 3:03, four hours, while voice and sign say ABOUT 3 HOURS. It also jumps back from about 1:18 to 1:00 at the cut at 8.53 s. Fix: run on without a jump and stop just before 2:00 (the real start was 13:55), on the clock and in the puddle. Producer.",
+  "30.23 to 31.40 s, shot 17, and 39.03 to 40.70 s, shot 21: the REENACTMENT stamp is missing; only ON RECORD stands over a drawn scene. Script lines 9 and 11 ask for both, and the production note says shot 17 has it. Fix: add it to both, and to shot 16 (29.50 s), the same kind of drawn scene. Producer.",
+  "About 16.3 to 16.87 s, shot 9: the green car of the fastest man (shot 3) drives on along TRACK while others turn into the PITS. His Porsche left on lap 1, so the picture says the opposite, and the script bars both Porsches from this shot. Fix: another plain colour, not green. Producer.",
+  "34.07 to 37.10 s, shot 19: the helmet is cut off in a straight line and floats over the dashboard, without neck, shoulders or hands, large in the frame on 'in anger'. Fix: add shoulders and hands at the wheel, or let a clearly darker dashboard edge cover the cut. Producer."
+ ],
+ "unresolved": [],
+ "checks": {
+  "picture": {
+   "verdict": "SEND BACK",
+   "evidence": "177 frames at 3 fps, every frame around the 23 cuts and the cut inside shot 22, full-size stills of 12 places. Four faults: clock, two missing stamps, green car, sliced helmet. Else clean: no sponsor marks, no false letters, no sign off screen, no caption over a face, no repeated frame. 28 reads upside down only from above, as it should. Car against photos: white, light and dark blue sides, yellow strip, dark blue wing, one wiper. The map runs clockwise with the order of corners of the 1984-85 layout on racingcircuits.info; simplified."
+  },
+  "captions": {
+   "verdict": "PASS",
+   "evidence": "The .srt equals the 13 script lines by program, 201 of 201 words. Burned captions read every 6th frame: same words, in time with the voice."
+  },
+  "audio": {
+   "verdict": "PASS",
+   "evidence": "ebur128: -14.5 LUFS, range 1.9 LU, true peak -1.4 dBFS. No gap under -40 dB over 0.15 s. Loop: no step between last and first sample. Music and effect levels under the voice not measurable from the mix; the producer notes 18.7 and 14.2 dB."
+  },
+  "listening": {
+   "verdict": "PASS",
+   "evidence": "Qwen3-Omni: 'He's angry', 'He leads', 'Both Porsches ahead had already left' and 'he drove on in anger' all right on short clips; also 14.2 to 17 s, the end and the loop. It says effects partly cover 'one by one', 'pits' and the last 'race, or cancel', yet wrote all of them down. Voxtral, whole film in 7 clips and 5 short ones: drops small words, writes 'do teammates', 'drove on anger', 'you're called'. Controls: both noticed the cut end; Voxtral heard the known fault in nagata_part3.mp4 (Italy as early). That film was not played to Qwen. Left to a person's ears: 'on in anger', 'Two teammates', 'Your call: race, or cancel', sharp s sounds at 13.4, 14.9 and 52.7 s, tone and taste."
+  },
+  "speech": {
+   "verdict": "PASS",
+   "evidence": "faster-whisper small: every word in order, slips only in spelling and sound-alikes (paced car, porches, deep-groove). medium.en: 'drove on an angry'; Qwen and small hear 'in anger'."
+  },
+  "sources": {
+   "verdict": "SEND BACK",
+   "evidence": "All 13 lines true as worded; pages opened today, all HTTP 200, key passages read in the original. But the clock shows four hours, the green car contradicts F14, and REENACTMENT is missing on shots 17 and 21."
+  },
+  "audio_rights": {
+   "verdict": "PASS",
+   "evidence": "Opened: Freesound 472610 is Creative Commons 0, commercial use allowed, no credit needed, given anyway. Kokoro-82M: Apache 2.0. Music and effects are our own program, on the producer's word."
+  },
+  "publishing_package": {
+   "verdict": "PASS",
+   "evidence": "Title, description, caption and pinned comment hold against the pages, inside the limits. The anger is credited, Matsumoto's version and fairness to the teams are in. Settings as the defaults, approvals empty. Remark: no listed source gives the planned 11:00 start; add the ticket photo (https://ameblo.jp/machinehero/entry-12624342780.html). File: 1080x1920, 30 fps, h264 and aac, 58.8 s, 64.9 MB, hash matches."
+  }
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "gate": "editor",
+ "reviewer": "shorts-retention-editor",
+ "date": "2026-12-29",
+ "verdict": "PASS",
+ "fingerprint": "0b30ae7f3c9d9d341e49a266231756ebef996c2597d0695940c6ceef4912d39c",
+ "lines": {
+  "1": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://driver-web.jp/articles/detail/27867/3/1/1"
+   ],
+   "note": "Dropped the sedan he drove, told him to look, one rope. Credited at once."
+  },
+  "2": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.mikipress.com/m-base-archive/2020/05/94-1.html"
+   ],
+   "note": "Hope, first kei four-wheel drive, poor sales."
+  },
+  "3": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://driver-web.jp/articles/detail/27867"
+   ],
+   "note": "Loss in America; no need to work, sit still in Tokyo."
+  },
+  "4": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://driver-web.jp/articles/detail/27867"
+   ],
+   "note": "His account, credited."
+  },
+  "5": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://driver-web.jp/articles/detail/27867"
+   ],
+   "note": "Took the claim for untrue; stayed at a hot spring at the foot. No cause is claimed."
+  },
+  "6": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://driver-web.jp/articles/detail/27867"
+   ],
+   "note": "Seen later on 8 mm film; the cicada comparison is his."
+  },
+  "7": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://driver-web.jp/articles/detail/27867/2/1/1",
+    "https://www.smmfound.suzuki/founder/",
+    "https://president.jp/articles/-/102878?page=3"
+   ],
+   "note": "He asked to buy the design and got an OK. 150 a year against 300 a month. His book's 500 a month is on the small sign."
+  },
+  "8": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://driver-web.jp/articles/detail/27867/3/1/1"
+   ],
+   "note": "Main ground for thinking it would sell; the snow country cars are in the same answer."
+  },
+  "9": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.smmfound.suzuki/founder/",
+    "https://president.jp/articles/-/102878?page=4",
+    "https://driver-web.jp/articles/detail/27867/2/1/1",
+    "https://driver-web.jp/articles/detail/27867/4/1/1",
+    "https://www.mikipress.com/m-base-archive/2020/05/94-1.html"
+   ],
+   "note": "On sale April 1970; 4,926 in Japan in 1970; the 150 belongs to his engineers; loss recovered, by his account. The voice leaves out 'about twice', which claims less, not more."
+  },
+  "10": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.mikipress.com/m-base-archive/2020/05/94-1.html"
+   ],
+   "note": "Mitsubishi approached first, showed no interest. JAHFA's near-identical text read in round 1."
+  }
+ },
+ "faults": [],
+ "unresolved": [],
+ "scores": {
+  "hook": 9,
+  "clarity": 8,
+  "escalation": 8,
+  "payoff": 8,
+  "next_one": 8
+ },
+ "notes": {
+  "basis": "Scores are my judgement as an editor, not measured results.",
+  "independence": "Verdict reached before opening the facts review's round 3.",
+  "length": "Not judged. If the voice runs long, any cut is a change and needs both script gates again.",
+  "next_one": "A question to answer and a loop into the first frame, not a promised next story."
+ }
+}

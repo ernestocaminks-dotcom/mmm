@@ -1,0 +1,126 @@
+{
+ "gate": "final",
+ "reviewer": "shorts-quality-controller",
+ "date": "2027-01-01",
+ "verdict": "PASS",
+ "fingerprint": "f01aebbf99a94ec6ab3b7d0208f7f0982ad514bc0dfff5155d1ef49bce63297d",
+ "lines": {
+  "1": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://driver-web.jp/articles/detail/27867/3/1/1"
+   ],
+   "note": "Page 3: Ono drops the sedan he drove into something like a ditch, says look, and the 360 cc 4WD pulls it out with one rope. His account only; stamps right."
+  },
+  "2": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.mikipress.com/m-base-archive/2020/05/94-1.html",
+    "https://www.smmfound.suzuki/founder/"
+   ],
+   "note": "M-BASE: ON announced December 1967, sales poor. Foundation: Ono ran Hope. Engine 359 cc."
+  },
+  "3": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://driver-web.jp/articles/detail/27867",
+    "https://www.smmfound.suzuki/founder/",
+    "https://president.jp/articles/-/102878"
+   ],
+   "note": "Page 1: loss in America, told he need not work, sit still in Tokyo. Foundation: managing director December 1967, posted to Tokyo March 1968."
+  },
+  "4": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://driver-web.jp/articles/detail/27867"
+   ],
+   "note": "Page 1: four tyres, so he thought every car was four-wheel drive."
+  },
+  "5": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://driver-web.jp/articles/detail/27867",
+    "https://www.japan.travel/en/fuji-guide/mt-fuji-yoshida-trail/"
+   ],
+   "note": "Page 1: thought the claim was untrue, stayed at a hot spring at the foot. JNTO: 8th station 3,100 m."
+  },
+  "6": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://driver-web.jp/articles/detail/27867"
+   ],
+   "note": "Page 1: saw it later on 8 mm film, slow like a cicada going up a trunk."
+  },
+  "7": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://driver-web.jp/articles/detail/27867/2/1/1",
+    "https://www.smmfound.suzuki/founder/",
+    "https://president.jp/articles/-/102878?page=3"
+   ],
+   "note": "Page 2: about 150 a year say his engineers, 300 a month says he; president approved buying the drawings. Biography page 3 quotes his book: 500 a month. The sign says so."
+  },
+  "8": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://driver-web.jp/articles/detail/27867/3/1/1"
+   ],
+   "note": "Page 3: asked for the main ground, he answers with the ditch; in snow country many cars lay 1 to 2 m down beside the road."
+  },
+  "9": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://president.jp/articles/-/102878?page=4",
+    "https://www.smmfound.suzuki/founder/",
+    "https://driver-web.jp/articles/detail/27867/2/1/1",
+    "https://driver-web.jp/articles/detail/27867/4/1/1",
+    "https://www.mikipress.com/m-base-archive/2020/05/94-1.html"
+   ],
+   "note": "Biography page 4: 4,926 in Japan in 1970. Foundation and M-BASE: on sale April 1970. Interview page 4: recovered about double the American loss."
+  },
+  "10": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.mikipress.com/m-base-archive/2020/05/94-1.html",
+    "https://oceans.tokyo.jp/article/detail/26212?page=2"
+   ],
+   "note": "M-BASE: Mitsubishi was approached first and showed no interest. Oceans: Mitsubishi declined."
+  }
+ },
+ "faults": [],
+ "unresolved": [],
+ "checks": {
+  "picture": {
+   "verdict": "PASS",
+   "evidence": "v4 compared with v3 by program, all 1,704 frames: every shot except 20 is the same apart from compression (no pixel over 25 of 255), so the looks of rounds 1 and 2 hold for them. Shot 20: every frame from 888 to 1007 looked at, 20 of them larger. The arm draws back and returns without a jump, the third toy no longer crosses his face, and the first car is in view with its shadow from the first frame. 150 A YEAR, HIS WORDS and REENACTMENT as in the script. The whole film seen once more, one frame in 28. No open fault."
+  },
+  "captions": {
+   "verdict": "PASS",
+   "evidence": "The .srt equals the script word for word by program. Burned-in captions: unchanged outside shot 20, and read on every frame inside it. None covers a face."
+  },
+  "audio": {
+   "verdict": "PASS",
+   "evidence": "Decoded sound has the same MD5 as v3, 5d4059fbb6f7577f399e76f31a2fa323, computed on both files. Measured again: -14.2 LUFS, true peak -1.4 dBFS. From round 2: no stretch under -40 dB over 0.20 s, no click at the join at 9.85 s, last word whole."
+  },
+  "listening": {
+   "verdict": "PASS",
+   "evidence": "No new listening: the sound is bit for bit that of v3 once decoded (same MD5). Round 2: Qwen3-Omni 30B on this file, 10 clips over the whole film, the whole film and 6 short clips: every word. 'The boss' now heard in all four clips that hold it whole. 'Sadayoshi' right on a short clip, 'Sadaoishi' on a longer one; 'loss' once as 'lost', right on a short clip. Control, end cut off: noticed. It again says the last sentence is cut mid-word, but writes it whole on a short clip. Voxtral was not run on v3; it heard an earlier version only. No older film with a known fault was played. Not judged: tone, taste, the hard loop end. A person must listen."
+  },
+  "speech": {
+   "verdict": "PASS",
+   "evidence": "Same decoded sound as v3 (MD5). Round 2: faster-whisper small on the sound of this file: every word of the script in order, 'Sadayashi' for Sadayoshi."
+  },
+  "sources": {
+   "verdict": "PASS",
+   "evidence": "Opened again for this round with curl, the lines looked up on the page: Driver Web pages 1 to 4, Suzuki foundation, President Online pages 1, 3 and 4, M-BASE, Oceans, JNTO. All 10 lines supported."
+  },
+  "audio_rights": {
+   "verdict": "PASS",
+   "evidence": "Opened again for this round: Kokoro-82M model card, Apache-licensed weights; Freesound 412819, Creative Commons 0. Both allow monetised YouTube, TikTok and Instagram. Credit in the description. Music and effects are our own program, on the producer's word."
+  },
+  "publishing_package": {
+   "verdict": "PASS",
+   "evidence": "Script, facts and every text are the ones of round 2: its fingerprint comes out again when the old film's sha is put in. Title 45 characters, description 1,608, caption 316 with 5 hashtags, pinned comment 279. Settings match Ernesto's defaults. final_sha 8749282f matches the file: 1080x1920, 30 fps, h264 and aac, 56.8 s, 93.5 MB; film_check.py decoded it to the end without faults. Approval fields are empty."
+  }
+ }
+}

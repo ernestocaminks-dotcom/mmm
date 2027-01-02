@@ -1,0 +1,242 @@
+{
+ "gate": "facts",
+ "reviewer": "shorts-researcher",
+ "date": "2027-01-01",
+ "verdict": "SEND BACK",
+ "fingerprint": "",
+ "lines": {
+  "1": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.autosport.com/f1/news/grand-prix-gold-japan-1976-5080356/5080356/",
+    "https://www.motorsportmagazine.com/archive/article/december-1976/34/japanese-grand-prix-4",
+    "https://car-me.jp/ahead/articles/9945",
+    "https://www.tipo-mag.com/cdn/2026/07/IMG_9774-1.JPEG",
+    "https://www.tipo-mag.com/cdn/2026/07/IMG_9779.JPEG"
+   ],
+   "note": "F7, F8, F12, F13. Friday afternoon session, race on Sunday 24 October. Straight off on the outside, front wheels sliding, left front first. Signs right. Picture holds: no cause, no flight, barrier front hidden (foam in Autosport, tyre barrier in ahead, guardrail on the museum panel)."
+  },
+  "2": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.autosport.com/f1/news/grand-prix-gold-japan-1976-5080356/5080356/",
+    "https://www.motorsportmagazine.com/archive/article/december-1976/34/japanese-grand-prix-4",
+    "https://www.tipo-mag.com/cdn/2026/07/IMG_9779.JPEG",
+    "https://motorsports.jaf.or.jp/results/search/1976/race/1976-9999-41"
+   ],
+   "note": "F4, F8, F10. Motor Sport: the Kojima's first Formula One appearance, fourth at the end of Friday's first session on 1:13.88. The museum panel says a small local factory and founded in Kyoto. Motor Sport says the car was built beside the circuit; the Japanese sources place the firm in Kyoto, and the line only says where the workshop is from. 4TH FASTEST, ON RECORD holds."
+  },
+  "3": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.motorsportmagazine.com/archive/article/december-1976/34/japanese-grand-prix-4",
+    "https://www.autosport.com/f1/news/grand-prix-gold-japan-1976-5080356/5080356/",
+    "https://www.tipo-mag.com/nakaji_column011/",
+    "https://www.tipo-mag.com/cdn/2026/07/IMG_9778.JPEG",
+    "https://www.oldracingcars.com/kojima/ke007/",
+    "https://www.tipo-mag.com/cdn/2026/07/IMG_9774-1.JPEG"
+   ],
+   "note": "F14, F16, F23. 'Very serious monocoque damage', driver without injuries. Autosport says the left front corner of the tub was severely tweaked; Tipo says the monocoque was wrecked; OldRacingCars lists it as written off. 'Wrecked' is fair. Shot 6, one corner folding, is right. Estate car and roof: Autosport only, REPORTED is right. Dark helmet with pale stripes matches the period photo."
+  },
+  "4": {
+   "verdict": "NEEDS WORDING",
+   "opened": [
+    "https://www.autosport.com/f1/news/grand-prix-gold-japan-1976-5080356/5080356/"
+   ],
+   "note": "F17. Autosport (Pete Lyons): the team let it be known that 'a spare chassis was ready to build up'. Dropping 'to build up' makes the team claim more than it did, just before the sheet contradicts it. The rest holds: bystanders looked in that evening, a single sheet, only just being folded. New wording: 'One reporter tells it like this: the team says a spare body is ready to build up. Visitors go to look. The spare is one sheet of aluminium.' Signs: SPARE BODY: READY TO BUILD UP, then SPARE BODY: 1 SHEET."
+  },
+  "5": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://car-me.jp/ahead/articles/9945",
+    "https://www.speedhunters.com/?p=624821"
+   ],
+   "note": "F5, F24. Kaira at the talk: honestly, he thought the race was already over. 'Later said' is right. ahead calls him chief mechanic; Speedhunters, which interviewed him, spells him Kikuo Kaira and puts him on the KE007, so the reading is settled. One visitor's blog calls another man, Hasuike, chief mechanic: weaker, and the sign may stay. In his telling the mood to repair had already formed and he still thought so; see line 6."
+  },
+  "6": {
+   "verdict": "NEEDS WORDING",
+   "opened": [
+    "https://car-me.jp/ahead/articles/9945",
+    "https://www.tipo-mag.com/cdn/2026/07/IMG_9779.JPEG",
+    "https://www.tipo-mag.com/nakaji_column011/",
+    "https://www.as-web.jp/f1/182204/2",
+    "https://motorz.jp/race/101176/"
+   ],
+   "note": "F19, F20, F21. Help and no pay are supported; the no-pay quote from Hasemi is in Motorz. Two faults. 'But', straight after line 5, says the helpers ended the chief mechanic's doubt: in ahead people gathered and the repair began, and he privately thought it was over all the same. 'Walk in' suggests nobody was called, and Kojima phoned at least one friend. New wording: 'Still, mechanics from nearby garages gather to help. For no pay, the driver says.' Shot 12: show him beside men who are already working. NO PAY, HIS WORDS holds."
+  },
+  "7": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.speedshopkubo.com/blog/9/",
+    "https://www.autosport.com/f1/news/grand-prix-gold-japan-1976-5080356/5080356/",
+    "https://www.tipo-mag.com/cdn/2026/07/IMG_9779.JPEG"
+   ],
+   "note": "F22, F23, F25. Kubo: no sleep on Friday or Saturday night, work up to Sunday's inspection. Autosport: tub about together on Saturday morning, then suspension, instruments at lunch. The order in shots 15 to 17 fits."
+  },
+  "8": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://car-me.jp/ahead/articles/9945",
+    "https://www.autosport.com/f1/news/grand-prix-gold-japan-1976-5080356/5080356/",
+    "https://motorz.jp/race/101176/",
+    "https://www.speedshopkubo.com/blog/9/"
+   ],
+   "note": "F22. ahead and Motorz say 40 hours; Autosport has it back on Sunday morning. 'About' is needed and is there. Grey and wet on Sunday morning: right."
+  },
+  "9": {
+   "verdict": "NEEDS WORDING",
+   "opened": [
+    "https://car-me.jp/ahead/articles/9945"
+   ],
+   "note": "F29. That he noticed it while fuelling is the magazine's narration, not inside his quote, so 'the chief mechanic says' and HIS WORDS are misplaced. What he does say is that he is telling the driver now for the first time; that half has no credit. Japanese Wikipedia cites Car Graphic 1998 for the same leak (not read), so '36 years' must stay his claim. New wording: 'Fuelling it, the chief mechanic notices something, a magazine reports. He says he first told the driver thirty-six years later.' Stamp on shot 19: REPORTED and REENACTMENT. HIS WORDS only from shot 20. Shot 20: no source puts the driver there during fuelling. Take him out; spin 1976 to 2012 over the mechanic alone. Looking at a driver whose back is turned stages a deliberate concealment by a living man."
+  },
+  "10": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.motorsportmagazine.com/archive/article/december-1976/34/japanese-grand-prix-4",
+    "https://www.formula1.com/en/results/1976/races/373/japan/starting-grid",
+    "https://www.autosport.com/f1/news/grand-prix-gold-japan-1976-5080356/5080356/",
+    "https://www.speedshopkubo.com/blog/9/"
+   ],
+   "note": "F27, F28. Motor Sport: the first-session 1:13.88 was still good enough for tenth, fifth row. Autosport: rain falling and thick spray at the start; Kubo: torrential. Sign and picture hold."
+  },
+  "11": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.as-web.jp/f1/182204/2",
+    "https://car-me.jp/ahead/articles/9945",
+    "https://www.motorsportmagazine.com/archive/article/february-2001/32/big-in-japan-2"
+   ],
+   "note": "F26. He says so in 2001 and 2017, and ahead reports it. One person, credited. Shot 23 fits."
+  },
+  "12": {
+   "verdict": "NEEDS WORDING",
+   "opened": [
+    "https://www.formula1.com/en/results/1976/races/373/japan/race-result",
+    "https://motorsports.jaf.or.jp/results/search/1976/race/1976-9999-41",
+    "https://www.motorsportmagazine.com/archive/article/february-2001/32/big-in-japan-2"
+   ],
+   "note": "F28. Eleven cars were classified; he was last of them, 7 laps down, and 14 had stopped. 'The last car still running', over a car crossing alone, says every other car had stopped. New wording: 'He finishes eleventh, last of the cars still running.' Sign: 11TH. LAST OF THE FINISHERS. ON RECORD holds. Drying track: right."
+  },
+  "13": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://car-me.jp/ahead/articles/9945"
+   ],
+   "note": "F29. 'Actually, a little petrol was leaking', and during the race he was on edge that it would go up in flames. Both halves credited. Sign: ON STAGE is not in the article, which calls it a talk event. Use AT A TALK, 2012. No tank, pipe or hole: right."
+  },
+  "14": {
+   "verdict": "NEEDS WORDING",
+   "opened": [
+    "https://car-me.jp/ahead/articles/9945",
+    "https://www.as-web.jp/f1/182204/2"
+   ],
+   "note": "F22, F30. Left out: he says he did not want to drive because he knew it was not a proper car. Without that, straight after the leak, the chief mechanic carries the blame for a risk the driver says he partly knew. 'Hadn't really wanted' is also softer than the Japanese, and the article says everyone's feelings; those who helped is from autosport web 2017. New wording: 'The driver says he didn't know. But he says he knew the car wasn't right, and honestly didn't want to drive it. Thinking of everyone who'd helped, he couldn't refuse.' Signs: HE DIDN'T KNOW ABOUT THE LEAK. Then HE KNEW THE CAR WASN'T RIGHT. Then HE COULDN'T REFUSE."
+  },
+  "15": {
+   "verdict": "NEEDS WORDING",
+   "opened": [
+    "https://car-me.jp/ahead/articles/9945"
+   ],
+   "note": "Not a claim, but it asks the viewer to judge a living man for keeping quiet, and no page opened says why he did, or whether he told anyone else in the team. Shot 30, with the can in his hand, silent, looking at the driver, draws that silence as a choice; no source has the scene. New wording: 'Would you have raced it?' Sign: WOULD YOU RACE IT? Shot 30: the driver alone in the cockpit, no mechanic and no can; the push into the visor and the loop stay."
+  }
+ },
+ "texts": {
+  "title": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.motorsportmagazine.com/archive/article/december-1976/34/japanese-grand-prix-4",
+    "https://www.autosport.com/f1/news/grand-prix-gold-japan-1976-5080356/5080356/"
+   ],
+   "note": "Friday 22 and Sunday 24 October. The two other titles are also true."
+  },
+  "description 1, the weekend": {
+   "verdict": "NEEDS WORDING",
+   "opened": [
+    "https://www.autosport.com/f1/news/grand-prix-gold-japan-1976-5080356/5080356/",
+    "https://www.motorsportmagazine.com/archive/article/december-1976/34/japanese-grand-prix-4",
+    "https://www.tipo-mag.com/cdn/2026/07/IMG_9779.JPEG",
+    "https://car-me.jp/ahead/articles/9945",
+    "https://www.formula1.com/en/results/1976/races/373/japan/race-result",
+    "https://www.formula1.com/en/results/1976/races/373/japan/starting-grid"
+   ],
+   "note": "Every sentence holds except the last words; see faults."
+  },
+  "description 2, one-source claims": {
+   "verdict": "NEEDS WORDING",
+   "opened": [
+    "https://www.autosport.com/f1/news/grand-prix-gold-japan-1976-5080356/5080356/",
+    "https://motorz.jp/race/101176/",
+    "https://www.as-web.jp/f1/182204/2",
+    "https://car-me.jp/ahead/articles/9945"
+   ],
+   "note": "All true: December 2012, both men as guests, leak, fear, answer. One sentence must be added; see faults."
+  },
+  "description 3, the cause": {
+   "verdict": "NEEDS WORDING",
+   "opened": [
+    "https://www.autosport.com/f1/news/grand-prix-gold-japan-1976-5080356/5080356/",
+    "https://www.wjsm.co.jp/article/race/a1203",
+    "https://car-me.jp/ahead/articles/9945"
+   ],
+   "note": "Disputed: right. Kojima: not strong enough; Hasemi: the suspension mounting; that weekend a breakage or puncture. 'Blamed' is too strong for Merzario."
+  },
+  "description, sources and notes": {
+   "verdict": "NEEDS WORDING",
+   "opened": [
+    "https://www.autosport.com/f1/news/grand-prix-gold-japan-1976-5080356/5080356/",
+    "https://www.motorsportmagazine.com/archive/article/december-1976/34/japanese-grand-prix-4",
+    "https://car-me.jp/ahead/articles/9945",
+    "https://www.tipo-mag.com/nakaji_column011/",
+    "https://www.as-web.jp/f1/182204/2",
+    "https://motorsports.jaf.or.jp/results/search/1976/race/1976-9999-41",
+    "https://motorz.jp/race/101176/"
+   ],
+   "note": "All links open. The link for the unpaid help does not carry Hasemi's words. Engine sound line still to be filled in."
+  },
+  "caption": {
+   "verdict": "NEEDS WORDING",
+   "opened": [
+    "https://www.autosport.com/f1/news/grand-prix-gold-japan-1976-5080356/5080356/",
+    "https://car-me.jp/ahead/articles/9945",
+    "https://www.tipo-mag.com/nakaji_column011/"
+   ],
+   "note": "Wreck, sheet of aluminium and help are true. The leak sentence follows lines 9 and 14."
+  },
+  "pinned comment, question": {
+   "verdict": "NEEDS WORDING",
+   "opened": [
+    "https://car-me.jp/ahead/articles/9945"
+   ],
+   "note": "Same fault as line 15."
+  },
+  "pinned comment, fastest lap": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.formula1.com/en/results/1976/races/373/japan/fastest-laps",
+    "https://www.ultimatecarpage.com/txt/6412/2/Kojima-KE007-Cosworth.html",
+    "https://www.motorsportmagazine.com/archive/article/february-2001/32/big-in-japan-2"
+   ],
+   "note": "Formula1.com lists Laffite, 1:19.970. Ultimatecarpage reports a press release calling Hasemi's lap a timing mistake, though it adds that the lap was still listed as his."
+  }
+ },
+ "faults": [
+  "Lines 9, 14 and 15 together, heaviest. The cut blames a living man for hiding a danger, and leaves out that the driver says he knew the car was not right. Line 14, replace the voice with \"The driver says he didn't know. But he says he knew the car wasn't right, and honestly didn't want to drive it. Thinking of everyone who'd helped, he couldn't refuse.\" Signs: HE DIDN'T KNOW ABOUT THE LEAK. Then HE KNEW THE CAR WASN'T RIGHT. Then HE COULDN'T REFUSE.",
+  "Line 15, voice, sign and shot 30. Replace \"Would you have told him?\" with \"Would you have raced it?\" Sign: WOULD YOU RACE IT? Take the mechanic and the fuel can out of shot 30.",
+  "Line 9, voice, stamp and shot 20. Replace the line with \"Fuelling it, the chief mechanic notices something, a magazine reports. He says he first told the driver thirty-six years later.\" Shot 19 stamps: REPORTED and REENACTMENT. Take the driver out of shot 20.",
+  "Line 12, voice and sign. Replace \"the last car still running\" with \"last of the cars still running\". Sign: 11TH. LAST OF THE FINISHERS.",
+  "Line 4, voice and signs. Replace \"the team says a spare is ready\" with \"the team says a spare body is ready to build up\". Signs: SPARE BODY: READY TO BUILD UP, then SPARE BODY: 1 SHEET.",
+  "Line 6, voice, and shot 12. Replace \"But mechanics from nearby garages walk in and help.\" with \"Still, mechanics from nearby garages gather to help.\" In shot 12 others are already working.",
+  "Line 13, sign only. Replace ON STAGE, 2012 with AT A TALK, 2012.",
+  "Description, paragraph 1. Replace \"the last car still running\" with \"last of the cars still running\".",
+  "Description, paragraph 2. After the sentence ending \"December 2012.\" add \"Hasemi said there that he had not known about the leak, but knew the car was not right.\"",
+  "Description, paragraph 3. Autosport says Merzario thought the crash could be explained by an overtaking attempt. Replace \"another driver blamed an overtaking attempt\" with \"another driver thought an overtaking attempt could explain it\".",
+  "Description, sources. The autosport web page says the help was unpaid in its own words; Hasemi's quote is in Motorz. Replace the line \"The unpaid help, autosport web (Japanese): https://www.as-web.jp/f1/182204/2\" with \"The unpaid help, Hasemi quoted in Motorz (Japanese): https://motorz.jp/race/101176/\" and add \"The car that would not go straight, autosport web (Japanese): https://www.as-web.jp/f1/182204/2\".",
+  "Caption. Replace \"36 years later, by his own account, the chief mechanic told the driver what he had noticed before the start.\" with \"The chief mechanic says he first told the driver about a small fuel leak 36 years later. The driver says he already knew the car wasn't right.\"",
+  "Pinned comment, question. Replace \"Would you have told the driver before the start, or 36 years later?\" with \"The driver says he knew the car wasn't right, but couldn't refuse everyone who had helped. Would you have raced it?\""
+ ],
+ "unresolved": [
+  "Car Graphic 1998 to 2000, cited by Japanese Wikipedia for the same leak, is not read: it may show the leak was in print before 2012. With 'He says he first told' the script does not depend on it.",
+  "Why the chief mechanic did not tell the driver, and whether he told anyone else: not found. It must not be implied."
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "gate": "editor",
+ "reviewer": "shorts-retention-editor",
+ "date": "2026-12-27",
+ "verdict": "SEND BACK",
+ "fingerprint": "4b889de8bfb213ae04dfb3bef66403b48a929fd5373c43389c8118d77875d431",
+ "lines": {
+  "1": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/",
+    "https://motor-fan.jp/article/35655/"
+   ],
+   "note": "Unchanged. Speed and repeated apologies are on the page, credited to Option."
+  },
+  "2": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.topgear.com/car-news/modified/meet-man-who-attempted-200mph-a-british-motorway",
+    "https://motor-fan.jp/article/157447/",
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/"
+   ],
+   "note": "Unchanged. Arrest, the RB26 Supra as a different car, and the Italian track."
+  },
+  "3": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/",
+    "https://www.topgear.com/car-news/modified/meet-man-who-attempted-200mph-a-british-motorway"
+   ],
+   "note": "Unchanged. Century V12, two turbos."
+  },
+  "4": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/"
+   ],
+   "note": "Unchanged. The small front radiator was added over high-speed water temperature."
+  },
+  "5": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/"
+   ],
+   "note": "Unchanged. Overheating above 350 km/h, credited."
+  },
+  "6": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/"
+   ],
+   "note": "Unchanged. 107 is his quote, he goes out again, five listed speeds all over 350 km/h."
+  },
+  "7": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/",
+    "https://www.topgear.com/car-news/modified/meet-man-who-attempted-200mph-a-british-motorway",
+    "https://car-me.jp/articles/8355"
+   ],
+   "note": "Checked again. Option: goal 380, apologies for not achieving the record. The new sign is supported: Top Gear and Car Prime both give 400. DISPUTED is the right stamp, and the voice credits 236 to Option."
+  },
+  "8": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/"
+   ],
+   "note": "Unchanged. He suspects another cause and promises to try again."
+  },
+  "9": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://topsecret-jpn.com/about/",
+    "https://carview.yahoo.co.jp/news/detail/d966a7b164477d8a50eecad9376e37dcad71187a/"
+   ],
+   "note": "Unchanged. 2013 from the company, revenge match from Option's replay text."
+  },
+  "10": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://motor-fan.jp/article/35655/",
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/"
+   ],
+   "note": "Unchanged. 377.246 km/h lies between 358.22 and 380."
+  },
+  "11": {
+   "verdict": "NEEDS WORDING",
+   "opened": [
+    "https://www.topgear.com/car-news/modified/meet-man-who-attempted-200mph-a-british-motorway",
+    "https://www.pressreader.com/uk/top-gear-uk/20200130/281977494603314"
+   ],
+   "note": "The wish for 400 km/h in his R35 is there. The year of the conversation is not. Top Gear's web page is dated 20 August 2020 and says the feature first ran in the magazine; PressReader files the magazine feature under 30 January 2020 in its address, so he may have said it in 2019. 2020 is safe as the year of publication, not as the year he told them. 'No verified record' still holds: a new search on 2026-12-27 showed no such run."
+  }
+ },
+ "faults": [
+  "Line 11, accuracy: 'In 2020, he told Top Gear' dates the conversation, but the sources only date the publication, and the magazine version seems to be from January 2020. I missed this in round 1. Rewrite the first sentence: \"In 2020, Top Gear reported he wants 249 miles an hour.\" The rest of the line stays. One spoken word fewer, 215 in all, no new fact. The sign can stay: HIS WORDS, TOP GEAR, 2020 names the publication."
+ ],
+ "unresolved": [],
+ "scores": {
+  "hook": 9,
+  "clarity": 8,
+  "escalation": 8,
+  "payoff": 8,
+  "next_one": 8
+ },
+ "notes": {
+  "basis": "Scored afresh. Scores are my judgement, not measured results.",
+  "hook": "Speed against apology, understood at once.",
+  "clarity": "Many figures, each tied to a mark on screen. Line 7's small 400 km/h must stay clearly smaller than 236, or a muted viewer may take it for the target.",
+  "escalation": "Worry, overheating, more runs, the miss, the return. Line 8 is quiet but short.",
+  "payoff": "Line 7 answers the hook, line 10 adds the near miss.",
+  "next_one": "8, only just. The film now ends on an open question and line 11 is 45 spoken words instead of 50. It still names no next story and no date, so this is the weakest part.",
+  "did_not_open": [
+   "https://www.motor1.com/news/243895/toyota-supra-v12-video/ (403)"
+  ],
+  "pressreader": "Read through a page reader. The text has no date; the date comes from the address."
+ }
+}

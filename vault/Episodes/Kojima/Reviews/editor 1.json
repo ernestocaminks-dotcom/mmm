@@ -1,0 +1,228 @@
+{
+ "gate": "editor",
+ "reviewer": "shorts-retention-editor",
+ "date": "2027-01-01",
+ "verdict": "SEND BACK",
+ "fingerprint": "",
+ "lines": {
+  "1": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.autosport.com/f1/news/grand-prix-gold-japan-1976-5080356/5080356/",
+    "https://www.motorsportmagazine.com/archive/article/december-1976/34/japanese-grand-prix-4"
+   ],
+   "note": "Crash in Friday afternoon practice, race on Sunday. Straight off on the outside, front wheels sliding, into foam blocks on a steel barrier, left front corner hit."
+  },
+  "2": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.motorsportmagazine.com/archive/article/december-1976/34/japanese-grand-prix-4",
+    "https://www.autosport.com/f1/news/grand-prix-gold-japan-1976-5080356/5080356/",
+    "https://www.wjsm.co.jp/article/race/a1177"
+   ],
+   "note": "Fourth fastest in the first session; first Formula 1 appearance. Kojima says he founded the firm after going home to Kyoto. Motor Sport says the car was built in a small factory beside the Fuji gates: 'from Kyoto' describes the team, not where the car was built."
+  },
+  "3": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.motorsportmagazine.com/archive/article/december-1976/34/japanese-grand-prix-4",
+    "https://www.as-web.jp/f1/182204/2"
+   ],
+   "note": "Driver out without injuries; very serious monocoque damage."
+  },
+  "4": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.autosport.com/f1/news/grand-prix-gold-japan-1976-5080356/5080356/"
+   ],
+   "note": "One report, credited aloud. It let it be known a spare was ready; bystanders that evening found a single sheet of aluminium just being folded."
+  },
+  "5": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://car-me.jp/ahead/articles/9945"
+   ],
+   "note": "His own later words; credited."
+  },
+  "6": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.tipo-mag.com/nakaji_column011/",
+    "https://www.as-web.jp/f1/182204/2",
+    "https://motorz.jp/race/101176/"
+   ],
+   "note": "Neighbouring garages helped. The driver's own words about no pay are only in Motorz; autosport web says 'without pay' in its own voice."
+  },
+  "7": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.speedshopkubo.com/blog/9/",
+    "https://www.tipo-mag.com/nakaji_column011/",
+    "https://www.autosport.com/f1/news/grand-prix-gold-japan-1976-5080356/5080356/"
+   ],
+   "note": "Kubo: no sleep Friday and Saturday night; Tipo: two nights; Autosport: work seen through Saturday."
+  },
+  "8": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://car-me.jp/ahead/articles/9945",
+    "https://www.autosport.com/f1/news/grand-prix-gold-japan-1976-5080356/5080356/"
+   ],
+   "note": "40 hours after the crash; back on Sunday morning."
+  },
+  "9": {
+   "verdict": "NEEDS WORDING",
+   "opened": [
+    "https://car-me.jp/ahead/articles/9945"
+   ],
+   "note": "The magazine says he noticed it at the refuelling before the race. It does not say he was the one fuelling, which 'Fuelling it, he noticed' says. That he told the driver for the first time in December 2012 is supported."
+  },
+  "10": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.motorsportmagazine.com/archive/article/december-1976/34/japanese-grand-prix-4",
+    "https://motorsports.jaf.or.jp/results/search/1976/race/1976-9999-41"
+   ],
+   "note": "Friday morning's 1:13.88 still good for tenth; very bad weather at the start."
+  },
+  "11": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.motorsportmagazine.com/archive/article/february-2001/32/big-in-japan-2",
+    "https://car-me.jp/ahead/articles/9945",
+    "https://www.as-web.jp/f1/182204/2"
+   ],
+   "note": "His own account, repeated in three places; one witness, credited."
+  },
+  "12": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://motorsports.jaf.or.jp/results/search/1976/race/1976-9999-41",
+    "https://www.formula1.com/en/results/1976/races/373/japan/race-result"
+   ],
+   "note": "11th with 66 laps; everyone below is a retirement."
+  },
+  "13": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://car-me.jp/ahead/articles/9945"
+   ],
+   "note": "A little petrol was leaking; during the race he was nervous it would catch fire. One article, his words."
+  },
+  "14": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://car-me.jp/ahead/articles/9945",
+    "https://www.as-web.jp/f1/182204/2"
+   ],
+   "note": "Did not know; had not wanted to drive because he knew it was not a proper car; could not, thinking of everyone's feelings. 'Everyone who'd worked on it' is our reading of 'everyone', supported by autosport web. A paraphrase: no quotation marks on signs."
+  },
+  "15": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [],
+   "note": "A question, no claim."
+  }
+ },
+ "faults": [
+  {
+   "weight": 1,
+   "line": 2,
+   "fault": "5.7 seconds of background at 0:03 to 0:09, the same place where the Supra Short lost most people. Name, size, town, first race, morning and position arrive before we know whether the driver is hurt. This is where I swipe.",
+   "fix": "Swap lines 2 and 3. Line 2: \"The driver is unhurt. But the metal body that holds the car together is wrecked.\" Line 3: \"That morning, the car was fourth fastest. At this small Kyoto team's first Formula 1 race.\" Shots then run 1, 5, 6, 2, 3, 4, and shot 7 (the roof of the estate car) opens line 4, which is also the order in Autosport. KOJIMA goes on the sign, not in the voice."
+  },
+  {
+   "weight": 2,
+   "line": 9,
+   "fault": "Accuracy and payoff. 'Fuelling it, he noticed' makes him the man with the fuel, which the page does not say, and the word and the sound of fuel give the leak away 13 seconds early. The credit cuts the sentence in two, and it is not plain that the driver was kept in the dark.",
+   "fix": "\"Before the race, the chief mechanic says, he noticed something. The driver didn't hear about it for thirty-six years.\" Shot 19: he stops beside the car and looks at something below the frame; no fuel can and no fuel sound here. Shot 30: he stands by the cockpit without a fuel can."
+  },
+  {
+   "weight": 3,
+   "line": 13,
+   "fault": "'What he'd noticed, the mechanic says, was' and then 'He says': two credits and a backwards sentence on the payoff. 'He'd feared a fire' blurs in a synthetic voice.",
+   "fix": "\"In 2012, on stage, the mechanic tells him: the car was leaking a little fuel. All race, he was afraid of fire.\" 'Tells him' carries the credit for both sentences. Say them as one thought."
+  },
+  {
+   "weight": 4,
+   "line": 14,
+   "fault": "Two 'he says' in a row; 'couldn't refuse everyone' is stiff and is heard as refusing people.",
+   "fix": "\"The driver says he didn't know. And that he hadn't wanted to drive, but couldn't say no to everyone who'd worked on it.\""
+  },
+  {
+   "weight": 5,
+   "line": 15,
+   "fault": "Told when? We have just been on a stage in 2012, so 'told him' is unclear and the argument is lost.",
+   "fix": "\"Would you have told him before the start?\" Sign: TELL HIM BEFORE THE START?"
+  },
+  {
+   "weight": 6,
+   "line": 1,
+   "fault": "Muted, the first second says RACE DAY: SUNDAY over a crash, so it reads as a crash in the race. TODAY: FRIDAY only comes about 2.5 seconds later.",
+   "fix": "Keep the voice. First frame sign: RACE: IN 2 DAYS. On 'Friday': TODAY: FRIDAY."
+  },
+  {
+   "weight": 7,
+   "line": 4,
+   "fault": "6.9 seconds, the longest line before the payoff, and 'tells it like this' is filler. 'Aluminium' is long and sounds odd to American ears.",
+   "fix": "\"One reporter writes: the team says a spare is ready. That evening, visitors look in. It's one sheet of metal.\" The sign may keep SPARE: 1 SHEET OF ALUMINIUM."
+  },
+  {
+   "weight": 8,
+   "line": 10,
+   "fault": "A newcomer does not know which lap, or why it 'counts'.",
+   "fix": "\"Friday's time is still good enough to start tenth. In heavy rain.\""
+  },
+  {
+   "weight": 9,
+   "line": 6,
+   "fault": "'Walk in' sounds as if nobody was called, but Kubo says Kojima phoned him. 'For no pay, the driver says' is clumsy. In the Texts, the link for the unpaid help is autosport web, where the driver is not quoted on it.",
+   "fix": "\"But mechanics from nearby garages come and help. Unpaid, the driver says.\" In the description, change that link to https://motorz.jp/race/101176/."
+  },
+  {
+   "weight": 10,
+   "line": 3,
+   "fault": "Shot 6 hangs all the wheels on the metal body. The pages support damage to its left front corner, not that the rear wheels are fixed to it.",
+   "fix": "Shot 6: front wheels, seat and engine attach to one metal body; its left front corner folds."
+  }
+ ],
+ "unresolved": [],
+ "scores": {
+  "hook": 8,
+  "clarity": 7,
+  "escalation": 7,
+  "payoff": 8,
+  "next_one": 7
+ },
+ "rewrite": {
+  "spoken_words": 205,
+  "seconds_at_3_5": 58.6,
+  "lines": {
+   "1": "This car is supposed to race on Sunday. It's Friday.",
+   "2": "The driver is unhurt. But the metal body that holds the car together is wrecked.",
+   "3": "That morning, the car was fourth fastest. At this small Kyoto team's first Formula 1 race.",
+   "4": "One reporter writes: the team says a spare is ready. That evening, visitors look in. It's one sheet of metal.",
+   "5": "The chief mechanic later said he thought their race was over.",
+   "6": "But mechanics from nearby garages come and help. Unpaid, the driver says.",
+   "7": "They work through Friday night, Saturday, and Saturday night.",
+   "8": "About forty hours after the crash, the car is back.",
+   "9": "Before the race, the chief mechanic says, he noticed something. The driver didn't hear about it for thirty-six years.",
+   "10": "Friday's time is still good enough to start tenth. In heavy rain.",
+   "11": "Out there, the driver says, it won't go straight.",
+   "12": "He finishes eleventh, the last car still running.",
+   "13": "In 2012, on stage, the mechanic tells him: the car was leaking a little fuel. All race, he was afraid of fire.",
+   "14": "The driver says he didn't know. And that he hadn't wanted to drive, but couldn't say no to everyone who'd worked on it.",
+   "15": "Would you have told him before the start?"
+  },
+  "note": "New numbering: old lines 2 and 3 have changed places. Lines 1, 5, 7, 8, 11 and 12 are unchanged."
+ },
+ "notes": {
+  "basis": "Scores and swipe points are my judgement as an editor, not measured results.",
+  "swipe": "0:03 to 0:09 (line 2) first; then 0:33 to 0:37 (line 9), where the credit stumbles.",
+  "secret": "Opened at about 0:33, just before the start answers the first question: early enough, because 'will it start' carries the first half. Opening it earlier would weaken the sheet of metal.",
+  "pictures": "All 30 shots can be drawn and they vary. Like the Jimny: last shot returns to the first frame. Like Nagata 2 and 3: a results board (shots 4 and 21). Neither is a fault; do not add a third board. Shot 24 may use the low evening sun that Autosport describes instead of invented steam.",
+  "texts": "Title, captions and pinned comment hold against the pages opened, apart from the link in fault 9. The fastest-lap paragraph was not checked beyond JAF's 1:19.970 and Motorz.",
+  "sources": "Autosport refused a direct download (403). The page was read live through the web reader; the full wording was read in the researcher's saved copy. All other listed pages opened directly. The museum panel's photos were not read.",
+  "single_source": "Lines 4, 5, 9, 13 and 14 each rest on one page. The credits must stay aloud.",
+  "independence": "Research labels were supplied with the task; verdicts here come from the pages. No facts review was read."
+ }
+}

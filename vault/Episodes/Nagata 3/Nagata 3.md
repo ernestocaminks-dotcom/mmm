@@ -2,26 +2,26 @@
 type: "episode"
 title: "The Apology at 222 mph"
 series: "Smokey Nagata"
-stage: "1 Topic"
-owner: "Trend Scout"
-waiting_on: "Orchestrator"
-next_step: "Starts after Nagata 2 has an approved script"
-rejections: 0
-retention_pass:
-accuracy_pass:
-script_approved:
-quality_pass:
-video_approved:
-published:
-video_url:
-views:
-views_note:
+stage: "9 Published"
+owner: "Publisher"
+waiting_on: "Publisher"
+next_step: "Views again at 7 days (4 January)"
+rejections: 7
+retention_pass: 2026-12-27
+accuracy_pass: 2026-12-27
+script_locked: 2026-12-27
+quality_pass: 2026-12-28
+video_approved: "2026-12-28"
+published: "2026-12-28"
+video_url: "https://www.youtube.com/shorts/361hTfJJPo0"
+views: 20042
+views_note: "YouTube, from 1Social, read 2027-01-01 09:17 UTC, 4 days after posting (the 48-hour reading was missed: usage limit). 338 likes. Instagram 1,681 views, 47 likes. TikTok not reported"
 engaged_views:
 stayed_pct:
 avg_viewed_pct:
 subs_gained:
 legacy: false
-updated: 2026-12-25
+updated: "2026-12-28"
 ---
 # Nagata 3: The Apology at 222 mph
 

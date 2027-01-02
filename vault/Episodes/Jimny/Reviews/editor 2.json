@@ -1,0 +1,105 @@
+{
+ "gate": "editor",
+ "reviewer": "shorts-retention-editor",
+ "date": "2026-12-29",
+ "verdict": "SEND BACK",
+ "fingerprint": "81651a55180b17d3d5adbb4c21b8f5ee34de8bc062f278fa739e557e4936f7f0",
+ "lines": {
+  "1": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://driver-web.jp/articles/detail/27867/3/1/1"
+   ],
+   "note": "Dropped his sedan, told him to look, one rope. Credit follows at once."
+  },
+  "2": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.mikipress.com/m-base-archive/2020/05/94-1.html"
+   ],
+   "note": "First kei four-wheel drive, Hope, sales poor."
+  },
+  "3": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://driver-web.jp/articles/detail/27867"
+   ],
+   "note": "'No need to work, sit still in Tokyo' is what the page says. Loss is in the same passage."
+  },
+  "4": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://driver-web.jp/articles/detail/27867"
+   ],
+   "note": "His account, credited."
+  },
+  "5": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://driver-web.jp/articles/detail/27867"
+   ],
+   "note": "Thought the claim untrue; stayed at a hot spring at the foot. True; the fault is that 'Ono's' has no noun."
+  },
+  "6": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://driver-web.jp/articles/detail/27867"
+   ],
+   "note": "Seen later on 8 mm film, cicada comparison his. Credit covers both."
+  },
+  "7": {
+   "verdict": "NEEDS WORDING",
+   "opened": [
+    "https://driver-web.jp/articles/detail/27867/2/1/1",
+    "https://president.jp/articles/-/102878?page=3"
+   ],
+   "note": "Page 2: he asked the president to buy the design and got an OK. The talking round on that page is about getting the car made. Forecasts and the 500 sign are supported."
+  },
+  "8": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://driver-web.jp/articles/detail/27867/3/1/1"
+   ],
+   "note": "Main ground for thinking it would sell is the ditch; snow country cars follow in the same answer."
+  },
+  "9": {
+   "verdict": "NEEDS WORDING",
+   "opened": [
+    "https://www.smmfound.suzuki/founder/",
+    "https://president.jp/articles/-/102878?page=4",
+    "https://driver-web.jp/articles/detail/27867/2/1/1",
+    "https://driver-web.jp/articles/detail/27867/4/1/1",
+    "https://www.suzuki.co.jp/release/a/2025/0130/pdf/press_information.pdf"
+   ],
+   "note": "1970, 4,926 in Japan, 150 and the loss paid back are supported. 'They' does not say whose forecast it was."
+  },
+  "10": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.mikipress.com/m-base-archive/2020/05/94-1.html"
+   ],
+   "note": "Mitsubishi approached first, showed no interest. I read the near-identical JAHFA text in round 1."
+  }
+ },
+ "faults": [
+  "Line 9 and shots 25 to 29, about 0:44 to 0:51: Yes, there are too many signs. Five shots and six messages sit on about six seconds of speech. Over shots 28 and 29 the voice is still explaining 150 while the screen says LOSS PAID BACK and 3.5 MILLION REACHED, so a viewer with sound loses both. The loss set up in line 3 is then never clearly closed. 'They' also has no owner: Japan, or Suzuki? Rewrite: \"Reworked, it becomes the Suzuki Jimny. In 1970, Japan buys nearly five thousand, not the 150 he says his engineers expected. He says the Jimny paid back that American loss.\" Put the last sentence on shot 28 with LOSS PAID BACK, HIS WORDS. Cut shot 29 with the 3.5 million sign, and the small sign SUZUKI'S OWN ENGINE; both facts are in the description already.",
+  "Line 7, about 0:31: 'Talked his company into buying' says it resisted. By his account he asked and the president agreed; the persuading came later, over making the car. This was my own rewrite in round 1, and it was wrong. Rewrite: \"He got his company to buy the design. As he tells it, his engineers expected about 150 sales a year, and he expected 300. A month.\"",
+  "Line 5, about 0:21: \"He doubted Ono's could climb\" trips the ear: after a line about every car, 'Ono's' has no noun and a newcomer waits for one. Rewrite: \"By his own account, he doubted Ono's car could climb high up Mount Fuji, and stayed below in a hot spring.\"",
+  "Title: The ditch rests on his word alone, so the title should not state it as fact. This too was my wording. Rewrite: \"The Ditch Story Behind the First Suzuki Jimny\"",
+  "Description, 500 a month: In the book he vows to sell 500 a month. That is not a forecast. Rewrite: \"His autobiography, as quoted by his biographer, has him vowing to sell 500 a month.\""
+ ],
+ "unresolved": [],
+ "scores": {
+  "hook": 9,
+  "clarity": 7,
+  "escalation": 8,
+  "payoff": 7,
+  "next_one": 8
+ },
+ "notes": {
+  "basis": "Scores are my judgement as an editor, not measured results.",
+  "length": "With these rewrites the script is about 199 words, near 57 seconds.",
+  "next_one": "8 for a question people can answer and a loop into the first frame. It gives a reason to comment or replay, not a promised next story; that is the honest limit until one is chosen.",
+  "independence": "I read the facts round 2 faults before finishing. I checked the two spoken ones on the interview pages myself."
+ }
+}

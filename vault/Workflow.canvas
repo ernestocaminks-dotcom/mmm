@@ -34,7 +34,7 @@
    "y": 300,
    "width": 340,
    "height": 180,
-   "text": "## 4 Script review\n\n**Retention Editor, then Researcher**\n\nFirst: where would a viewer leave? Then: is every line true?"
+   "text": "## 4 Script review\n\n**Researcher and Script Editor, separately**\n\nIs every line true? Where would a viewer leave? Faults are fixed and checked again."
   },
   {
    "id": "1787f2bc55c45e91",
@@ -43,7 +43,7 @@
    "y": 300,
    "width": 340,
    "height": 180,
-   "text": "## 5 Script approval\n\n**Ernesto**\n\nA yes in chat, or changes.",
+   "text": "## 5 Script lock\n\n**Orchestrator**\n\nOnly when both gates are open.",
    "color": "3"
   },
   {
@@ -71,7 +71,7 @@
    "y": 600,
    "width": 340,
    "height": 180,
-   "text": "## 8 Video approval\n\n**Ernesto**\n\nWatches and listens. A yes in chat, or changes.",
+   "text": "## 8 Video approval\n\n**Ernesto**\n\nWatches and listens. A yes posts that exact video and package.",
    "color": "3"
   },
   {

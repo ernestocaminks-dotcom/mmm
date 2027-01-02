@@ -1,0 +1,100 @@
+{
+ "gate": "facts",
+ "reviewer": "shorts-researcher",
+ "date": "2026-12-27",
+ "verdict": "PASS",
+ "fingerprint": "e99027c6aa5ea04dc7b07c87a53acf7d9e99ab919201d11edae84cd05df2c6e6",
+ "lines": {
+  "1": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/",
+    "https://motor-fan.jp/article/35655/"
+   ],
+   "note": "F1, F4, F5, F12, F13. 358.22 km/h = 222.588 mph. Option describes repeated apologies to all the staff. Palms together is not in the report: REENACTMENT must stay. All listed pages opened in round 3."
+  },
+  "2": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.topgear.com/car-news/modified/meet-man-who-attempted-200mph-a-british-motorway",
+    "https://motor-fan.jp/article/157447/",
+    "https://topsecret-jpn.com/about/",
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/"
+   ],
+   "note": "F12, F13, F33, F38; Nagata 2 F4, F23. Arrest, 1998, earlier gold RB26 Supra and 12.648 km lap found on the pages. All listed pages opened in round 3."
+  },
+  "3": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/",
+    "https://www.topgear.com/car-news/modified/meet-man-who-attempted-200mph-a-british-motorway"
+   ],
+   "note": "F24, F25. Century V12, two turbos. All listed pages opened in round 3."
+  },
+  "4": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/"
+   ],
+   "note": "F17. Small front radiator added because of high-speed water temperature. All listed pages opened in round 3."
+  },
+  "5": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/"
+   ],
+   "note": "F10, F14. 350 km/h = 217.480 mph. All listed pages opened in round 3."
+  },
+  "6": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/"
+   ],
+   "note": "F9, F10, F14, F15, F16. 107 degrees, about 85 planned, back on track, five speeds above 350, third highest. All listed pages opened in round 3."
+  },
+  "7": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/",
+    "https://topsecret-jpn.com/wp-content/uploads/ts8012v-supra-03.jpg",
+    "https://www.topgear.com/car-news/modified/meet-man-who-attempted-200mph-a-british-motorway"
+   ],
+   "note": "F2, F4, F6, F7. 380 is Option's target (236.121 mph); Top Gear gives 400 and the car door in Option's photograph reads NARDO 400. The sign states both. All listed pages opened in round 3."
+  },
+  "8": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/"
+   ],
+   "note": "F20, F23. Both are his quoted words. All listed pages opened in round 3."
+  },
+  "9": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://topsecret-jpn.com/about/",
+    "https://carview.yahoo.co.jp/news/detail/d966a7b164477d8a50eecad9376e37dcad71187a/",
+    "https://news4cars.wordpress.com/2013/03/30/377-kmh-in-20-54-sec-top-secrets-gtr-r35-sets-speed-redord-in-nardo-italy/"
+   ],
+   "note": "F42, F43, F62. 2013 in the company history, revenge match in Option's replay text. All listed pages opened in round 3."
+  },
+  "10": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://motor-fan.jp/article/35655/",
+    "https://news4cars.wordpress.com/2013/03/30/377-kmh-in-20-54-sec-top-secrets-gtr-r35-sets-speed-redord-in-nardo-italy/",
+    "https://topsecret-jpn.com/about/",
+    "https://topsecret-jpn.com/projects-archive/ts8012v-supra/"
+   ],
+   "note": "F4, F6, F7, F44, F45, F46. 377.246 km/h = 234.410 mph. All listed pages opened in round 3."
+  },
+  "11": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.topgear.com/car-news/modified/meet-man-who-attempted-200mph-a-british-motorway"
+   ],
+   "note": "F59. Top Gear published the 400 km/h (249 mph) goal on 20 August 2020, so the new wording is right without dating the interview. 400 km/h = 248.548 mph. The words are his, so HIS WORDS stands. Searched again on 2026-12-27: no reported 400 km/h run found. Search again just before publishing. All listed pages opened in round 3."
+  }
+ },
+ "faults": [],
+ "unresolved": []
+}

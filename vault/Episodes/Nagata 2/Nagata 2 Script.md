@@ -5,9 +5,9 @@ episode: "[[Nagata 2]]"
 # Nagata 2 Script
 
 > [!important] Locked
-> Approved and locked by Ernesto on 2026-12-25. Nobody changes a word, sign or stamp without Ernesto's yes in chat.
+> Approved and locked by Ernesto on 2026-12-25. Line 7 was replaced with Ernesto's approval on 2026-12-26 and is locked again. Nobody changes a word, sign or stamp without Ernesto's yes in chat.
 
-Final script: the ninth draft, approved and locked on 2026-12-25. It replaces every earlier draft. Those are kept in the git history, and [[Nagata 2 Feedback]] quotes parts of them. 224 written words, 245 spoken: 70.0 seconds at 3.5 words a second, with 130 in line 1 read as "one-thirty".
+Final script: the ninth draft, approved and locked on 2026-12-25. It replaces every earlier draft. Those are kept in the git history, and [[Nagata 2 Feedback]] quotes parts of them. 223 written words, 244 spoken: 69.7 seconds at 3.5 words a second, with 130 in line 1 read as "one-thirty".
 
 | # | Narration | Facts | Picture | Camera | On-screen text | Sound |
 |---|---|---|---|---|---|---|
@@ -17,7 +17,7 @@ Final script: the ninth draft, approved and locked on 2026-12-25. It replaces ev
 | 4 | Another report says 197. He remembers more. We found no proof of 200. | F18, F19, F20, F21 | Road markings blur past. On a scoreboard, Top Gear's 194 is already lit, with DISPUTED up from the start. 197 flips up beside it as the voice says it. The 200 stays dark. | Locked on the numbers, slow push | REPORTED TOP SPEEDS, MPH: 194 (TOP GEAR) / 197 (CAR) / 200? Stamp: DISPUTED | Engine held under the numbers, cut dead on "200" |
 | 5 | Then three police cars surround him, Option magazine reports. He's arrested. | F22, F23 | The mirror fills with blue. Three cars close in around the Supra. | Mirror close-up, then a high shot | THREE POLICE CARS. Stamp: REPORTED, OPTION AND MAX POWER | Silence, then sirens |
 | 6 | And he drives himself to the station, he says, with a policewoman in the passenger seat. | F24 | The gold Supra at a gentle pace, an officer in the passenger seat, both looking straight ahead. | Two-shot through the windscreen | Stamp: HIS WORDS | A very quiet car |
-| 7 | Option says police took the camera tape, in a Japanese format Britain couldn't easily check. He says it showed over 186 miles an hour. | F30, F31, F32 | A small camera in the cabin, a gloved hand lifts out the tape. The tape is held beside a machine with a different slot. Nobody reacts and no speed paper is in the shot. | From the camera to the tape, hold on the tape for the speed | First sentence: stamp REPORTED, OPTION. Second sentence: 300+ KM/H = 186+ MPH, stamp HIS WORDS | Tape click, soft static |
+| 7 | Option says police seized a camera tape. He says it showed over 186 miles an hour. Other reports say a tape was hidden. | F30, F31, F32, F56 | A small camera in the cabin, a gloved hand lifts out the tape. The tape is held beside a machine with a different slot. Then a hard cut to a separate shot with no police: one tape slides into shadow, no face. Never a second tape. | From the camera to the tape, hold on the tape for the speed, then the separate shot | First sentence: JAPANESE FORMAT, HARD TO CHECK, stamp REPORTED, OPTION. Second sentence: 300+ KM/H = 186+ MPH, stamp HIS WORDS. Third sentence, from its first frame to its last: HIDDEN TAPE? Stamp: DISPUTED, DIARIOMOTOR / CAR THROTTLE | Tape click, soft static |
 | 8 | In a near-freezing cell, he says, he wondered how many years he'd get. | F25, F27 | Small concrete room, he sits in his jacket. The shadow of the window bars becomes a row of tally marks. | Slow pull back | HOW MANY YEARS? Stamp: HIS WORDS | Door, silence |
 | 9 | In court, police said they stopped him at 130, Max Power reports. It says the dashboard reading came first. | F1, F2, F3, F45, F50, F52 | The courtroom from part 1. The magazine page from the opening fills the front of the frame: 130. Then an empty folder falls open. | The same angle as the end of part 1, then push to the folder | DASHBOARD READING, 310 KM/H (ABOUT 193 MPH, OUR CONVERSION): BEFORE THE STOP. POLICE IN COURT, 130 MPH: WHEN STOPPED. Stamp: REPORTED, MAX POWER. On the folder, held long enough to read: WE FOUND NO COURT RECORD | The page slap from the opening, then everything drops out |
 | 10 | The penalty? 190 pounds, with costs. And 28 days off the road. | F34, F35, F36, F37 | Notes and coins land on a counter. A calendar sheds 28 pages past a parked car. | Top view, then a slide to the calendar | £155 + £35 = £190. 28-DAY DRIVING BAN | Coins, page flutter |
@@ -32,14 +32,14 @@ It names the car, makes 310 km/h a dashboard reading before the number is heard,
 
 ## Limits for the Producer
 
-- **Length:** 245 spoken words is the limit. It holds only if 130 in line 1 is read as "one-thirty". Say "it reports" lightly, with the stress on 130.
+- **Length:** 245 spoken words is the limit; the script has 244. It holds only if 130 in line 1 is read as "one-thirty". Say "it reports" lightly, with the stress on 130.
 - **Dashboard figure:** 310 km/h is Max Power's reading of the car's display, never a verified speed. "About 193 mph" is our conversion (192.6) and must keep OUR CONVERSION on screen.
 - **Line 4:** 194 is Top Gear's reported figure and 197 is CAR's. DISPUTED and both names must stay. Never tie the 194 to the dashboard reading.
 - **The gap:** in Max Power's account, 310 km/h and 130 mph are two moments, the reading and then a later attempt (F52). Why only 130 was put to the court is unknown (F51). No picture may add an explanation, or show an officer testifying.
 - **Line 1 picture:** the magazine's staff pressed recall with the car stopped. The finger must not look like Nagata's.
 - **Line 5:** Max Power and Option tell the stop differently (F46, F47). Do not show either version of how it began as settled.
 - **Line 6:** his account only. HIS WORDS must stay (F24).
-- **Line 7:** the format is Option's and the speed is his. Max Power supports only the seizure, and Car Throttle says tapes were hidden from police (F30 to F32).
+- **Line 7:** the seizure and format are Option's, the speed is his. Who hid a tape, and whether there were two, is not known (F56). DISPUTED and both names stay on screen for the whole hidden-tape shot.
 - **Line 12:** the apology rests on one report, so the REPORTED stamp must stay (F44).
 
 ## Doubts that stay open

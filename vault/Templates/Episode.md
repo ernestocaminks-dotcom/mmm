@@ -9,7 +9,7 @@ next_step:
 rejections: 0
 retention_pass:
 accuracy_pass:
-script_approved:
+script_locked:
 quality_pass:
 video_approved:
 published:

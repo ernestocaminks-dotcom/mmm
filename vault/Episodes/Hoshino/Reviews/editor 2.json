@@ -1,0 +1,135 @@
+{
+ "gate": "editor",
+ "reviewer": "shorts-retention-editor",
+ "date": "2027-01-02",
+ "verdict": "PASS",
+ "fingerprint": "b14baf60ac631661382b42b1ac058fcfdd3868f93327875ec22341ee5d687528",
+ "lines": {
+  "1": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://web.motormagazine.co.jp/_ct/17258178",
+    "https://motorsports.jaf.or.jp/results/search/1985/race/1985-9999-89"
+   ],
+   "note": "Won: JAF. Anger: one publisher, credited aloud."
+  },
+  "2": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.motorsportmagazine.com/archive/article/november-1985/21/world-endurance-championship/"
+   ],
+   "note": "Stuck 'reported that conditions were absolutely undriveable'. The voice credits the man, the stamp the magazine, as accepted in Kojima for 'unpaid, the driver says'. The spin is picture only, stamped REPORTED."
+  },
+  "3": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://ameblo.jp/machinehero/entry-12624342780.html",
+    "https://motorsports.jaf.or.jp/results/search/1985/race/1985-9999-89",
+    "https://www.motorsportmagazine.com/archive/article/november-1985/21/world-endurance-championship/"
+   ],
+   "note": "11:00 on the ticket photo, 13:55 in JAF, 'the start was delayed' in Motor Sport."
+  },
+  "4": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.motorsportmagazine.com/archive/article/november-1985/21/world-endurance-championship/",
+    "https://www.as-web.jp/racing-on/687050",
+    "https://motorsports.jaf.or.jp/results/search/1985/race/1985-9999-89"
+   ],
+   "note": "226 laps planned, 62 run; cut to two hours or 76 laps. Nobody is named as deciding."
+  },
+  "5": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.motorsportmagazine.com/archive/article/november-1985/21/world-endurance-championship/",
+    "https://www.as-web.jp/racing-on/687050",
+    "https://www.racingsportscars.com/results/Fuji-1985-10-06.html"
+   ],
+   "note": "Collective decision; withdrawals at different laps. No order claimed between decision and pace car."
+  },
+  "6": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.motorsportmagazine.com/archive/article/november-1985/21/world-endurance-championship/",
+    "https://ameblo.jp/jkatais/entry-12617659300.html"
+   ],
+   "note": "Aquaplaning rain tyres; no deep-grooved tyres among the foreign teams. Bell's point at the prize-giving, credited to 'one of their drivers'."
+  },
+  "7": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.racingsportscars.com/results/Fuji-1985-10-06.html",
+    "https://www.motorsportmagazine.com/archive/article/november-1985/21/world-endurance-championship/",
+    "https://ameblo.jp/jkatais/entry-12617659300.html"
+   ],
+   "note": "Cars 27, 48, 85, 86. His tyres 'coped efficiently' where theirs aquaplaned: 'cope better' is fair."
+  },
+  "8": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://motorsports.jaf.or.jp/results/search/1985/race/1985-9999-89",
+    "https://www.racingsportscars.com/results/Fuji-1985-10-06.html",
+    "https://www.as-web.jp/racing-on/687050"
+   ],
+   "note": "Third behind two works Porsches, both 0 laps; he led."
+  },
+  "9": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.racingsportscars.com/results/Fuji-1985-10-06.html",
+    "https://motorsports.jaf.or.jp/results/search/1985/race/1985-9999-89",
+    "https://web.motormagazine.co.jp/_ct/17258178"
+   ],
+   "note": "Entered together; neither held the wheel. Sixteen cars classified."
+  },
+  "10": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://web.motormagazine.co.jp/_ct/17258178",
+    "https://www.as-web.jp/racing-on/687050"
+   ],
+   "note": "Caption: they never drove because of his 'angry runaway drive'. 'Drove on in anger' says no more than that. Autosport web: kept in because he knew the track surface. Two accounts, both credited. My own round 1 wording, 'he chose to drive alone', was too strong; the writer was right to refuse it."
+  },
+  "11": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://motorsports.jaf.or.jp/results/search/1985/race/1985-9999-89",
+    "https://www.as-web.jp/racing-on/687050",
+    "https://web.motormagazine.co.jp/_ct/17258178",
+    "https://impul.co.jp/team/driver/sf_kazuyoshi_hoshino.php"
+   ],
+   "note": "62 laps against 61 in 2:01:10.79; first Japanese winner on three pages."
+  },
+  "12": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://web.motormagazine.co.jp/_ct/17258178"
+   ],
+   "note": "Both points, in the page's order; nobody accused; credited."
+  },
+  "13": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://motorsports.jaf.or.jp/results/search/1985/race/1985-9999-89",
+    "https://web.motormagazine.co.jp/_ct/17258178"
+   ],
+   "note": "83,100 in JAF and on the blackboard photo seen in round 1. Organisers credited."
+  }
+ },
+ "faults": [],
+ "unresolved": [],
+ "scores": {
+  "hook": 9,
+  "clarity": 8,
+  "escalation": 8,
+  "payoff": 8,
+  "next_one": 8
+ },
+ "notes": {
+  "basis": "Scores are my judgement, not measured results. All listed pages were opened again in this round.",
+  "weakest": "Line 12, 9 seconds: it holds only if the clock stopping and the return to his face land on the words. 'Next one' is a bare 8: an arguable question and a loop, no promise of another story.",
+  "kojima": "Different enough: a decision against a wait, not a rebuild against a clock. Same track, rain and closing loop, so do not post them back to back.",
+  "optional": "Not faults. (a) Lines 1, 10 and 12 mean the same magazine: the description should name Web Motor Magazine once as the source of all three. (b) The note says the organisers' count does not say 'paid'. Motor Sport does: 'According to the organisers 83,100 spectators had paid their money'. 'Are waiting' may stay.",
+  "independence": "I knew round 1, which I wrote, and read the writer's reasons because the coordinator asked me to check them."
+ }
+}

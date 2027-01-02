@@ -1,0 +1,225 @@
+{
+ "gate": "facts",
+ "reviewer": "shorts-researcher",
+ "date": "2027-01-01",
+ "verdict": "SEND BACK",
+ "fingerprint": "",
+ "lines": {
+  "1": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.autosport.com/f1/news/grand-prix-gold-japan-1976-5080356/5080356/",
+    "https://www.motorsportmagazine.com/archive/article/december-1976/34/japanese-grand-prix-4",
+    "https://car-me.jp/ahead/articles/9945"
+   ],
+   "note": "F7, F8, F12, F13. Friday crash, Sunday race. RACE: IN 2 DAYS is right. No cause is shown and the barrier front stays hidden."
+  },
+  "2": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.motorsportmagazine.com/archive/article/december-1976/34/japanese-grand-prix-4",
+    "https://www.autosport.com/f1/news/grand-prix-gold-japan-1976-5080356/5080356/",
+    "https://www.tipo-mag.com/nakaji_column011/",
+    "https://www.oldracingcars.com/kojima/ke007/",
+    "https://www.tipo-mag.com/cdn/2026/07/IMG_9774-1.JPEG"
+   ],
+   "note": "F14, F23. Very serious monocoque damage, driver without injuries; written off in OldRacingCars. Left front corner folding matches Autosport."
+  },
+  "3": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.motorsportmagazine.com/archive/article/december-1976/34/japanese-grand-prix-4",
+    "https://www.autosport.com/f1/news/grand-prix-gold-japan-1976-5080356/5080356/",
+    "https://www.tipo-mag.com/cdn/2026/07/IMG_9779.JPEG",
+    "https://www.formula1.com/en/results/1976/races/373/japan/starting-grid"
+   ],
+   "note": "F4, F8, F10. Fourth at the end of the first session, 1:13.88; the car's first Formula One appearance; small factory from Kyoto on the museum panel. Signs right."
+  },
+  "4": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.autosport.com/f1/news/grand-prix-gold-japan-1976-5080356/5080356/"
+   ],
+   "note": "F16, F17. 'A spare chassis was ready to build up'; bystanders found a single sheet that evening, only just being folded. All under one credit, REPORTED. Nothing says they lied."
+  },
+  "5": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://car-me.jp/ahead/articles/9945",
+    "https://www.speedhunters.com/?p=624821"
+   ],
+   "note": "F5, F24. His words at the talk. Men already at work in the picture fits his own order of events. Speedhunters for the spelling Kikuo Kaira."
+  },
+  "6": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://car-me.jp/ahead/articles/9945",
+    "https://www.tipo-mag.com/cdn/2026/07/IMG_9779.JPEG",
+    "https://www.tipo-mag.com/nakaji_column011/",
+    "https://www.as-web.jp/f1/182204/2",
+    "https://motorz.jp/race/101176/"
+   ],
+   "note": "F18 to F21. Mechanics of the race village gathered; Hasemi in Motorz: nobody had asked them and they worked without pay. Credit is there. 'Come to help' claims no more than the sources."
+  },
+  "7": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.speedshopkubo.com/blog/9/",
+    "https://www.autosport.com/f1/news/grand-prix-gold-japan-1976-5080356/5080356/",
+    "https://www.tipo-mag.com/cdn/2026/07/IMG_9779.JPEG"
+   ],
+   "note": "F22, F23, F25. Two nights without sleep, up to Sunday's inspection; suspension on Saturday."
+  },
+  "8": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://car-me.jp/ahead/articles/9945",
+    "https://www.autosport.com/f1/news/grand-prix-gold-japan-1976-5080356/5080356/",
+    "https://motorz.jp/race/101176/",
+    "https://www.speedshopkubo.com/blog/9/"
+   ],
+   "note": "F22. 40 hours in ahead and Motorz, back on Sunday morning in Autosport. Grey and very wet that morning."
+  },
+  "9": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://car-me.jp/ahead/articles/9945"
+   ],
+   "note": "F29. The magazine says he noticed it at the fuelling before the race: 'before the race' is true and less exact, and the description gives the moment. Second half: he told Hasemi at the talk that he was saying it for the first time; 'he says he first told' is right and does not depend on the unread 1998 article. Stamps are on the right halves. Shots 18 and 19 accuse nobody."
+  },
+  "10": {
+   "verdict": "NEEDS WORDING",
+   "opened": [
+    "https://www.motorsportmagazine.com/archive/article/december-1976/34/japanese-grand-prix-4",
+    "https://www.formula1.com/en/results/1976/races/373/japan/starting-grid",
+    "https://www.autosport.com/f1/news/grand-prix-gold-japan-1976-5080356/5080356/"
+   ],
+   "note": "F27, F28. The time and tenth place are true; Motor Sport uses nearly the same words. But the start has gone out of the sentence, so 'In heavy rain' now hangs on the qualifying time, as if the time held, or the place was won, because of rain. Practice was dry and the rain came on Saturday night. New wording: 'Friday's time is still good enough to start tenth. In heavy rain.' Sign and pictures are right."
+  },
+  "11": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.as-web.jp/f1/182204/2",
+    "https://car-me.jp/ahead/articles/9945",
+    "https://www.motorsportmagazine.com/archive/article/february-2001/32/big-in-japan-2"
+   ],
+   "note": "F26. Hasemi, 2001 and 2017, and ahead. Credited."
+  },
+  "12": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.formula1.com/en/results/1976/races/373/japan/race-result",
+    "https://motorsports.jaf.or.jp/results/search/1976/race/1976-9999-41",
+    "https://www.motorsportmagazine.com/archive/article/february-2001/32/big-in-japan-2",
+    "https://www.autosport.com/f1/news/grand-prix-gold-japan-1976-5080356/5080356/"
+   ],
+   "note": "F28. Eleventh of eleven classified, 66 laps to 73. Low evening sun and a drying track are in Autosport. Some cars crossed the line after him by the JAF times, so 'cars that finished before it' is right; do not show an empty track behind him as proof that he was last."
+  },
+  "13": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://car-me.jp/ahead/articles/9945"
+   ],
+   "note": "F29. Both halves are one quotation spoken to Hasemi: 'I am telling Hasemi-san now for the first time: a little petrol was in fact leaking. So during the race I was on edge that it might go up in flames.' So 'the mechanic tells him' covers the leak and the fear. 'He' is the mechanic; shot 25 makes that plain and must stay on him. AT A TALK and the stamps are right."
+  },
+  "14": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://car-me.jp/ahead/articles/9945",
+    "https://www.as-web.jp/f1/182204/2",
+    "https://motorz.jp/race/101176/"
+   ],
+   "note": "F22, F26, F30. Did not know about the leak; knew it was not a proper car, so did not want to drive; thinking of everyone's feelings he could not do that. Those who helped: autosport web. Three signs right. Shot 27: keep the front wheels only slightly out of line. Motorz reports wrong alignment and a twisted body; no source describes wheels visibly crooked."
+  },
+  "15": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://car-me.jp/ahead/articles/9945"
+   ],
+   "note": "No claim. It asks about the driver's choice, which is his own account, and blames nobody."
+  }
+ },
+ "texts": {
+  "title": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.motorsportmagazine.com/archive/article/december-1976/34/japanese-grand-prix-4",
+    "https://www.autosport.com/f1/news/grand-prix-gold-japan-1976-5080356/5080356/"
+   ],
+   "note": "True. The two other titles also."
+  },
+  "description 1, the weekend": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.autosport.com/f1/news/grand-prix-gold-japan-1976-5080356/5080356/",
+    "https://www.motorsportmagazine.com/archive/article/december-1976/34/japanese-grand-prix-4",
+    "https://www.tipo-mag.com/cdn/2026/07/IMG_9779.JPEG",
+    "https://car-me.jp/ahead/articles/9945",
+    "https://www.formula1.com/en/results/1976/races/373/japan/race-result",
+    "https://www.formula1.com/en/results/1976/races/373/japan/starting-grid"
+   ],
+   "note": "True as worded."
+  },
+  "description 2, one-source claims": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.autosport.com/f1/news/grand-prix-gold-japan-1976-5080356/5080356/",
+    "https://motorz.jp/race/101176/",
+    "https://www.as-web.jp/f1/182204/2",
+    "https://car-me.jp/ahead/articles/9945"
+   ],
+   "note": "True, each with its source. The moment of noticing is credited to the magazine."
+  },
+  "description 3, the cause": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.autosport.com/f1/news/grand-prix-gold-japan-1976-5080356/5080356/",
+    "https://www.wjsm.co.jp/article/race/a1203",
+    "https://car-me.jp/ahead/articles/9945"
+   ],
+   "note": "True: shown as disputed, Merzario's view now in his measure and without his name."
+  },
+  "description, sources and notes": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.autosport.com/f1/news/grand-prix-gold-japan-1976-5080356/5080356/",
+    "https://www.motorsportmagazine.com/archive/article/december-1976/34/japanese-grand-prix-4",
+    "https://car-me.jp/ahead/articles/9945",
+    "https://www.tipo-mag.com/nakaji_column011/",
+    "https://motorz.jp/race/101176/",
+    "https://www.as-web.jp/f1/182204/2",
+    "https://motorsports.jaf.or.jp/results/search/1976/race/1976-9999-41"
+   ],
+   "note": "All seven links open and carry what they are given for. The engine sound line is a known placeholder: fill it before posting."
+  },
+  "caption": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.autosport.com/f1/news/grand-prix-gold-japan-1976-5080356/5080356/",
+    "https://car-me.jp/ahead/articles/9945",
+    "https://www.tipo-mag.com/nakaji_column011/"
+   ],
+   "note": "True, with both men credited."
+  },
+  "pinned comment, question": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://car-me.jp/ahead/articles/9945",
+    "https://www.as-web.jp/f1/182204/2"
+   ],
+   "note": "True and fair to both men."
+  },
+  "pinned comment, fastest lap": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.formula1.com/en/results/1976/races/373/japan/fastest-laps",
+    "https://www.ultimatecarpage.com/txt/6412/2/Kojima-KE007-Cosworth.html"
+   ],
+   "note": "True as worded."
+  }
+ },
+ "faults": [
+  "Line 10, voice only. Without a verb for the start, the rain attaches to the qualifying time, which was set in the dry. Replace \"Friday's time is still good enough for tenth. In heavy rain.\" with \"Friday's time is still good enough to start tenth. In heavy rain.\" Signs and pictures stay."
+ ],
+ "unresolved": []
+}

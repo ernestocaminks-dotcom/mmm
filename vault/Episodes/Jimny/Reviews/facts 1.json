@@ -1,0 +1,121 @@
+{
+ "gate": "facts",
+ "reviewer": "shorts-researcher",
+ "date": "2026-12-29",
+ "verdict": "SEND BACK",
+ "fingerprint": "1df393a65d9e36a66557d0e24fd8b61d58fbff61dae5c6118b2a7e4782e31f0b",
+ "lines": {
+  "1": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://driver-web.jp/articles/detail/27867/3/1/1",
+    "https://www.smmfound.suzuki/founder/",
+    "https://driver-web.jp/articles/detail/19568"
+   ],
+   "note": "F31, F58. Interview page 3: Ono dropped the sedan he drove into something like a ditch and told him to look; the interviewer calls it a demonstration; the 360 cc car pulled it out on one rope. That supports \"his own car\", \"on purpose\" and \"so\". \"A Suzuki boss\" is fair: managing director since December 1967, a board member since 1963, not the top man. Not told: how it went in, place, date. GAZOO, same writer, says only that a big car had fallen into a ditch."
+  },
+  "2": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.mikipress.com/m-base-archive/2020/05/94-1.html",
+    "https://driver-web.jp/articles/detail/19568",
+    "https://motor-fan.jp/article/218942/",
+    "https://www.smmfound.suzuki/founder/"
+   ],
+   "note": "F13, F15, F21, F58. M-BASE and Motor Fan both say it sold poorly. Two seats, no doors and canvas roof are in the 1968 report and photographs. Four driven wheels are selectable, in low range, so the sign is fair."
+  },
+  "3": {
+   "verdict": "NEEDS WORDING",
+   "opened": [
+    "https://driver-web.jp/articles/detail/27867",
+    "https://www.netdenjd.com/archives/507332",
+    "https://president.jp/articles/-/102878",
+    "https://www.smmfound.suzuki/founder/"
+   ],
+   "note": "Line 3, voice. The interview says he need not work, not that he must not. Replace \"don't work, just sit still\" with \"no need to work, just sit still\". Line 3, on-screen text. Shot 11 (a man at a bare desk) is our invention: he says he drank and played. Replace \"Stamp on shot 11: HIS WORDS, OUR TRANSLATION\" with \"Stamps on shot 11: HIS WORDS, OUR TRANSLATION and REENACTMENT\". The loss, the return and the title are supported. \"The boss\" is fair because the sign gives his title."
+  },
+  "4": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://driver-web.jp/articles/detail/27867",
+    "https://president.jp/articles/-/102878?page=2"
+   ],
+   "note": "F23. His words; his book, quoted by his biographer, says he could not tell two-wheel from four-wheel drive."
+  },
+  "5": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://driver-web.jp/articles/detail/27867",
+    "https://www.japan.travel/en/fuji-guide/mt-fuji-yoshida-trail/"
+   ],
+   "note": "F22, F24, F25, F30. He says he thought the story was untrue, and that he would be at a hot spring at the foot of the mountain because he hates the cold; asked if he had not seen it, he agrees. Eighth station: 3,100 m on the Yoshida trail; the side used is unknown. \"High up\" does not claim the car got there. He was drinking there; leaving that out changes nothing."
+  },
+  "6": {
+   "verdict": "NEEDS WORDING",
+   "opened": [
+    "https://driver-web.jp/articles/detail/27867"
+   ],
+   "note": "Line 6, on-screen text. REDRAWN says we copied the film; nobody here has seen it. Replace \"8 MM FILM, REDRAWN\" with \"8 MM FILM. FOOTAGE NOT FOUND\". The voice is true: filmed on 8 mm, seen afterwards, slow, like a cicada on a trunk."
+  },
+  "7": {
+   "verdict": "NEEDS WORDING",
+   "opened": [
+    "https://driver-web.jp/articles/detail/27867/2/1/1",
+    "https://president.jp/articles/-/102878?page=2",
+    "https://president.jp/articles/-/102878?page=3",
+    "https://www.smmfound.suzuki/founder/",
+    "https://www.suzuki.co.jp/suzuki_digital_library/1_auto/jimny.html"
+   ],
+   "note": "Line 7, on-screen text. His own forecast has two versions and the script shows one as if undisputed: his book, as quoted by his biographer, says 500 a month. Voice unchanged. Replace \"Then HIM: 300 A MONTH. Stamp: HIS WORDS\" with \"Then HIM: 300 A MONTH. Small under it: HIS BOOK: 500 A MONTH. Stamp: HIS WORDS\". Change the Producer limit for shot 24 to \"300 is one stack, and there are twelve of them. 500 a month appears only as the small sign\". \"He got Suzuki to buy the design\" is true: he asked president Shunzo Suzuki to buy the drawings, and the foundation says the manufacturing rights were acquired in 1968. The 150 is his engineers in his account; the sales side says 300 a year in his book."
+  },
+  "8": {
+   "verdict": "NEEDS WORDING",
+   "opened": [
+    "https://driver-web.jp/articles/detail/27867/3/1/1"
+   ],
+   "note": "Line 8, on-screen text. Shot 25 replays the drawn scene of line 1 but drops its stamp. Replace \"Stamp: HIS WORDS\" with \"Stamps: HIS WORDS and REENACTMENT\". The voice is true: asked for the main ground for thinking it would sell, he answers with the ditch. He was told to look, so he was there, and he says the pull surprised him."
+  },
+  "9": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://president.jp/articles/-/102878?page=3",
+    "https://president.jp/articles/-/102878?page=4",
+    "https://www.suzuki.co.jp/release/a/2025/0130/pdf/press_information.pdf",
+    "https://www.suzuki.co.jp/suzuki_digital_library/1_auto/jimny.html",
+    "https://www.suzuki.co.jp/car/jimny/special/history/catalog/LJ10.pdf",
+    "https://www.jahfa.jp/wp/wp-content/uploads/2020/12/2020-suzuki.pdf",
+    "https://driver-web.jp/articles/detail/27867/4/1/1"
+   ],
+   "note": "F43, F46, F48, F60. 4,926 in Japan in 1970; the domestic line in Suzuki's own chart stands at about 5,000. The 6,500 from the press office matches the chart's worldwide bar for 1970, our reading, so it does not contradict a line that says Japan. \"Reworked\": own engine and many changes. Front, open sides and yellow match the catalogue."
+  },
+  "10": {
+   "verdict": "NEEDS WORDING",
+   "opened": [
+    "https://driver-web.jp/articles/detail/27867/4/1/1",
+    "https://president.jp/articles/-/102878?page=3",
+    "https://www.suzuki.co.jp/release/a/2025/0130/pdf/press_information.pdf"
+   ],
+   "note": "Line 10, on-screen text. Suzuki says 3.5 million was reached in October 2024, and about 3.5 million as of December. Voice unchanged. Replace \"Then MORE THAN 3.5 MILLION, ALL JIMNYS. Small: SUZUKI, OCTOBER 2024\" with \"Then 3.5 MILLION REACHED, ALL JIMNYS. Small: SUZUKI, OCTOBER 2024\". The voice is true: he says about double, and 3.5 million was passed after October 2024."
+  },
+  "11": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.mikipress.com/m-base-archive/2020/05/94-1.html",
+    "https://www.jahfa.jp/wp/wp-content/uploads/2020/12/2020-suzuki.pdf",
+    "https://oceans.tokyo.jp/article/detail/26212?page=2"
+   ],
+   "note": "F32. M-BASE: not interested. Hall of fame page, read as an image: it did not lead to a purchase. Oceans: Mitsubishi declined. The plural is fair, but the first two texts are nearly one source. No Mitsubishi statement found."
+  }
+ },
+ "faults": [
+  "Line 3, voice. The interview says he need not work, not that he must not. Replace \"don't work, just sit still\" with \"no need to work, just sit still\".",
+  "Line 3, on-screen text. Shot 11 (a man at a bare desk) is our invention: he says he drank and played. Replace \"Stamp on shot 11: HIS WORDS, OUR TRANSLATION\" with \"Stamps on shot 11: HIS WORDS, OUR TRANSLATION and REENACTMENT\".",
+  "Line 6, on-screen text. REDRAWN says we copied the film; nobody here has seen it. Replace \"8 MM FILM, REDRAWN\" with \"8 MM FILM. FOOTAGE NOT FOUND\".",
+  "Line 7, on-screen text. His own forecast has two versions and the script shows one as if undisputed: his book, as quoted by his biographer, says 500 a month. Voice unchanged. Replace \"Then HIM: 300 A MONTH. Stamp: HIS WORDS\" with \"Then HIM: 300 A MONTH. Small under it: HIS BOOK: 500 A MONTH. Stamp: HIS WORDS\". Change the Producer limit for shot 24 to \"300 is one stack, and there are twelve of them. 500 a month appears only as the small sign\".",
+  "Line 8, on-screen text. Shot 25 replays the drawn scene of line 1 but drops its stamp. Replace \"Stamp: HIS WORDS\" with \"Stamps: HIS WORDS and REENACTMENT\".",
+  "Line 10, on-screen text. Suzuki says 3.5 million was reached in October 2024, and about 3.5 million as of December. Voice unchanged. Replace \"Then MORE THAN 3.5 MILLION, ALL JIMNYS. Small: SUZUKI, OCTOBER 2024\" with \"Then 3.5 MILLION REACHED, ALL JIMNYS. Small: SUZUKI, OCTOBER 2024\".",
+  "Description. Replace \"More than 3.5 million Jimnys by October 2024, all generations\" with \"3.5 million Jimnys reached in October 2024, all generations\".",
+  "Description. The Fuji film is also in his 2018 launch message, so \"one interview\" is wrong. Replace \"He told it in one interview, decades later, and we found no second witness.\" with \"Most of it comes from one interview, decades later, and we found no second witness.\""
+ ],
+ "unresolved": []
+}

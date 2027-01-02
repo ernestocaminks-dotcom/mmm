@@ -5,7 +5,7 @@ type: rules
 
 Craft rules that still hold from the first workflow. Its Otto-only story formula ("You see", the laughing crowd) is not used for history films.
 
-1. **Script package first.** Nothing is drawn before Ernesto approves the script.
+1. **Script package first.** Nothing is drawn before the script is locked by its two gates.
 2. **Shot list.** For each shot: framing, camera move, what changes, light, on-screen text, stamp, sound, and the prompt for the picture. Match each shot to its script line.
 3. **First 5 seconds** are one camera move with no hard cut, on a medium-wide picture: the whole subject and the object, both big. It must make sense without sound.
 4. **Keep it moving.** About 20 cuts a minute in Nagata 1. The picture changes at least every 2 seconds, through the camera, a face or a prop. Join places with a move.

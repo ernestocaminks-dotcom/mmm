@@ -1,0 +1,130 @@
+{
+ "gate": "final",
+ "reviewer": "shorts-quality-controller",
+ "date": "2026-12-29",
+ "verdict": "SEND BACK",
+ "fingerprint": "69376635920c4c5f142c34ee124e39d1f6a805c3fdf48c8ca5fdaa89c6bc14ce",
+ "lines": {
+  "1": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://driver-web.jp/articles/detail/27867/3/1/1"
+   ],
+   "note": "Page 3: Ono drops the sedan he drove into something like a ditch, says look, and the 360 cc 4WD pulls it out with one rope. His account only; stamps right."
+  },
+  "2": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.mikipress.com/m-base-archive/2020/05/94-1.html",
+    "https://www.smmfound.suzuki/founder/"
+   ],
+   "note": "M-BASE: ON announced December 1967, sales poor. Foundation: Ono ran Hope. Engine 359 cc."
+  },
+  "3": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://driver-web.jp/articles/detail/27867",
+    "https://www.smmfound.suzuki/founder/",
+    "https://president.jp/articles/-/102878"
+   ],
+   "note": "Page 1: loss in America, told he need not work, sit still in Tokyo. Foundation: managing director December 1967, posted to Tokyo March 1968."
+  },
+  "4": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://driver-web.jp/articles/detail/27867"
+   ],
+   "note": "Page 1: four tyres, so he thought every car was four-wheel drive."
+  },
+  "5": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://driver-web.jp/articles/detail/27867",
+    "https://www.japan.travel/en/fuji-guide/mt-fuji-yoshida-trail/"
+   ],
+   "note": "Page 1: thought the claim was untrue, stayed at a hot spring at the foot. JNTO: 8th station 3,100 m."
+  },
+  "6": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://driver-web.jp/articles/detail/27867"
+   ],
+   "note": "Page 1: saw it later on 8 mm film, slow like a cicada going up a trunk."
+  },
+  "7": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://driver-web.jp/articles/detail/27867/2/1/1",
+    "https://www.smmfound.suzuki/founder/",
+    "https://president.jp/articles/-/102878?page=3"
+   ],
+   "note": "Page 2: about 150 a year say his engineers, 300 a month says he; president approved buying the drawings. Biography page 3 quotes his book: 500 a month. The sign says so."
+  },
+  "8": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://driver-web.jp/articles/detail/27867/3/1/1"
+   ],
+   "note": "Page 3: asked for the main ground, he answers with the ditch; in snow country many cars lay 1 to 2 m down beside the road."
+  },
+  "9": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://president.jp/articles/-/102878?page=4",
+    "https://www.smmfound.suzuki/founder/",
+    "https://driver-web.jp/articles/detail/27867/2/1/1",
+    "https://driver-web.jp/articles/detail/27867/4/1/1",
+    "https://www.mikipress.com/m-base-archive/2020/05/94-1.html"
+   ],
+   "note": "Biography page 4: 4,926 in Japan in 1970. Foundation and M-BASE: on sale April 1970. Interview page 4: recovered about double the American loss."
+  },
+  "10": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.mikipress.com/m-base-archive/2020/05/94-1.html",
+    "https://oceans.tokyo.jp/article/detail/26212?page=2"
+   ],
+   "note": "M-BASE: Mitsubishi was approached first and showed no interest. Oceans: Mitsubishi declined."
+  }
+ },
+ "faults": [
+  "21.03 to 22.27 s, shot 14 (tail): the left rear wheel of the small car is see-through for the whole shot. The dust puff takes over the tyre's colour, only its black outline stays, while the right wheel is solid black. Fix: move the dust behind the wheel or thin it, render the shot again. Producer.",
+  "13.40 to 13.47 s, shot 10 (still): a sleeve with no hand lies across the whole desk, and between frames 403 and 404 (13.43 to 13.47 s) it is suddenly back on the left as a hand above the papers. The arm jumps in one frame. Fix: let the arm leave the frame or draw back in between, or sweep telephone and papers off in one move. Producer.",
+  "42.1 to 45.5 s, shots 25 and 26 (jimny, pour): the first Jimny's bonnet does not fit. In the last frame of the hero shot (42.43 s) a black wedge is open between bonnet and wing and the bonnet cuts into the body; the toy Jimnys on the table show the same wedge. Fix: close the bonnet flush on the model, render both shots again and check shots 27 and 28. Producer."
+ ],
+ "unresolved": [],
+ "checks": {
+  "picture": {
+   "verdict": "SEND BACK",
+   "evidence": "189 frames at 3.3 a second over all 56.8 s, frame-difference scan of all 1,704 frames for cuts and jumps, about 100 more frames enlarged. The cuts sit where the timing file says. Signs and stamps match the locked script, spelling right, none claims more than the source. Three faults, see the list: see-through wheel at 21.03 to 22.27, jumping arm at 13.43, open bonnet at 42.1 to 45.5. The first second reads without sound and the last frame returns to the framing of the first."
+  },
+  "captions": {
+   "verdict": "PASS",
+   "evidence": "Burned-in captions equal the script word for word by program, and the .srt equals it exactly, 198 of 198 words. Seen on the word in every sheet. None covers a face."
+  },
+  "audio": {
+   "verdict": "PASS",
+   "evidence": "ffmpeg ebur128: -14.2 LUFS, range 2.4 LU, true peak -1.4 dBFS. No silence over 0.2 s (longest 18.54 to 18.74 s, under -40 dB). The voice fades out by 56.65 s and the file ends at 56.80 s, so the last word is whole."
+  },
+  "listening": {
+   "verdict": "PASS",
+   "evidence": "Two audio models. Qwen3-Omni 30B, 8 clips over the whole film, the whole film twice and 10 short clips: every word, except 'The' in 'The boss' (9.86 s), missed in every clip that holds it, also on the clean voice: it is swallowed. 'Sadayoshi' heard as 'Sadaoishi'. 'loss' once as 'lost', right on a short clip; 'cicada' right. Voxtral Mini 3B heard the earlier version (same voice): it dropped small words and wrote 'cactus'. Control, end cut off: both noticed it. No older film with a known fault was played. Qwen says the end is cut off mid-word, but writes the full last word on two short clips, and the level of the voice agrees that it is whole. Not judged: tone, taste, whether the hard loop end pleases. A person must listen."
+  },
+  "speech": {
+   "verdict": "PASS",
+   "evidence": "faster-whisper small on the sound of this file: every word of the script in order, 'Sadayashi' for Sadayoshi."
+  },
+  "sources": {
+   "verdict": "PASS",
+   "evidence": "Opened today with curl: Driver Web pages 1 to 4, Suzuki foundation, President Online pages 1 to 4, M-BASE, Oceans, JNTO. GAZOO through the page reader only. All 10 lines supported. Suzuki's press PDF opens and page 3 shows 350 on its chart, but its text did not render here, so the month October 2024 was not confirmed again."
+  },
+  "audio_rights": {
+   "verdict": "PASS",
+   "evidence": "Kokoro-82M model card opened: apache-2.0, use in production welcomed. Freesound 412819: CC0, commercial use without permission, read in the page reader's stored copy of 2026-12-25 because the live page refuses curl (403). Both allow monetised YouTube, TikTok and Instagram. Credit is in the description. Music and effects are our own program, on the producer's word."
+  },
+  "publishing_package": {
+   "verdict": "PASS",
+   "evidence": "Title 45 characters, description about 1,760, caption 316 with 5 hashtags, pinned comment 279: inside the limits. Claims checked against the facts: his account, one interview, 500 a month, AI voice, reconstruction and Trabant sound all stated. Amusement rides: biography pages 1 and 3. TikTok settings match Ernesto's defaults. final_sha 5e9a49c3 matches the file; 1080x1920, 30 fps, h264 and aac, 56.8 s, 93.6 MB. It must be stamped again for the new film."
+  }
+ }
+}

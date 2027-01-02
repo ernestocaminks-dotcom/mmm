@@ -5,12 +5,12 @@ kind: "Secondary"
 speaker: "News4Cars"
 published: "2013-03-30"
 language: "English"
-supports: "377 km/h, computer limit"
-limits: "Reuses text from Top Secret's US partner"
-checked: 2026-12-25
+supports: "377 km/h, computer limit, gold car in photographs"
+limits: "Reuses text from Top Secret's US partner; photographs not credited individually"
+checked: 2026-12-26
 ---
 # News4Cars Nardo 2013
 
-**Supports:** 377 km/h, computer limit
+**Supports:** 377 km/h, computer limit, gold car in photographs
 
-**Limits:** Reuses text from Top Secret's US partner
+**Limits:** Reuses text from Top Secret's US partner; photographs not credited individually

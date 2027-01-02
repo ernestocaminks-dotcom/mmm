@@ -1,0 +1,110 @@
+{
+ "gate": "facts",
+ "reviewer": "shorts-researcher",
+ "date": "2026-12-29",
+ "verdict": "SEND BACK",
+ "fingerprint": "81651a55180b17d3d5adbb4c21b8f5ee34de8bc062f278fa739e557e4936f7f0",
+ "lines": {
+  "1": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://driver-web.jp/articles/detail/27867/3/1/1",
+    "https://www.smmfound.suzuki/founder/",
+    "https://driver-web.jp/articles/detail/19568"
+   ],
+   "note": "F9, F31, F58. Told to look, the interviewer calls it a demonstration, one rope: \"so\" and ON PURPOSE hold. The credit follows at once and both stamps are up from the first frame. \"A Suzuki boss\" is fair: managing director since December 1967."
+  },
+  "2": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.mikipress.com/m-base-archive/2020/05/94-1.html",
+    "https://motor-fan.jp/article/218942/",
+    "https://driver-web.jp/articles/detail/19568",
+    "https://www.smmfound.suzuki/founder/"
+   ],
+   "note": "F13, F15, F21, F58. Sold poorly in two histories. Two seats, no doors, canvas roof in the 1968 report."
+  },
+  "3": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://driver-web.jp/articles/detail/27867",
+    "https://www.netdenjd.com/archives/507332",
+    "https://president.jp/articles/-/102878",
+    "https://www.smmfound.suzuki/founder/"
+   ],
+   "note": "F1, F2, F7, F9, F62. \"No need to work, just sit still\" is what the Japanese says. The three stamps on shot 10 are right."
+  },
+  "4": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://driver-web.jp/articles/detail/27867",
+    "https://president.jp/articles/-/102878?page=2"
+   ],
+   "note": "F23. His words, and his book says much the same."
+  },
+  "5": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://driver-web.jp/articles/detail/27867",
+    "https://www.japan.travel/en/fuji-guide/mt-fuji-yoshida-trail/"
+   ],
+   "note": "F22, F24, F25, F30. He wondered if it could be done and then thought the story untrue, so \"doubted\" is fair, if mild. He was at a hot spring at the foot, so \"below\" is right. \"By his own account\" covers both halves. \"Ono's\" can only be the four-wheel drive. The line does not say the car got there. 3,100 m on the Yoshida trail; the side used is unknown."
+  },
+  "6": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://driver-web.jp/articles/detail/27867"
+   ],
+   "note": "F26, F27. Credited. Slow, like a cicada, 8 mm, seen afterwards. FOOTAGE NOT FOUND is honest."
+  },
+  "7": {
+   "verdict": "NEEDS WORDING",
+   "opened": [
+    "https://driver-web.jp/articles/detail/27867/2/1/1",
+    "https://president.jp/articles/-/102878?page=2",
+    "https://president.jp/articles/-/102878?page=3",
+    "https://www.smmfound.suzuki/founder/",
+    "https://www.suzuki.co.jp/suzuki_digital_library/1_auto/jimny.html",
+    "https://oceans.tokyo.jp/article/detail/26212?page=2"
+   ],
+   "note": "Line 7, voice. \"Talked into\" says the company had to be persuaded to buy. He says he asked the president and got a yes; his biographer says head office approved at once. \"Talked round\" is his word for getting the car made, later. Replace \"He talked his company into buying the design.\" with \"He got his company to buy the design.\" Oceans does report loud opposition, so sources differ on the mood; the neutral verb is true in all of them. The forecasts, the credit and all signs are right: 150 a year against 300 a month, and 500 a month in his book."
+  },
+  "8": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://driver-web.jp/articles/detail/27867/3/1/1"
+   ],
+   "note": "F31, F64. Asked for the main ground for thinking it would sell, he gives the ditch, then the many cars lying beside roads in snow country, then \"so I wanted to sell it\". One credit covers both halves. Shot 24 carries REENACTMENT."
+  },
+  "9": {
+   "verdict": "NEEDS WORDING",
+   "opened": [
+    "https://president.jp/articles/-/102878?page=3",
+    "https://president.jp/articles/-/102878?page=4",
+    "https://www.suzuki.co.jp/release/a/2025/0130/pdf/press_information.pdf",
+    "https://www.suzuki.co.jp/suzuki_digital_library/1_auto/jimny.html",
+    "https://www.suzuki.co.jp/car/jimny/special/history/catalog/LJ10.pdf",
+    "https://www.jahfa.jp/wp/wp-content/uploads/2020/12/2020-suzuki.pdf",
+    "https://driver-web.jp/articles/detail/27867/2/1/1",
+    "https://driver-web.jp/articles/detail/27867/4/1/1"
+   ],
+   "note": "Line 9, voice. \"They\" has no owner: it can be heard as Japan, or as Suzuki the company, which never gave that figure. Replace \"not the 150 he says they expected\" with \"not the 150 he says his engineers expected\". The rest is true. All signs are right: on sale April 1970; own engine; 4,926 in Japan in 1970; 150 and LOSS PAID BACK stamped HIS WORDS (about double, so the line may pass its starting point); 3.5 million reached in October 2024, all Jimnys."
+  },
+  "10": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.mikipress.com/m-base-archive/2020/05/94-1.html",
+    "https://www.jahfa.jp/wp/wp-content/uploads/2020/12/2020-suzuki.pdf",
+    "https://oceans.tokyo.jp/article/detail/26212?page=2"
+   ],
+   "note": "F32. M-BASE: not interested. Hall of fame: no purchase. Oceans: declined. The first two are nearly one source. The question claims nothing."
+  }
+ },
+ "faults": [
+  "Line 7, voice. \"Talked into\" says the company had to be persuaded to buy. He says he asked the president and got a yes; his biographer says head office approved at once. \"Talked round\" is his word for getting the car made, later. Replace \"He talked his company into buying the design.\" with \"He got his company to buy the design.\"",
+  "Line 9, voice. \"They\" has no owner: it can be heard as Japan, or as Suzuki the company, which never gave that figure. Replace \"not the 150 he says they expected\" with \"not the 150 he says his engineers expected\".",
+  "Title. It states his account as fact. The ditch rests on his word alone, and in his 2018 launch message it is the film that won him over. Replace \"The Ditch Behind the First Suzuki Jimny\" with \"The Ditch Story Behind the First Suzuki Jimny\".",
+  "Description. In the book he vows to sell 500 a month; he does not forecast it. Replace \"has him expecting 500 a month\" with \"has him vowing to sell 500 a month\"."
+ ],
+ "unresolved": []
+}

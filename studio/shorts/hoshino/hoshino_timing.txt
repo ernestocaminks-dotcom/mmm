@@ -1,0 +1,25 @@
+# name seconds speed. Cut to the words of the voice (voice/words.json). Whole frames of 1/30 s.
+finish     1.0333 1   # from frame 0 (0.000 s), 31 frames
+angry      2.4333 1   # from frame 31 (1.033 s), 73 frames
+spin       1.8333 1   # from frame 104 (3.467 s), 55 frames
+shake      1.7667 1   # from frame 159 (5.300 s), 53 frames
+clock      1.4667 1   # from frame 212 (7.067 s), 44 frames
+puddle     1.7333 1   # from frame 256 (8.533 s), 52 frames
+boxes      2.1667 1   # from frame 308 (10.267 s), 65 frames
+pace       2.6667 1   # from frame 373 (12.433 s), 80 frames
+fork       1.7667 1   # from frame 453 (15.100 s), 53 frames
+float      1.7000 1   # from frame 506 (16.867 s), 51 frames
+accidents  3.8333 1   # from frame 557 (18.567 s), 115 frames
+pull       2.7333 1   # from frame 672 (22.400 s), 82 frames
+grooves    1.8000 1   # from frame 754 (25.133 s), 54 frames
+order      2.5667 1   # from frame 808 (26.933 s), 77 frames
+leads      0.7333 1   # from frame 885 (29.500 s), 22 frames
+others     1.1667 1   # from frame 907 (30.233 s), 35 frames
+mates      2.6667 1   # from frame 942 (31.400 s), 80 frames
+eyes       3.0333 1   # from frame 1022 (34.067 s), 91 frames
+map        1.9333 1   # from frame 1113 (37.100 s), 58 frames
+flag       1.6667 1   # from frame 1171 (39.033 s), 50 frames
+out        3.9667 1   # from frame 1221 (40.700 s), 119 frames
+press      9.4000 1   # from frame 1340 (44.667 s), 282 frames
+chalk      2.5333 1   # from frame 1622 (54.067 s), 76 frames
+crowd      2.2000 1   # from frame 1698 (56.600 s), 66 frames

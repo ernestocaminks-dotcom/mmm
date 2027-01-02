@@ -18,20 +18,26 @@ The main Claude in a project thread runs this. It assigns work, moves files betw
 | 1 Topic | shorts-trend-scout | [[What passes 1M]], [[What the numbers say]], [[Channel identity]] | The Researcher finds two usable sources for the central claim |
 | 2 Research | shorts-researcher | Topic, `Sources/` | Every fact has an ID, a link and a label |
 | 3 Script | shorts-scriptwriter | Research, [[Script rules]], [[What the numbers say]] | Every line names its fact IDs |
-| 4 Script review | shorts-retention-editor, then shorts-researcher | Script and rules. The Researcher also gets the facts | Both write PASS |
-| 5 Script approval | Ernesto | The script and the open doubts, in chat | Ernesto says yes in chat |
-| 6 Production | shorts-producer | Approved script, [[Visual style]], [[Production method]] | Video, captions and shot list exist |
-| 7 Quality check | shorts-quality-controller | Video, script, research | PASS |
-| 8 Video approval | Ernesto | The video and the post texts, in chat | Ernesto says yes in chat |
-| 9 Published | shorts-publisher | Approved video | Results are noted after 48 hours and 7 days |
+| 4 Script review | shorts-researcher and shorts-retention-editor, separately | Script, rules and facts | Both gates are open in `python3 tools/gates.py "<episode>"` |
+| 5 Script lock | Orchestrator | Two open gates | No significant claim is unresolved. Date goes in `script_locked` |
+| 6 Production | shorts-producer | Locked script, [[Visual style]], [[Production method]] | Video, captions and shot list exist |
+| 7 Quality check | shorts-quality-controller | Video, script, research, publishing note | The final gate is open |
+| 8 Video approval | Ernesto | The video, texts, networks and settings, in chat | Ernesto says yes in chat, then it is posted by [[Factory#Posting]] |
+| 9 Published | shorts-publisher | Posted video | Results are noted after 48 hours and 7 days |
+
+Go from each stage to the next without stopping, up to stage 8. The daily run and the posting steps are in [[Factory]].
 
 ## Sending work back
 
 - Copy the reviewer's faults to the agent that made the work, never a softened version.
 - A wrong or unsupported fact goes to the Researcher. A weak line goes to the Scriptwriter. A picture or sound fault goes to the Producer.
-- Add 1 to `rejections` each time. A piece of work may be rewritten three times. If it still fails after the third rewrite, stop and ask Ernesto.
+- Add 1 to `rejections` each time. The team fixes its own faults and repeats the checks. After three rewrites of the same fault, cut the claim or the line. If the story cannot stand without it, choose another topic.
 - A changed line is reviewed again for accuracy, even when only the style changed.
-- If the Quality Controller finds a false fact in the video, the script goes back too, and Ernesto approves the new wording.
+- If the Quality Controller finds a false fact in the video, the script goes back too, and both script gates run again.
+
+## What reaches Ernesto
+
+Only the finished video with its exact publishing package. Never a script, a routine choice or a fault the team can fix. Two exceptions: a significant claim that cannot be resolved responsibly, and something that needs Ernesto's permission. Ernesto set this on 2026-12-27 for every episode.
 
 ## Starting an agent
 
@@ -46,7 +52,7 @@ Start each one with a fresh memory, by its name (`shorts-researcher`). If the na
 ## Keeping the record
 
 - Change `stage`, `owner`, `waiting_on`, `next_step` and `updated` in the episode's main note at every move.
-- Write an approval as a date in `script_approved` or `video_approved`, and quote Ernesto's words in the feedback note. A repeated request or a silence is not approval.
+- Write the approval as a date in `video_approved`, and quote Ernesto's words in the feedback note. A repeated request or a silence is not approval.
 - Run `python3 tools/vault_check.py`, commit, then refresh the Mac copy when the Mac is connected.
 - Videos stay in the project files. Put the path in the production note.
 
