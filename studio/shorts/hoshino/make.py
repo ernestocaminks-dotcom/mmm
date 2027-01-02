@@ -19,7 +19,7 @@ w=lambda s,k=0:[a for a,x,_ in W if x.startswith(s)][k]
 # ---------------------------------------------------------------- stamps and signs, word for word from the locked script
 WH,AM,SF,RED=p2.WH,p2.AM,p2.SF,p2.RED;RE,RP,OR,MS="REENACTMENT","REPORTED","ON RECORD","REPORTED: MOTOR SPORT, 1985"
 both=lambda s,a,b:[(s,a,b,48,20,.86),(RE,a,b,48,575,.86)]; one=lambda s,a,b:[(s,a,b,48,575 if s==RE else 20,.86)]; two=lambda s,a,b:[(s,a,b,48,20,.86),(RE,a,b,128,575,.86)]
-STAMPS=[*both(RP,0,at("spin")),*two(MS,at("spin"),at("clock")),*one(RE,at("clock"),at("boxes")),*one(OR,at("boxes"),at("pace")),*both(OR,at("pace"),at("float")),*one(RE,at("float"),at("accidents")),*two(MS,at("accidents"),at("pull")),*both(OR,at("pull"),at("grooves")),*one(RE,at("grooves"),at("order")),*one(OR,at("order"),at("mates")),*both(OR,at("mates"),at("eyes")),*both(RP,at("eyes"),at("flag")),("ACCOUNTS DIFFER",at("eyes"),at("flag"),118,20,.80),*one(OR,at("flag"),at("out")),*one(RE,at("out"),at("press")),*both(RP,at("press"),at("chalk")),("OUR TRANSLATION",at("press"),at("chalk"),118,20,.80),*one(RE,at("chalk"),T)]
+STAMPS=[*both(RP,0,at("spin")),*two(MS,at("spin"),at("clock")),*one(RE,at("clock"),at("boxes")),*one(OR,at("boxes"),at("pace")),*both(OR,at("pace"),at("float")),*one(RE,at("float"),at("accidents")),*two(MS,at("accidents"),at("pull")),*both(OR,at("pull"),at("grooves")),*one(RE,at("grooves"),at("order")),*one(OR,at("order"),at("leads")),*both(OR,at("leads"),at("eyes")),*both(RP,at("eyes"),at("flag")),("ACCOUNTS DIFFER",at("eyes"),at("flag"),118,20,.80),*both(OR,at("flag"),at("out")),*one(RE,at("out"),at("press")),*both(RP,at("press"),at("chalk")),("OUR TRANSLATION",at("press"),at("chalk"),118,20,.80),*one(RE,at("chalk"),T)]
 TWO,NV,AN,WN=w("Both")-.06,w("never")-.06,w("anger")-.62,w("wins",1)-.05
 CARDS=[("winner",0,at("angry"),205,[("THE WINNER",112,AM)],None),("angry",at("angry"),at("spin"),205,[("ANGRY",120,RED)],None),("where",at("spin"),at("clock"),250,[("FUJI, JAPAN.",84,AM),("6 OCTOBER 1985",64,WH)],None),
 ("three",w("about")-.06,w("Race,")-.06,205,[("ABOUT 3 HOURS",100,AM)],None),("shorter",w("shorter")-.05,at("pace"),372,[("SHORTER",84,AM)],None),
@@ -134,7 +134,7 @@ def sound():
     d=1.55;x=tt(d);put(at("spin",-.05),fade(hiss(d)*(.55+.45*np.sin(2*np.pi*np.cumsum(np.interp(x,[0,d],[2.3,.5]))/SR))*np.interp(x,[0,1.1,d],[1,.6,0]),.04,.3),.62);en(at("spin"),eng([(0,1.15),(.5,.70),(1.2,.45),(1.5,.40)],1.5,8.),.34,.03,.3);put(at("spin",1.35),fx("clunk",.3),.18);R("shake",.34,1.);put(at("shake",.06),fx("cloth",.4),.08);put(at("shake",1.35),fx("cloth",.3),.07)
     # 5, 6: ticks under the jumps, rain growing. No music
     d=dur("clock")+dur("puddle");put(at("clock"),fade(rain(d+.05,1.3)*np.linspace(.45,1,int((d+.05)*SR)),.03,.05),.42)
-    for i in range(int(d/.33)): put(at("clock",.09+.33*i),tick(1 if i%2==0 else .89),.50)
+    for i in range(9): put(at("clock",.09+.33*i),tick(1 if i%2==0 else .89),.50)
     # 7: boxes run past, one hard click, engines wake
     for i in range(14): put(at("boxes",.04+.06*i),click(820+18*(i%5),.05),.10)
     put(w("race,",0)-.03,click(1250),.30);put(at("boxes",1.36),fx("clunk",.4),.80);put(at("boxes",1.36),click(1500),.42);d=dur("boxes")-1.42;en(at("boxes",1.42),eng([(0,.35),(.35,.62),(d+.1,.58)],d+.1,1.),.42,.10,.06)

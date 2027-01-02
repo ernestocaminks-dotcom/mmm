@@ -33,13 +33,15 @@ W shakeShot() {
   w->nearShadow = {{X, .9, 10}, 5}; w->cine.dof = 2; w->camera = glide({{.t = 0, .p = {X + .17, 1.22, 14.3}, .look = vec3{X + .07, 1.20, 10}, .fov = 46}, {.t = 1.8, .p = {X + .07, 1.30, 13.5}, .look = vec3{X + .03, 1.30, 10}, .fov = 42}}); return w;
 }
 N clockPost(std::shared_ptr<Clock> c, double h) { N g = group(); g->add(bar({0, 0, -.08}, {0, h, -.08}, .05, L("#3a4048", 0, .4, .2), true)); g->add(c->node); c->node->pos = {0, h, 0}; g->dynamic = true; return g; }
-inline double runHands(double t) { double s = 0; for (int i = 0; i < 9; i++) s += smoothstep(i * .33 + .06, i * .33 + .20, t) * (1 / 3.); return s; }   // twenty minutes at each tick
+inline double runHands(double t) { double s = 0; for (int i = 0; i < 9; i++) s += smoothstep(i * .33 + .06, i * .33 + .20, t) / 9; return s; }
+/** One clock for shots 5 and 6: 11:00 to 13:54 in nine ticks, t = seconds from the start of shot 5. */
+inline double waitClock(double t) { return 11 + 2.9 * runHands(t); }
 W clockShot() {
-  auto w = track(1.0, .8); auto c = w->keep(clockFace(.52)); N p = clockPost(c, 2.55); p->pos = {20, 0, 6.9}; w->add(p); w->tick([=](double t, World&) { c->show(11 + 2 * runHands(t * 1.02) / 1.3333); }); w->nearShadow = {{20, 2, 7}, 5}; w->cine.dof = 2.5;
+  auto w = track(1.0, .8); auto c = w->keep(clockFace(.52)); N p = clockPost(c, 2.55); p->pos = {20, 0, 6.9}; w->add(p); w->tick([=](double t, World&) { c->show(waitClock(t)); }); w->nearShadow = {{20, 2, 7}, 5}; w->cine.dof = 2.5;
   w->camera = glide({{.t = 0, .p = {20.05, 3.05, 8.75}, .look = vec3{20, 2.62, 6.9}, .fov = 46}, {.t = .9, .p = {20.05, 2.55, 8.85}, .look = vec3{20, 2.52, 6.9}, .fov = 46}, {.t = 1.5, .p = {20.05, 1.75, 9.0}, .look = vec3{20, 2.05, 6.9}, .fov = 46}}); return w;
 }
 W puddleShot() {
-  auto w = track(1.0, .75); w->cine.refl = .96; w->cine.dof = 1; auto sink = [](double t) { return -.02 - .115 * smoothstep(.1, 1.7, t); }; auto c = w->keep(proto({.lamps = false})); w->add(c->node); c->node->rot = euler(0, .42, 0); const double R = .34; auto k = w->keep(clockFace(R)); N p = clockPost(k, 1.02); w->add(p); drive(*w, c)->live(*w); auto hrs = [](double t) { return 13 + 1.0 * runHands(t * 1.5 + .05) / 1.3; };
+  auto w = track(1.0, .75); w->cine.refl = .96; w->cine.dof = 1; auto sink = [](double t) { return -.02 - .115 * smoothstep(.1, 1.7, t); }; auto c = w->keep(proto({.lamps = false})); w->add(c->node); c->node->rot = euler(0, .42, 0); const double R = .34; auto k = w->keep(clockFace(R)); N p = clockPost(k, 1.02); w->add(p); drive(*w, c)->live(*w); auto hrs = [](double t) { return waitClock(44 / 30. + t); };
   struct U { N n; vec3 p; }; std::vector<U> us; auto crew = [&](const char* who, vec3 at, const char* col, double yaw) { auto a = man(*w, who, at, "deadpan"); vec3 h = at + vec3{.20, 1.22, .16}; a->key({.t = -.5, .dur = 0, .gaze = vec2{yaw, .5}, .yaw = yaw * .6, .pitch = .1, .gripR = h}).key({.t = .8, .dur = .3, .gaze = vec2{-yaw, -.1}, .yaw = -yaw * .5, .pitch = 0}); a->live(*w); N u = umbrella(col, .85, 1.25); u->pos = h + vec3{0, .80, 0}; w->add(u); us.push_back({u, u->pos}); }; crew("h_rain_b", {-5.0, 0, -2.2}, "#31465a", .7); crew("h_rain_a", {-3.7, 0, -2.5}, "#8b9488", -.6);
   const vec3 C{-6.95, 1.02, -1.5}; w->tick([=](double t, World& q) { double s = sink(t); c->node->pos = {-3.95, s, -.9}; p->pos = {C.x, s, C.z}; k->show(hrs(t)); q.nearShadow = {{-5, .6, -.9}, 6}; }); ripples(*w, [](rng& r) { return vec3{-7.6 + 3.6 * r(), .012, -.2 + 2.4 * r()}; }, 40, 1.3, .13);
   // the clock in the water: its face drawn on the road where the eye would meet the mirrored clock

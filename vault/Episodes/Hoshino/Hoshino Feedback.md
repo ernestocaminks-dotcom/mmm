@@ -105,3 +105,35 @@ The 1985 broadcast could not be opened from here: YouTube asks for a sign-in aga
 - **"The decision" before the European no:** the right order in Motor Sport and autosport web. It names nobody, so it needs no credit.
 - **"Are waiting", line 13:** passes. The count is for the whole day, and the sign says whose count it is. "Have paid" would also be supported: Motor Sport writes that, according to the organisers, 83,100 "had paid their money". The note in the script that says otherwise is wrong.
 - **Titles:** all three hold. With title 1, the description must credit the magazine for the anger. It must also give Matsumoto's version of why nobody took over.
+
+## Final gate, round 1, quality controller, 2027-01-02
+
+**Verdict:** SEND BACK, `hoshino_v1.mp4` (1e22d6e0). The words, sound and texts hold; four faults are in the picture. Details in `Reviews/final 1.json`.
+
+| Where | Problem | Fix | Goes to |
+|---|---|---|---|
+| 7.07 to 10.27 s, shots 5 and 6 | The clock runs from 11:00 to about 3:03: four hours under the sign ABOUT 3 HOURS. At the cut at 8.53 s it jumps back from about 1:18 to 1:00 | Run on without a jump and stop just before 2:00 (real start 13:55), on the clock and in the puddle | Producer |
+| 30.23 to 31.40 s, shot 17; 39.03 to 40.70 s, shot 21 | REENACTMENT is missing, script lines 9 and 11 ask for it. Only ON RECORD stands over a drawn scene | Add the stamp to both, and to shot 16 (29.50 s) | Producer |
+| About 16.3 to 16.87 s, shot 9 | The green car of the fastest man (shot 3) stays on TRACK. His car left on lap 1 | Give that car another plain colour | Producer |
+| 34.07 to 37.10 s, shot 19 | The helmet is cut off straight and floats: no neck, shoulders or hands | Add shoulders and hands, or a darker dashboard edge in front of the cut | Producer |
+
+**Checked**
+
+- **Picture:** 3 frames a second, every frame around the cuts, 12 places full size. No sponsor marks, no caption over a face.
+- **Facts:** all 13 lines true as worded, pages opened again. The ticket photo prints an 11:00 start, JAF gives 13:55.
+- **Captions:** 201 of 201 words.
+- **Sound:** -14.5 LUFS, peak -1.4 dBFS, no holes. Qwen and Voxtral heard the film or parts of it, and both noticed the cut end.
+- **File:** 1080x1920, 30 frames a second, 58.8 s, 64.9 MB.
+- **A stranger:** understands it once, in my judgement. "Pace car" is explained by the picture.
+
+**Remarks, not faults**
+
+- Description: no listed source gives the planned 11:00 start. Add [the ticket photo](https://ameblo.jp/machinehero/entry-12624342780.html).
+- Shot 11: a listener in a white coat with pens looks like a doctor.
+- Shots 9 and 12: a yellow European car and a yellow Japanese car look like the same one.
+- Shots 18 and 23: the teammate in white has smooth hair from behind and curls from the front.
+- Shot 6: the clock in the puddle is not mirrored.
+
+**Needs a person's ears:** "drove on in anger" (35 to 37.2 s; two of four checks slipped), "Two teammates" (31.5 s), "Your call: race, or cancel" under the engine (56.7 s), sharp s sounds at 13.4, 14.9 and 52.7 s, and tone and taste.
+
+**Could not check:** music and effects apart from the voice; the 347 race winners behind "first Japanese driver", counted in the research, not again here.

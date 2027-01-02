@@ -11,7 +11,7 @@ double turnZ(double x, double z0) { return lerp(z0, pitZ(x), smoothstep(-156, -1
 std::function<vec3(double)> inPath(double x0, double v, double z0) { return [=](double t) { double x = x0 + v * t; return vec3{x, 0, turnZ(x, z0)}; }; }
 std::function<double(double)> inYaw(std::function<vec3(double)> P) { return [=](double t) { vec3 a = P(t - .02), b = P(t + .02); return -std::atan2(b.z - a.z, b.x - a.x); }; }
 W forkShot() {
-  auto w = track(.8, .9); const double V = 15; struct C { double x, z; bool in; }; int i = 0; for (auto q : {C{-133, 1.2, true}, C{-141, -2.6, false}, C{-148, 1.4, true}, C{-158, -2.2, false}, C{-163, 1.2, true}}) { auto P = q.in ? inPath(q.x, V, q.z) : lane_(q.x, V * 1.05, q.z); runner(*w, plainCar(PLAIN[(i * 2 + 1) % 7]), P, q.in ? inYaw(P) : nullptr, false); tailSpray(*w, P, 1.9, 1.9, 40, .34); i++; }
+  auto w = track(.8, .9); const double V = 15; struct C { double x, z; bool in; }; int i = 0; for (auto q : {C{-133, 1.2, true}, C{-141, -2.6, false}, C{-148, 1.4, true}, C{-158, -2.2, false}, C{-163, 1.2, true}}) { auto P = q.in ? inPath(q.x, V, q.z) : lane_(q.x, V * 1.05, q.z); runner(*w, plainCar(std::array<const char*, 5>{"#8d7a63", "#a85a48", "#c7c3b4", "#6f6a8a", "#7b8591"}[i]), P, q.in ? inYaw(P) : nullptr, false); tailSpray(*w, P, 1.9, 1.9, 40, .34); i++; }
   w->nearShadow = {{-122, 0, 3}, 26}; w->cine.dof = 0; w->camera = [](double t, Camera& m) { m.pos = {-148, 12.5 + .15 * t, 2.2}; m.fov = 50; m.lookAt({-117, .5, 3.1}); }; return w;
 }
 // ---- the cut through the road: a slab of asphalt, a sheet of water, one wheel of the car. The car stands still, the road runs
@@ -53,6 +53,6 @@ W leadsShot() {
   spray(*w, [=](double t) { return P(t) + vec3{6.5 - 3 * t, .3, 0}; }, -.8, .22, 46, 2.6, "#b4c0b8", .5, .8, .7, 2.6, {18, 0, 0}); w->camera = [=](double t, Camera& m) { double d = lerp(10.5, 6.0, smoothstep(0, .75, t)); m.pos = P(t) + vec3{d, .48, .7}; m.fov = 48; m.lookAt(P(t) + vec3{0, .78, .05}); }; return w;
 }
 W othersShot() {
-  auto w = track(.85, .95); const double V = 24; auto P = lane_(-5.5, V, -.9); auto c = runner(*w, {}, P, nullptr, true, "h_hel"); tailSpray(*w, P, 1.2, 3.0, 60, .5); double xs[] = {-30, -35, -44, -50, -60, -69}, zs[] = {1.3, -2.2, -.2, 2.2, -2.4, .8}; for (int i = 0; i < 6; i++) { auto Q = lane_(xs[i], V, zs[i]); runner(*w, plainCar(PLAIN[(i + 2) % 7]), Q, nullptr, true); tailSpray(*w, Q, 1.2, 2.8, 46, .5); }
+  auto w = track(.85, .95); const double V = 24; auto P = lane_(-5.5, V, -.9); auto c = runner(*w, {}, P, nullptr, true, "h_hel"); tailSpray(*w, P, 1.2, 3.0, 60, .5); double xs[] = {-30, -35, -44, -50, -60, -69}, zs[] = {1.3, -2.2, -.2, 2.2, -2.4, .8}; for (int i = 0; i < 6; i++) { auto Q = lane_(xs[i], V, zs[i]); runner(*w, plainCar(PLAIN[i + 2 < 7 ? i + 2 : 3]), Q, nullptr, true); tailSpray(*w, Q, 1.2, 2.8, 46, .5); }
   w->tick([=](double t, World& q) { c->wipe(.1 - .75 * std::cos(t * 8)); q.nearShadow = {{-6 + 14 * t, .5, 0}, 14}; }); w->camera = glide({{.t = 0, .p = {2.6, .75, 2.6}, .look = vec3{-4, .8, .2}, .fov = 54}, {.t = .30, .p = {2.6, .75, 2.6}, .look = vec3{-3.5, .85, .4}, .fov = 54}, {.t = 1.2, .p = {2.7, .95, 2.7}, .look = vec3{-8, .9, .2}, .fov = 44}}); return w;
 }

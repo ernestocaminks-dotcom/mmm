@@ -6,7 +6,7 @@ stage: "7 Quality check"
 owner: "Quality Controller"
 waiting_on: "Quality Controller"
 next_step: "Independent check of the finished film"
-rejections: 1
+rejections: 2
 retention_pass: 2027-01-02
 accuracy_pass: 2027-01-02
 script_locked: 2027-01-02

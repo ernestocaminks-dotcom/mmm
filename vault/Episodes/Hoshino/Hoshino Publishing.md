@@ -1,8 +1,8 @@
 ---
 type: publishing
 episode: "[[Hoshino]]"
-final_file: /mnt/project-files/shorts/hoshino/hoshino_v1.mp4
-final_sha: 1e22d6e0e985836c334f05765b1dfe39ecc9fd63d1fb27a0e8a9ac8bf6818769
+final_file: /mnt/project-files/shorts/hoshino/hoshino_v2.mp4
+final_sha: 454987f30bf4d3a42be7ad48c8b6e403691f8a5fd76ac74645c215ef261f6682
 networks: [youtube, tiktok, instagram]
 youtube_privacy: public
 tiktok: {privacyLevel: PUBLIC_TO_EVERYONE, allowComment: true, allowDuet: true, allowStitch: true, brandOrganic: false, brandedContent: false, consent: true}
@@ -45,6 +45,7 @@ The car and the race, Racing on, autosport web (Japanese): https://www.as-web.jp
 The teammate's version, Motorz (Japanese): https://motorz.jp/race/36830
 Official result and crowd figure, JAF (Japanese): https://motorsports.jaf.or.jp/results/search/1985/race/1985-9999-89
 Who stopped, and when, RacingSportsCars: https://www.racingsportscars.com/results/Fuji-1985-10-06.html
+The planned 11:00 start, on a spectator's ticket (Japanese blog, photo): https://ameblo.jp/machinehero/entry-12624342780.html
 
 Scenes are animated reconstructions, not archive footage. The characters are our own designs, not likenesses. The narrator is an AI voice.
 
