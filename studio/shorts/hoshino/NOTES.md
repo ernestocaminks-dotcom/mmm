@@ -15,3 +15,4 @@
 - Second half render done (rhalf2). Next: make.py half, film sheets with step3.py at 3 fps, fixes.
 - Third round: signs were over his face, clock under caption, map and grid under signs, film lost 6 frames (still of 2 s): fixed; render angry press puddle map order accidents.
 - Whole film seen at 3 fps (g1-g3), no fault left that I see. Word "Two" lifted in the mix and effects ducked at shot mates. preview_half.mp4 copied. Next: full render (part B): JOBS=4 LP_NUM_THREADS=1 bash render.sh, then python3 make.py.
+- Fourth round (coordinator's notes), rendered half size: accidents (listeners closer, shorter push), float and grooves (grey-green water), out (crossing umbrella removed, plain cut at 2.16), pace (square lamps, black bumper and side strips). Voice: `voice/swap.py leads=0 anger=2` after trim.py; slots unchanged, no cut moved. All words of both lines right in the full mix. Full render is run by the coordinator.

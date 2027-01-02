@@ -157,7 +157,7 @@ def sound():
     # 19, 20: wiper beat, then wind and rain from high up
     R("eyes",.24);d=dur("eyes");en(at("eyes"),bp(eng([(0,.85),(d,.95)],d,8.),60,1100),.30,.05,.08);[put(at("eyes",.05+.757*i),wiper(),.34) for i in range(4)];d=dur("map")+.05;put(at("map"),fade(nm(bp(nz(d),110,900)*(1+.5*np.sin(2*np.pi*.9*tt(d)))),.1,.1),.28);R("map",.13,.6);en(at("map"),bp(eng([(0,.9),(d,1.0)],d,8.),60,900)*np.interp(tt(d),[0,.9,d],[1,.15,.1]),.34,.03,.08)
     # 21, 22: it passes, it stops; crew without words
-    d=dur("flag")+.15;en(at("flag"),flyby(d,1.0,.70),1.0,.06,.25);R("flag",.18);put(at("flag",.95),slap()[:int(.6*SR)],.30);d=.9;en(at("out"),eng([(0,.42),(.45,.38),(.75,.18),(d,.1)],d,15.)*np.interp(tt(d),[0,.5,d],[1,.8,0]),.26,.03,.2);R("out",.26);d=dur("out")-.4;put(at("out",.35),fade(crew(d),.3,.3),.15);put(at("out",.62),fx("clunk",.2),.16);put(at("out",2.02),fx("cloth",.45),.20);put(at("out",.25),fx("cloth",.4),.12)
+    d=dur("flag")+.15;en(at("flag"),flyby(d,1.0,.70),1.0,.06,.25);R("flag",.18);put(at("flag",.95),slap()[:int(.6*SR)],.30);d=.9;en(at("out"),eng([(0,.42),(.45,.38),(.75,.18),(d,.1)],d,15.)*np.interp(tt(d),[0,.5,d],[1,.8,0]),.26,.03,.2);R("out",.26);d=dur("out")-.4;put(at("out",.35),fade(crew(d),.3,.3),.15);put(at("out",.62),fx("clunk",.2),.16);put(at("out",.25),fx("cloth",.4),.12)
     # 23: room tone; the tick returns and stops dead on "sooner"
     put(at("press"),fade(amb("room",dur("press")),.1,.1),.09);P("press",2.2,.06,"cloth",.5)
     for i in range(5): put(at("press",3.66+.16*i),tick(1 if i%2==0 else .89),.50)
