@@ -19,3 +19,4 @@ Round 2 written and seen as stills: all nine notes done. visorpic.py makes first
 ## Round 3 DONE: all 7 fixes in the half film (56.6 s, -14.3 LUFS, TP -1.2), hear.py ok, checks in /tmp/kojima_sheets/r3_full.jpg and film_r3_a..c.jpg. out/kojima/shots is deleted: render.sh makes all 30. Full render: JOBS=4 LP_NUM_THREADS=1 bash render.sh && python3 make.py
 
 2027-01-01: the engine pass from freesound 751867 was NonCommercial: removed; flyby() in make.py now uses 472610. Full render started 23:25 UTC.
+2027-01-02, round 1 sent back, fixed: shots 18/19 hands stay at his sides; shot 25 drop falls from under the sill, flat rings; voice line "last": a 45 ms gap and its own s between "cars" and "still" (out/voice/last.wav is edited, mk.py alone gives the old one), words.json moved by 93 ms. Film v2.

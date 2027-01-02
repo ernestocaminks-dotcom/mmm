@@ -1,8 +1,8 @@
 ---
 type: publishing
 episode: "[[Kojima]]"
-final_file: /mnt/project-files/shorts/kojima/kojima_v1.mp4
-final_sha: e5068c030413190587461b499cdee3798d8b0daa60cbcf622018869fdfad10dc
+final_file: /mnt/project-files/shorts/kojima/kojima_v2.mp4
+final_sha: d0bb90b2c7846cbc2f28878c332f597f68f51400074279e2bb7e1232534b32a6
 networks: [youtube, tiktok, instagram]
 youtube_privacy: public
 tiktok: {privacyLevel: PUBLIC_TO_EVERYONE, allowComment: true, allowDuet: true, allowStitch: true, brandOrganic: false, brandedContent: false, consent: true}

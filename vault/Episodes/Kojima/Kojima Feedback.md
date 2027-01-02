@@ -105,3 +105,20 @@ One sentence: a film star faces down the inspector blocking his team's race car.
 - YouTube comments, upload dates and retention: not read.
 - The films themselves, and Car Graphic 1964: not read.
 
+
+## Quality Controller, round 1, 2027-01-02
+
+**Verdict: SEND BACK** on `kojima_v1.mp4` (e5068c03). Two picture faults. Words, facts, sound, rights and texts hold. Full review in `Reviews/final 1.json`.
+
+| Time | Fault | Fix | Who |
+|---|---|---|---|
+| 31.9 to 34.3 s, shots 18 and 19 | One hand of the chief mechanic is a ball about twice the size of the other, floating low between his legs, resting on nothing | Both hands the same size, on the cockpit edge or at his sides | Producer |
+| 45.93 to 46.4 s, shot 25 | The drop appears in front of the side panel, not from under the car as scripted, so it points to a place no source gives. The splash is a hard white ring like a dish | Start it below the sill; thin, flat ring | Producer |
+
+**Checked:** 1080x1920, 30 fps, 56.6 s, 77.4 MB. -14.4 LUFS, true peak -1.3 dBFS. Captions file equals the script, 206 of 206 words. 19 pages opened, licences included, 14 factual lines true as worded. Engine sound 472610 is CC0; the NonCommercial one is gone.
+
+**Heard by two audio models:** all words found. Both noticed the cut-off end; Voxtral also heard the known fault in an older film, which was not played to Qwen.
+
+**Remarks, not faults:** the two helpers in front smile at 53.3 s, the script says tired; the mechanic bares his teeth at 44.7 s, which may look like a grin; the roof straps stand off the metal at 12 s; the sheet bulges like a dome at 17 s; puddles have hard edges at 40.3 and 43 s; bare hand and hidden steering wheel at 38.3 s.
+
+**Needs a person's ears:** "last of the cars still running" (41.9 s), which two programs write as "car is still" when heard alone; the tone; the hard sound at the loop.

@@ -1,0 +1,165 @@
+{
+ "gate": "final",
+ "reviewer": "shorts-quality-controller",
+ "date": "2027-01-02",
+ "verdict": "SEND BACK",
+ "fingerprint": "9465392e6b22835bc61b0fc6186fe52b840cc4cfe93048884a52fb5b47fa5de9",
+ "lines": {
+  "1": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.autosport.com/f1/news/grand-prix-gold-japan-1976-5080356/5080356/",
+    "https://www.motorsportmagazine.com/archive/article/december-1976/34/japanese-grand-prix-4"
+   ],
+   "note": "Crash in Friday's second session, straight off on the outside with the front wheels sliding, into the barrier; race on Sunday. No cause in the picture."
+  },
+  "2": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.motorsportmagazine.com/archive/article/december-1976/34/japanese-grand-prix-4",
+    "https://www.as-web.jp/f1/182204/2"
+   ],
+   "note": "Both: driver without injury. Motor Sport: very serious damage to the metal body."
+  },
+  "3": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.autosport.com/f1/news/grand-prix-gold-japan-1976-5080356/5080356/",
+    "https://www.motorsportmagazine.com/archive/article/december-1976/34/japanese-grand-prix-4",
+    "https://www.wjsm.co.jp/article/race/a1177"
+   ],
+   "note": "Both reports: fourth after the first session, car from a small works, first Formula 1 appearance. Kyoto: Kojima's own interview."
+  },
+  "4": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.autosport.com/f1/news/grand-prix-gold-japan-1976-5080356/5080356/"
+   ],
+   "note": "Autosport alone: estate car roof, spare said to be ready to build up, visitors that evening found one aluminium sheet being folded. Credited and stamped REPORTED."
+  },
+  "5": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://car-me.jp/ahead/articles/9945"
+   ],
+   "note": "Kaira says he privately thought the race was over. HIS WORDS."
+  },
+  "6": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.as-web.jp/f1/182204/2",
+    "https://www.tipo-mag.com/nakaji_column011/",
+    "https://motorz.jp/race/101176/"
+   ],
+   "note": "autosport web and Tipo: people from the neighbouring garages. Motorz: Hasemi says unasked and unpaid."
+  },
+  "7": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.autosport.com/f1/news/grand-prix-gold-japan-1976-5080356/5080356/",
+    "https://www.tipo-mag.com/nakaji_column011/"
+   ],
+   "note": "Autosport: Friday evening, all Saturday, back Sunday morning. Tipo: two nights."
+  },
+  "8": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://car-me.jp/ahead/articles/9945",
+    "https://www.autosport.com/f1/news/grand-prix-gold-japan-1976-5080356/5080356/"
+   ],
+   "note": "ahead: back 40 hours after the crash. Autosport: Sunday morning."
+  },
+  "9": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://car-me.jp/ahead/articles/9945"
+   ],
+   "note": "Noticed at the fuelling before the race is the magazine's narration; that he is telling the driver for the first time is his own quote, at the December 2012 talk."
+  },
+  "10": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.formula1.com/en/results/1976/races/373/japan/starting-grid",
+    "https://www.motorsportmagazine.com/archive/article/december-1976/34/japanese-grand-prix-4",
+    "https://www.autosport.com/f1/news/grand-prix-gold-japan-1976-5080356/5080356/"
+   ],
+   "note": "Official grid: tenth with 1:13.880, Friday's time. Autosport: very wet."
+  },
+  "11": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.as-web.jp/f1/182204/2",
+    "https://car-me.jp/ahead/articles/9945"
+   ],
+   "note": "Hasemi says it would not even run straight; ahead says the same."
+  },
+  "12": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://motorsports.jaf.or.jp/results/search/1976/race/1976-9999-41",
+    "https://www.formula1.com/en/results/1976/races/373/japan/race-result",
+    "https://www.autosport.com/f1/news/grand-prix-gold-japan-1976-5080356/5080356/"
+   ],
+   "note": "Eleventh, 66 laps, seven down, nobody classified behind him. Autosport: rain over, low evening sun, track still damp."
+  },
+  "13": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://car-me.jp/ahead/articles/9945"
+   ],
+   "note": "Kaira: a little petrol was leaking, he feared a fire all race."
+  },
+  "14": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://car-me.jp/ahead/articles/9945",
+    "https://www.as-web.jp/f1/182204/2"
+   ],
+   "note": "Hasemi: did not know; knew the car was not right and did not want to drive; could not, thinking of everyone."
+  },
+  "15": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [],
+   "note": "A question. No fact."
+  }
+ },
+ "faults": [
+  "31.9 to 34.3 s, shots 18 and 19 (notice, secret): the chief mechanic's arm on the right of the picture hangs across his body and ends in a ball about twice as big as his other hand, floating low between his legs over the cockpit edge. It rests on nothing. It is the key moment of the film and the push in makes it bigger. Fix: both hands the same size, either on the cockpit edge or down at his sides, in both shots. Producer.",
+  "45.93 to 46.3 s, shot 25 (drop): the drop appears out of nothing in front of the painted side panel, beside the 51, and falls past the sill. The script says it falls from under the car, and nobody knows where the leak was, so the picture points to a place that no source gives. Fix: let it come out from below the sill. In the same shot, at 46.4 s, the splash is a hard white ring like a dish for some frames: make it thin and flat. Producer."
+ ],
+ "unresolved": [],
+ "checks": {
+  "picture": {
+   "verdict": "SEND BACK",
+   "evidence": "Every 10th frame of all 1,698 (3 a second), two frames either side of all 29 cuts, and close-ups of shots 1, 7, 10, 13 to 19, 22 to 25, 27 and 28. Every frame compared by program: cuts where the timing file says, no repeated stills. Signs, stamps and spelling match the script; no brand, sponsor or cause of the crash. Mechanic reads worried, not guilty. Front wheels in shot 27 only slightly out; cars seen ahead in shot 23; line 14 is cut on each sentence. Two faults, see the list."
+  },
+  "captions": {
+   "verdict": "PASS",
+   "evidence": ".srt equals the script by program, 206 of 206 words. Burned-in captions too, with 36 for thirty-six. No caption covers a face."
+  },
+  "audio": {
+   "verdict": "PASS",
+   "evidence": "ebur128: -14.4 LUFS, range 1.6 LU, true peak -1.3 dBFS. No gap under -40 dB longer than 0.15 s. By the stems against the mix: music about 15 dB and effects about 14 dB under the voice. The closing screech starts at about 56.2 s, after the last word."
+  },
+  "listening": {
+   "verdict": "PASS",
+   "evidence": "Qwen3-Omni, 10 clips over the whole film, the film whole and 7 short clips: all words right, one slip (up there), right on a short clip. Voxtral Mini, 9 clips and 11 shorter ones: drops small words and wrote 20 for forty, right on a short clip; Ride's for Friday's twice. Controls: both noticed the cut end; Voxtral also heard the known fault in nagata_part3.mp4 (Italy as early). That film was not played to Qwen. Both hear Kyoto, It's Friday and won't go straight. Qwen writes 'car is still running' on a 1.2 s clip, also on the clean voice, and the full phrase right in context. It says a buzz covers 'fire' and 'it', but reports tones on the clean voice too, and the levels show the effects 16 dB or more below those words. Not judged: tone and taste."
+  },
+  "speech": {
+   "verdict": "PASS",
+   "evidence": "faster-whisper small on this file's sound: all words in order, except 'car is still' for 'cars still'."
+  },
+  "sources": {
+   "verdict": "PASS",
+   "evidence": "19 pages opened with curl (licences included), all HTTP 200, and searched for each line, the disputed cause and the fastest lap. All 14 factual lines supported. Nothing from Tavily."
+  },
+  "audio_rights": {
+   "verdict": "PASS",
+   "evidence": "Freesound 472610 opened live: CC0, commercial use without permission. Kokoro-82M card: Apache 2.0. The old NonCommercial recording 751867 is not loaded by make.py, not in the sound folder and not in the texts. Credit is in the description. Music and effects are our own program, on the producer's word."
+  },
+  "publishing_package": {
+   "verdict": "PASS",
+   "evidence": "Title 49 characters, description 2,162, caption 427 with 5 hashtags, pinned comment 348: inside the limits. Claims match the sources: disputed cause, one article for the leak, Laffite's fastest lap. Settings as Ernesto's defaults, approvals empty. final_sha matches the file: 1080x1920, 30 fps, h264 and aac, 56.6 s, 77.4 MB. It must be stamped again for the new film."
+  }
+ }
+}
