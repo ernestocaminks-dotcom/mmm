@@ -20,6 +20,8 @@ results: {}
 
 ## Texts
 
+When a network needs its own words, add the label "TikTok caption" or "Instagram caption", bold and with a colon like the others. Without it, both use the shared caption.
+
 **Title:** 
 
 **Description:**

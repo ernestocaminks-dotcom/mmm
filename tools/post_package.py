@@ -47,7 +47,8 @@ def package(folder, with_gates=False):
     caption, comment = block(raw, "TikTok and Instagram caption"), block(raw, "Pinned comment")
     networks = pub.get("networks") or []
     tiktok = pub.get("tiktok") or {}
-    texts = {"youtube": f"{title}\n\n{description}", "tiktok": caption, "instagram": caption}
+    texts = {"youtube": f"{title}\n\n{description}", "tiktok": block(raw, "TikTok caption") or caption,
+             "instagram": block(raw, "Instagram caption") or caption}   # a network's own caption wins over the shared one
     # settings are part of what Ernesto approves, so they are in the fingerprint too
     texts_sha = sha(json.dumps([texts, comment, networks, tiktok, pub.get("youtube_privacy"), str(pub.get("audio_rights_checked"))],
                                sort_keys=True).encode())
@@ -74,7 +75,7 @@ def package(folder, with_gates=False):
     stop += [f"{g} is empty" for g in ("script_locked", "quality_pass", "video_approved") if not note.get(g)]
     if not pub.get("audio_rights_checked"):
         stop.append("audio_rights_checked is empty: check the licence of every voice, song and effect first")
-    if results:   # a second post of the same film is worse than a late one
+    if results and set(networks) <= set(results):   # a second post of the same film is worse than a late one
         stop.append(f"1Social already has an answer for {sorted(results)}: read it again with post_record.py, never post again")
     if film_sha and pub.get("approved_film") != film_sha:
         stop.append("Ernesto has not approved this exact film")
@@ -122,4 +123,6 @@ if __name__ == "__main__":
     elif stop:
         sys.exit("DO NOT POST\n" + "\n".join(f"- {s}" for s in stop))
     else:
+        done = frontmatter((EPISODES / sys.argv[1] / f"{sys.argv[1]} Publishing.md").read_text(encoding="utf8")).get("results") or {}
+        post["posts"] = [p for p in post["posts"] if p["network"] not in done]   # never offer a network that was already tried
         print(json.dumps(post, indent=1, ensure_ascii=False))

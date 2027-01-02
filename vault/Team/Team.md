@@ -14,6 +14,7 @@ The instructions of each agent live in the repository, in `.claude/agents/`. Thi
 | Producer | `<episode> Production`, the video | Quality Controller |
 | Quality Controller | `<episode> Feedback`, `Reviews/` | Ernesto watches and listens |
 | Publisher | `<episode> Publishing`, [[What the numbers say]] | Ernesto |
+| Community Manager (shorts-community) | Drafted replies, in the comment log | Researcher for every fact, then Ernesto |
 
 - Nobody passes their own work.
 - A reviewer gets the work and the rules, not the author's explanation.

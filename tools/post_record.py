@@ -1,6 +1,7 @@
 """Write what 1Social answered into the vault. The only way an episode becomes "9 Published".
 
 python3 tools/post_record.py "Nagata 4" receipt.json [receipt.json ...] [--link youtube=https://...]
+python3 tools/post_record.py "Nagata 4" list_posts.json --not-sent youtube    frees a network whose post never reached 1Social
 
 A receipt is the JSON that publish_post or list_posts returned, saved unchanged. An episode is
 published only when every approved network succeeded, public, with the approved text and settings.
@@ -12,6 +13,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from post_package import EPISODES, package
 from vault_check import frontmatter
 
+HISTORY = "# Publishing record\n\n| When (UTC) | Video | Network | Result | Link or reason | Posted by |\n|---|---|---|---|---|---|\n"
 HOSTS = {"youtube": r"(youtube\.com|youtu\.be)", "tiktok": r"tiktok\.com", "instagram": r"instagram\.com"}
 
 
@@ -66,7 +68,8 @@ def read(receipts, wanted, key="network"):
             if wrong and state == "posted":
                 state = "wrong " + " and ".join(wrong)
             results[n] = {"state": state, "url": url, "post": b.get("id"), "delivery": d.get("id"),
-                          "note": d.get("failureMessage") or "", "retry": d.get("nextRetryAt") or ""}
+                          "note": d.get("failureMessage") or "", "retry": d.get("nextRetryAt") or "",
+                          "when": d.get("settledAt") or b.get("createdAt") or ""}
     return results
 
 
@@ -75,6 +78,37 @@ def set_field(text, key, value):
     head, rest = re.match(r"(---\n.*?\n)(---\n.*)", text, re.S).groups()
     new, n = re.subn(rf"^{key}:.*$", lambda m: line, head, flags=re.M)
     return (new if n else head + line + "\n") + rest
+
+
+def history(path, name, results):
+    """One line per video and network in the publishing record, replaced when the answer changes."""
+    text = path.read_text(encoding="utf8") if path.is_file() else HISTORY
+    for n, r in results.items():
+        when = str(r.get("when") or "")[:16].replace("T", " ")
+        line = f"| {when} | {name} | {n} | {r['state']} | {r.get('url') or r.get('note') or ''} | 1Social |"
+        old = re.search(rf"^\| [^|]*\| {re.escape(name)} \| {n} \|.*\| 1Social \|$", text, re.M)
+        text = text.replace(old[0], line) if old else text.rstrip("\n") + "\n" + line + "\n"
+    path.write_text(text, encoding="utf8")
+
+
+def free(folder, network, receipt, now=None):
+    """Allows one network again, only when 1Social's own list shows that the post was never made."""
+    pub = folder / f"{folder.name} Publishing.md"
+    results = frontmatter(pub.read_text(encoding="utf8")).get("results") or {}
+    wanted = next(p for p in package(folder)[1]["posts"] if p["network"] == network)
+    if results.get(network, {}).get("state") != "sent, no answer yet":
+        return "only a post without any answer can be freed"
+    sent = datetime.datetime.fromisoformat(results[network]["when"])
+    if (now or datetime.datetime.now(datetime.timezone.utc)) - sent < datetime.timedelta(minutes=30):
+        return "wait 30 minutes: a late post may still appear"
+    if "broadcasts" not in receipt or receipt.get("nextCursor"):
+        return "this needs the whole answer of list_posts"
+    if any(d.get("platform") == network and [s.get("text") for s in b.get("segments", [])] == [wanted["text"]]
+           for b in broadcasts(receipt) for d in b.get("deliveries", [])):
+        return "1Social has this post. Record it, never post again"
+    del results[network]
+    pub.write_text(set_field(pub.read_text(encoding="utf8"), "results", results), encoding="utf8")
+    return ""
 
 
 def record(folder, receipts, today, links=None):
@@ -91,6 +125,8 @@ def record(folder, receipts, today, links=None):
         if results.get(n, {}).get("state") == "posted, link missing" and link(url, n):
             results[n].update(state="posted", url=url)
     pub.write_text(set_field(pub.read_text(encoding="utf8"), "results", results), encoding="utf8")
+
+    history(folder.parent / "Publishing record.md", name, results)
 
     public = wanted.get("youtube", {}).get("settings", {}).get("privacyStatus", "public") == "public" \
         and wanted.get("tiktok", {}).get("settings", {}).get("privacyLevel", "PUBLIC_TO_EVERYONE") == "PUBLIC_TO_EVERYONE"
@@ -109,6 +145,9 @@ def record(folder, receipts, today, links=None):
 if __name__ == "__main__":
     if len(sys.argv) < 3:
         sys.exit(__doc__)
+    if "--not-sent" in sys.argv:
+        why = free(EPISODES / sys.argv[1], sys.argv[sys.argv.index("--not-sent") + 1], json.loads(pathlib.Path(sys.argv[2]).read_text(encoding="utf8")))
+        sys.exit(f"REFUSED: {why}" if why else print("free to post once more"))
     links = dict(a.split("=", 1) for f, a in zip(sys.argv, sys.argv[1:]) if f == "--link")
     files = [a for f, a in zip(sys.argv[1:], sys.argv[2:]) if a != "--link" and f != "--link"]
     done, results, wanted = record(EPISODES / sys.argv[1], [json.loads(pathlib.Path(p).read_text(encoding="utf8")) for p in files],

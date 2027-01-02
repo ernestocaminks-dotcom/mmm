@@ -58,10 +58,10 @@ Once a day the Orchestrator:
 3. Write the film's `sha256sum` as `final_sha` in the publishing note, because GitHub checks the gate without having the film. Run `python3 tools/film_check.py "<episode>"`, which decodes the real file to the end, and `tools/listen.py`. The Quality Controller reviews that exact film and package.
 4. Run `python3 tools/post_package.py "<episode>" --stamp`. Send Ernesto the film, every text, the networks, who can see it, the TikTok settings and TikTok's music sentence. The question says that yes means it is posted.
 5. After the yes: date in `video_approved`, the two fingerprints in the Publishing note, Ernesto's words in the feedback note.
-6. Run `python3 tools/post_package.py "<episode>"`. Anything other than a printed post means stop.
+6. Run `python3 tools/post_package.py "<episode>"`. Anything other than a printed post means stop. It leaves out every network that was already tried.
 7. Look at the channel's page and 1Social's list, in case Ernesto already posted it.
 8. Upload the film, run the preview, then publish one network per call with the printed `idempotencyKey`.
-9. Save each answer as a file and run `python3 tools/post_record.py "<episode>" <files>`. Read again with `list_posts` until nothing is waiting. Never post a second time because an answer is late.
+9. Save each answer as a file and run `python3 tools/post_record.py "<episode>" <files>`. Read again with `list_posts` until nothing is waiting. Never post a second time because an answer is late. If no answer came at all, `--not-sent` frees that network only when 1Social's list shows no such post after 30 minutes.
 10. When it says PUBLISHED, send Ernesto the links and the pinned comment.
 
 **Found in the test of 27 December 2026:**
@@ -70,6 +70,16 @@ Once a day the Orchestrator:
 - 1Social's answer names YouTube's privacy only when it is not public. Open the link from outside the account to confirm that a public post is public.
 - TikTok reported success for a private post but returned no link and did not repeat the settings.
 - Instagram has no private option, so its first real post is its first full test.
+
+## Comments
+
+Rules and who approves: [[Comment replies]]. Every post and its result: [[Publishing record]].
+
+1. In the daily run, read Instagram with `list_post_comments`, save the answer as a file and run `python3 tools/comments.py read instagram <file>`. YouTube the same way once its read-only key exists. TikTok is read by hand until a connection is chosen.
+2. Start `shorts-community`. A second agent, `shorts-researcher`, checks every draft that names a fact.
+3. Show Ernesto the drafts beside the comments, in one message, only when there are any.
+4. After a yes: `approve` with Ernesto's words, then send one reply per call. The guard writes the attempt down before it goes.
+5. Read the comments again. The reply showing under the comment is the only proof that it went out. An uncertain reply is never sent again until `not-sent` accepts a fresh list.
 
 ## What stays outside
 
