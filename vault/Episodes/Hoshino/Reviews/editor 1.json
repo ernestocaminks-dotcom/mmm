@@ -1,0 +1,233 @@
+{
+ "gate": "editor",
+ "reviewer": "shorts-retention-editor",
+ "date": "2027-01-02",
+ "verdict": "SEND BACK",
+ "fingerprint": "51678fe6974640b70b3ce5303f4a3ccea18c21eba57b94bbef6ba6e3ec172eaf",
+ "lines": {
+  "1": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://web.motormagazine.co.jp/_ct/17258178",
+    "https://motorsports.jaf.or.jp/results/search/1985/race/1985-9999-89"
+   ],
+   "note": "Won: JAF. 'Even at the press conference his anger did not subside': caption, one publisher, credited aloud."
+  },
+  "2": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.motorsportmagazine.com/archive/article/november-1985/21/world-endurance-championship/"
+   ],
+   "note": "'Massive double spin during the warm-up'; he 'reported that conditions were absolutely undriveable'. Stuck had pole. One report."
+  },
+  "3": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://ameblo.jp/machinehero/entry-12624342780.html",
+    "https://motorsports.jaf.or.jp/results/search/1985/race/1985-9999-89",
+    "https://www.motorsportmagazine.com/archive/article/november-1985/21/world-endurance-championship/"
+   ],
+   "note": "The ticket photo prints an 11:00 start; JAF gives 13:55; Motor Sport says the start was delayed. Five laps behind the pace car fell inside the wait."
+  },
+  "4": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.motorsportmagazine.com/archive/article/november-1985/21/world-endurance-championship/",
+    "https://www.as-web.jp/racing-on/687050",
+    "https://motorsports.jaf.or.jp/results/search/1985/race/1985-9999-89"
+   ],
+   "note": "Motor Sport: the steward ruled that it would go ahead, shorter. Autosport web gives 2 hours or 76 laps; JAF planned 226 laps and lists 62. The shortening does not rest on Motor Sport alone."
+  },
+  "5": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.motorsportmagazine.com/archive/article/november-1985/21/world-endurance-championship/",
+    "https://www.as-web.jp/racing-on/687050",
+    "https://www.racingsportscars.com/results/Fuji-1985-10-06.html"
+   ],
+   "note": "Collective decision; withdrawals at 0 to 11 laps. One British car is listed with turbo trouble, not weather, so never 'every European car'."
+  },
+  "6": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.motorsportmagazine.com/archive/article/november-1985/21/world-endurance-championship/",
+    "https://ameblo.jp/jkatais/entry-12617659300.html"
+   ],
+   "note": "German rain tyres aquaplaning; a spectator says the overseas teams had no deep-grooved tyres. Bell made the accident point at the prize-giving."
+  },
+  "7": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.racingsportscars.com/results/Fuji-1985-10-06.html"
+   ],
+   "note": "27, 48, 85 and 86, all Japanese entrants: withdrawn due to weather."
+  },
+  "8": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.motorsportmagazine.com/archive/article/november-1985/21/world-endurance-championship/",
+    "https://ameblo.jp/machinehero/entry-12624342780.html"
+   ],
+   "note": "Deep grooves; his tyres 'coped efficiently with the lakes and rivers'. Car number and colours seen in the spectator's photo."
+  },
+  "9": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://motorsports.jaf.or.jp/results/search/1985/race/1985-9999-89",
+    "https://www.racingsportscars.com/grid/Fuji-1985-10-06.html",
+    "https://www.racingsportscars.com/results/Fuji-1985-10-06.html",
+    "https://www.as-web.jp/racing-on/687050"
+   ],
+   "note": "Third; both cars ahead were the works Porsches, 0 laps, withdrawn."
+  },
+  "10": {
+   "verdict": "NEEDS WORDING",
+   "opened": [
+    "https://www.racingsportscars.com/results/Fuji-1985-10-06.html",
+    "https://motorsports.jaf.or.jp/results/search/1985/race/1985-9999-89",
+    "https://web.motormagazine.co.jp/_ct/17258178"
+   ],
+   "note": "Others racing: true. 'Two teammates are waiting to take over': the pages say they were entered with him and never drove. None shows them waiting; only the unheard broadcast subtitles do."
+  },
+  "11": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://web.motormagazine.co.jp/_ct/17258178",
+    "https://www.as-web.jp/racing-on/687050"
+   ],
+   "note": "Neither co-driver held the wheel. Web Motor Magazine also prints a reason, which the script omits: see fault 3."
+  },
+  "12": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://motorsports.jaf.or.jp/results/search/1985/race/1985-9999-89",
+    "https://www.as-web.jp/racing-on/687050",
+    "https://web.motormagazine.co.jp/_ct/17258178",
+    "https://impul.co.jp/team/driver/sf_kazuyoshi_hoshino.php"
+   ],
+   "note": "62 laps against 61 in 2:01:10.79. First Japanese win in a four-wheeled world championship: three Japanese pages, no independent list."
+  },
+  "13": {
+   "verdict": "NEEDS WORDING",
+   "opened": [
+    "https://web.motormagazine.co.jp/_ct/17258178"
+   ],
+   "note": "Content supported, order reversed: the page prints 'race or cancel, they should decide sooner' first, the drivers second. The word is closer to 'tension' than 'strain'. Nobody is named as 'they'."
+  },
+  "14": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://motorsports.jaf.or.jp/results/search/1985/race/1985-9999-89",
+    "https://web.motormagazine.co.jp/_ct/17258178",
+    "https://www.motorsportmagazine.com/archive/article/november-1985/21/world-endurance-championship/"
+   ],
+   "note": "83,100 in JAF and on the blackboard in the photo; Motor Sport: 'according to the organisers 83,100 spectators had paid their money'."
+  }
+ },
+ "faults": [
+  {
+   "weight": 1,
+   "line": 13,
+   "fault": "Accuracy. His two points are told in reverse order, and 'they should have decided' accuses someone the page does not name. The reversal also puts the plain reason last and buries the human one.",
+   "fix": "\"At the press conference, he's still angry, the first magazine reports. It should have been decided sooner, he says: race, or cancel. And people should understand the tension drivers feel before a race.\""
+  },
+  {
+   "weight": 2,
+   "line": 10,
+   "fault": "Accuracy. 'Waiting to take over' is not on any page opened; it is known only from unheard subtitles (Tavily). The line also repeats shot 18.",
+   "fix": "\"Two teammates are entered to share his car. They never drive.\" Shots 18 and 19 keep the REENACTMENT stamp."
+  },
+  {
+   "weight": 3,
+   "line": 11,
+   "fault": "The best link in the story is missing. The same caption that prints the anger says the two never drove because he had decided on an angry solo run. Autosport web says he was kept in because he knew the track. Without this the anger vanishes from 0:04 to 0:46 and the wait pays too little.",
+   "fix": "Add: \"Why? That magazine says he chose to drive alone, angry. Another says he stayed in because he knew the track.\" Stamp: REPORTED, ACCOUNTS DIFFER. Research to update F19 and check the translation; Matsumoto's version goes in the description."
+  },
+  {
+   "weight": 4,
+   "line": 1,
+   "fault": "The credit stands between the win and the contradiction, so 'angry' lands at about 3.4 s, on the swipe point.",
+   "fix": "\"This driver just won the race. And he's angry, a Japanese magazine reports.\" 'Angry' now lands at about 2.6 s and the credit trails. The anger rests on one publisher, so the credit stays spoken."
+  },
+  {
+   "weight": 5,
+   "line": 2,
+   "fault": "A second magazine credit straight after the first, then three ideas in 5.2 s. By 0:08 a stranger has heard two magazines and no story.",
+   "fix": "\"Hours earlier, the fastest man in qualifying calls this track undriveable.\" The voice credits the man himself. The spin is shown, not said: stamp REPORTED, MOTOR SPORT, 1985."
+  },
+  {
+   "weight": 6,
+   "line": 4,
+   "fault": "Third magazine credit in 13 seconds, and not needed: autosport web and JAF also show that the race was shortened.",
+   "fix": "\"The officials decide: race, but shorter.\" Research to split F6: the shortening is corroborated; the pressure on the steward stays unverified and unused."
+  },
+  {
+   "weight": 7,
+   "line": 3,
+   "fault": "The flat stretch, about 0:08 to 0:13: four fragments about nothing happening, and people sitting in a room. 'They' is nobody.",
+   "fix": "\"The start is delayed about three hours. Race, or cancel?\" End on the question, and let line 4 answer it at once. Replace shot 6 by one picture that moves: the grid under umbrellas, the puddle rising round a wheel as the clock jumps."
+  },
+  {
+   "weight": 8,
+   "line": 7,
+   "fault": "Flat on its own, and it arrives after the reasons, so it sounds like a footnote.",
+   "fix": "Join it to line 8 so that it sets up the turn: \"A few Japanese cars pull in too. This white car doesn't. Its deep-grooved tyres still grip.\""
+  },
+  {
+   "weight": 9,
+   "line": 9,
+   "fault": "Going back to 'two Porsches pull in' after the European teams already pulled in sounds like two more cars. A newcomer does not know that they were first and second.",
+   "fix": "\"He started third. The two cars ahead pull in, and he leads. Others race on behind.\""
+  },
+  {
+   "weight": 10,
+   "line": 14,
+   "fault": "'It's your call. What do you decide?' is three short pushes at the viewer, and nothing in the voice makes cancelling cost anything.",
+   "fix": "\"Eighty-three thousand people have paid, the organisers say. Your call: race, or cancel?\" Motor Sport says they had paid. Unlike Kojima's last line it asks for the official's decision, not the driver's."
+  },
+  {
+   "weight": 11,
+   "line": 6,
+   "fault": "Shot 11: a driver holding up three fingers is an invented gesture for a real man's remark about serious accidents.",
+   "fix": "Show him speaking, hands still. The sign carries the number. \"They have reasons\" can go: the next sentence proves it."
+  }
+ ],
+ "unresolved": [
+  "Line 10: 'waiting to take over' has no page that could be opened. Reword, or have the broadcast heard."
+ ],
+ "scores": {
+  "hook": 7,
+  "clarity": 7,
+  "escalation": 6,
+  "payoff": 7,
+  "next_one": 6
+ },
+ "rewrite": {
+  "spoken_words": 208,
+  "seconds_at_3_5": 59.4,
+  "lines": {
+   "1": "This driver just won the race. And he's angry, a Japanese magazine reports.",
+   "2": "Hours earlier, the fastest man in qualifying calls this track undriveable.",
+   "3": "The start is delayed about three hours. Race, or cancel?",
+   "4": "The officials decide: race, but shorter.",
+   "5": "The European teams decide: no. They follow the pace car, then, one by one, pull into the pits.",
+   "6": "Their rain tyres float on the water. One of their drivers later points to three serious accidents at recent races.",
+   "7": "A few Japanese cars pull in too. This white car doesn't. Its deep-grooved tyres still grip.",
+   "8": "He started third. The two cars ahead pull in, and he leads. Others race on behind.",
+   "9": "Two teammates are entered to share his car. They never drive.",
+   "10": "Why? That magazine says he chose to drive alone, angry. Another says he stayed in because he knew the track.",
+   "11": "After two hours, he wins by a lap, the first Japanese driver to win a world championship race on four wheels.",
+   "12": "At the press conference, he's still angry, the first magazine reports. It should have been decided sooner, he says: race, or cancel. And people should understand the tension drivers feel before a race.",
+   "13": "Eighty-three thousand people have paid, the organisers say. Your call: race, or cancel?"
+  },
+  "note": "13 rows. Old 7 and 8 are joined, old 9 takes the first half of old 10, the rest of 10 and 11 become row 9, row 10 is new. The rewrite needs its own facts review."
+ },
+ "notes": {
+  "basis": "Scores and swipe points are my judgement, not measured results.",
+  "order": "Keep it: win, no, wait, race, no, he stays, win, reason. Opening on the two teammates needs no credit but hides the contradiction that carries the film.",
+  "credits": "Two of five move off the voice (lines 2 and 4). The two for the anger and the one for the crowd stay. Row 10 names two accounts because they disagree.",
+  "kojima": "Same track, rain, a magazine reveal and a closing question that loops to shot 1. The shape differs, but do not post them back to back.",
+  "sources": "All listed pages opened directly today. Ticket, car and press conference photos were looked at. YouTube was not tried; F21 to F25 stay out.",
+  "independence": "Research labels were supplied with the task, and I read the writer's notes because the script file was printed whole. Verdicts come from the pages."
+ }
+}

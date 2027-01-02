@@ -1,0 +1,153 @@
+{
+ "gate": "facts",
+ "reviewer": "shorts-researcher",
+ "date": "2027-01-02",
+ "verdict": "SEND BACK",
+ "fingerprint": "51678fe6974640b70b3ce5303f4a3ccea18c21eba57b94bbef6ba6e3ec172eaf",
+ "lines": {
+  "1": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://web.motormagazine.co.jp/_ct/17258178",
+    "https://motorsports.jaf.or.jp/results/search/1985/race/1985-9999-89",
+    "https://plaza.rakuten.co.jp/norizowimpul/diary/202001050001",
+    "https://ameblo.jp/machinehero/entry-12624342780.html"
+   ],
+   "note": "F15, F20, F26. The magazine's caption: his anger did not subside even at the press conference. One publisher, credited aloud and stamped REPORTED. A fan who owns a recording of the broadcast separately remembers the angry winner's interview: support, not proof. Car picture matches the photos."
+  },
+  "2": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.motorsportmagazine.com/archive/article/november-1985/21/world-endurance-championship/",
+    "https://motorsports.jaf.or.jp/results/search/1985/race/1985-9999-89"
+   ],
+   "note": "F1, F3. Massive double spin in the warm-up; conditions 'absolutely undriveable'; Stuck's car had the best time, 1:15.92. Warm-up in the morning, start 13:55, so 'hours earlier' holds."
+  },
+  "3": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://ameblo.jp/machinehero/entry-12624342780.html",
+    "https://motorsports.jaf.or.jp/results/search/1985/race/1985-9999-89",
+    "https://www.motorsportmagazine.com/archive/article/november-1985/21/world-endurance-championship/",
+    "https://ameblo.jp/r390gt1/entry-11637205367.html"
+   ],
+   "note": "F4. I read the 11:00 start on the photographed ticket; JAF gives 13:55. One fan says four hours, so 'about' is needed. The five laps behind the pace car at lunchtime (F5) were not a start, so nothing said is false. Nothing in voice or sign may say that no car moved."
+  },
+  "4": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.motorsportmagazine.com/archive/article/november-1985/21/world-endurance-championship/",
+    "https://www.as-web.jp/racing-on/687050"
+   ],
+   "note": "F6. Credited. Motor Sport names one FISA steward who decided, with the organisers pressing him; 'officials' is a fair general word and shot 7 shows a discussion. Exact alternative, same length: 'It's decided, the British magazine says: race, but shorter.'"
+  },
+  "5": {
+   "verdict": "NEEDS WORDING",
+   "opened": [
+    "https://www.motorsportmagazine.com/archive/article/november-1985/21/world-endurance-championship/",
+    "https://www.as-web.jp/racing-on/687050",
+    "https://www.racingsportscars.com/results/Fuji-1985-10-06.html",
+    "https://motorsports.jaf.or.jp/results/search/1985/race/1985-9999-89",
+    "https://plaza.rakuten.co.jp/norizowimpul/diary/202001050001",
+    "https://motorz.jp/race/36830"
+   ],
+   "note": "F7. That they had already decided before following the pace car rests on Motor Sport alone. A fan with a recording writes that the start was to be settled after looking at the track behind the pace car, and that they then came in; autosport web and Motorz also place the withdrawal during those laps. The line states the disputed order as fact, uncredited, under ON RECORD. New wording: 'The European teams decide too: no. Behind the pace car, one by one, they turn into the pits.' True in both accounts. Laps when they left, 0 to 11, support 'one by one'."
+  },
+  "6": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.motorsportmagazine.com/archive/article/november-1985/21/world-endurance-championship/",
+    "https://ameblo.jp/jkatais/entry-12617659300.html"
+   ],
+   "note": "F9, F10. German Dunlops aquaplaning, drivers helpless; the grandstand witness says they had no deep-grooved tyres. Bell's point about three serious accidents was made at the prize-giving, so 'later' is right. REPORTED is right."
+  },
+  "7": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.racingsportscars.com/results/Fuji-1985-10-06.html",
+    "https://motorsports.jaf.or.jp/results/search/1985/race/1985-9999-89",
+    "https://plaza.rakuten.co.jp/norizowimpul/diary/202001050001"
+   ],
+   "note": "F8. Both Mazdas and two private Porsches from Japan withdrew for the weather, after 6 to 10 laps. The fan with a recording also counts four."
+  },
+  "8": {
+   "verdict": "NEEDS WORDING",
+   "opened": [
+    "https://www.motorsportmagazine.com/archive/article/november-1985/21/world-endurance-championship/",
+    "https://ameblo.jp/jkatais/entry-12617659300.html",
+    "https://motorz.jp/race/36830",
+    "https://web.motormagazine.co.jp/_ct/17258178"
+   ],
+   "note": "F9. Deep grooves hold. 'They still grip' is too absolute: Motorz writes that his car aquaplaned in puddles on almost every lap and he controlled it; Motor Sport says the tyres 'coped efficiently'. New wording: 'They cope better.' Shot 14: the tyre throws water aside and keeps more contact, not perfect grip. 'The white car doesn't' is true of withdrawing; he did stop once for fuel (F18)."
+  },
+  "9": {
+   "verdict": "NEEDS WORDING",
+   "opened": [
+    "https://motorsports.jaf.or.jp/results/search/1985/race/1985-9999-89",
+    "https://www.racingsportscars.com/results/Fuji-1985-10-06.html",
+    "https://ameblo.jp/jkatais/entry-12617659300.html",
+    "https://ameblo.jp/machinehero/entry-12624342780.html",
+    "https://plaza.rakuten.co.jp/norizowimpul/diary/202001050001"
+   ],
+   "note": "F7, F14. Each part is true, the order is not. The two works Porsches left first, on lap 1 (0 laps). Placed after lines 5 and 7 in the present tense, they seem to leave after the others, and he seems to take the lead late. New wording: 'He started third. Both Porsches ahead left first. He leads.' 'He leads' holds: the grandstand witness has him at the front behind the pace car with both already in the pits. Shot 15 may stay."
+  },
+  "10": {
+   "verdict": "NEEDS WORDING",
+   "opened": [
+    "https://www.racingsportscars.com/results/Fuji-1985-10-06.html",
+    "https://motorsports.jaf.or.jp/results/search/1985/race/1985-9999-89",
+    "https://motorz.jp/race/36830",
+    "https://web.motormagazine.co.jp/_ct/17258178",
+    "https://www.racingsportscars.com/photo/Fuji-1985-10-06.html"
+   ],
+   "note": "F15, F17, F19. First sentence true: sixteen classified. 'Are waiting to take over' is not supported: no page I opened says they stood ready, and Motorz writes that Matsumoto declined the change. The waiting was seen only through Tavily. New wording: 'Two teammates are entered to drive too.' Shot 18 may stay as staging."
+  },
+  "11": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://web.motormagazine.co.jp/_ct/17258178",
+    "https://www.as-web.jp/racing-on/687050",
+    "https://www.racingsportscars.com/photo/Fuji-1985-10-06.html"
+   ],
+   "note": "F17. Neither drove. RacingSportsCars lists both as not starting, so DROVE: 0 LAPS holds. JAF prints all three names, as it does for other cars."
+  },
+  "12": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://motorsports.jaf.or.jp/results/search/1985/race/1985-9999-89",
+    "https://www.motorsportmagazine.com/archive/article/november-1985/21/world-endurance-championship/",
+    "https://www.racingsportscars.com/results/Fuji-1985-10-06.html",
+    "https://www.as-web.jp/racing-on/687050",
+    "https://web.motormagazine.co.jp/_ct/17258178",
+    "https://impul.co.jp/team/driver/sf_kazuyoshi_hoshino.php",
+    "https://www.racingsportscars.com/championship/World%20Championship.html",
+    "https://jahfa.jp/en/inductees/069KenjiroShinozuka.html"
+   ],
+   "note": "F15, F28. 62 laps in 2:01:10.79, next two on 61. Independent check: I read the winner line of all 347 world sportscar championship results RacingSportsCars lists from 1953 to 1985; no Japanese driver wins before Fuji 1985. The first Japanese win of a world rally is 1991 (JAHFA). Not checked from a list: Formula One and karting. Three publications, including his team, state the claim for four wheels."
+  },
+  "13": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://web.motormagazine.co.jp/_ct/17258178"
+   ],
+   "note": "F17, F20, F26. The caption gives both points: decide sooner, go ahead or cancel; and understand how tense drivers are before a race. The order is swapped, the meaning is not. One publisher, credited. Photo: cream overalls with dark blue panels, green blackboard, two teammates beside him."
+  },
+  "14": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.motorsportmagazine.com/archive/article/november-1985/21/world-endurance-championship/",
+    "https://motorsports.jaf.or.jp/results/search/1985/race/1985-9999-89",
+    "https://web.motormagazine.co.jp/_ct/17258178"
+   ],
+   "note": "F29. 83,100 in JAF, 'according to the organisers' in Motor Sport, and in chalk on the blackboard."
+  }
+ },
+ "faults": [
+  "Line 5: the decision before the pace car laps is one source's order, contradicted by others. Use: 'The European teams decide too: no. Behind the pace car, one by one, they turn into the pits.'",
+  "Line 8: 'They still grip' is too absolute. Use: 'They cope better.'",
+  "Line 9: the two Porsches left first, not after the others. Use: 'He started third. Both Porsches ahead left first. He leads.'",
+  "Line 10: 'are waiting to take over' is unsupported and Motorz contradicts it. Use: 'Two teammates are entered to drive too.'",
+  "Title 3: 'Waited' has the same fault. Use: 'His Two Teammates Never Drove'."
+ ],
+ "unresolved": []
+}

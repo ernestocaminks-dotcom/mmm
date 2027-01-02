@@ -5,8 +5,8 @@ series:
 stage: "4 Script review"
 owner: "Retention Editor"
 waiting_on: "Retention Editor"
-next_step: "Two separate reviews: facts, and retention"
-rejections: 0
+next_step: "Round 2 of both reviews, draft 2"
+rejections: 1
 retention_pass:
 accuracy_pass:
 script_locked:
