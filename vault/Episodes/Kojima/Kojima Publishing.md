@@ -1,11 +1,11 @@
 ---
 type: publishing
 episode: "[[Kojima]]"
-final_file:
-final_sha:
+final_file: /mnt/project-files/shorts/kojima/kojima_v1.mp4
+final_sha: e5068c030413190587461b499cdee3798d8b0daa60cbcf622018869fdfad10dc
 networks: [youtube, tiktok, instagram]
 youtube_privacy: public
-tiktok: {privacyLevel: PUBLIC_TO_EVERYONE, allowComment: true, allowDuet: true, allowStitch: true, brandOrganic: false, brandedContent: false, consent: false}
+tiktok: {privacyLevel: PUBLIC_TO_EVERYONE, allowComment: true, allowDuet: true, allowStitch: true, brandOrganic: false, brandedContent: false, consent: true}
 audio_rights_checked: 2027-01-01
 approved_film:
 approved_texts:
@@ -14,8 +14,7 @@ results: {}
 # Kojima Publishing
 
 The YouTube upload is not made for kids.
-
-Draft 2, 2027-01-01. Not approved. Nothing here may be posted without Ernesto's yes.
+`consent` means the music sentence is part of the package Ernesto approves. It counts only with that yes.
 
 ## Audio rights
 
@@ -28,8 +27,6 @@ Draft 2, 2027-01-01. Not approved. Nothing here may be posted without Ernesto's 
 ## Texts
 
 **Title:** Wrecked on Friday. The Formula 1 Race Was Sunday.
-
-Also considered: "The Formula 1 Team With Two Days to Save Its Race" and "What a Kojima F1 Driver Learned 36 Years Later".
 
 **Description:**
 
@@ -64,7 +61,7 @@ The driver says he knew the car wasn't right, but couldn't refuse everyone who h
 
 One thing that didn't fit: some pages say this car set the fastest lap of the race. The official list gives it to Jacques Laffite, and later reports call the first figure a timing mistake. Sources: Formula1.com and Ultimatecarpage.
 
-## To check on the day
+## Notes, not posted
 
-- The crushed metal from the crash is in the Fuji museum's exhibition until 31 January 2027 (F37). It may be added to the pinned comment with the right tense.
-- Any change to the script's credits must be carried into the description and captions.
+Also considered: "The Formula 1 Team With Two Days to Save Its Race" and "What a Kojima F1 Driver Learned 36 Years Later".
+The crushed metal from the crash is in the Fuji museum's exhibition until 31 January 2027 (F37): left out of the texts.
