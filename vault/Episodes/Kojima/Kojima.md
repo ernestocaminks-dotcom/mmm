@@ -2,15 +2,15 @@
 type: "episode"
 title: "Wrecked on Friday. The Formula 1 Race Was Sunday."
 series:
-stage: "7 Quality check"
-owner: "Quality Controller"
-waiting_on: "Quality Controller"
-next_step: "Independent check of the finished film"
+stage: "8 Video approval"
+owner: "Ernesto"
+waiting_on: "Ernesto"
+next_step: "Ernesto approves the finished video and its package"
 rejections: 3
 retention_pass: 2027-01-01
 accuracy_pass: 2027-01-01
 script_locked: 2027-01-01
-quality_pass:
+quality_pass: 2027-01-02
 video_approved:
 published:
 video_url:

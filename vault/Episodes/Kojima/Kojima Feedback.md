@@ -122,3 +122,16 @@ One sentence: a film star faces down the inspector blocking his team's race car.
 **Remarks, not faults:** the two helpers in front smile at 53.3 s, the script says tired; the mechanic bares his teeth at 44.7 s, which may look like a grin; the roof straps stand off the metal at 12 s; the sheet bulges like a dome at 17 s; puddles have hard edges at 40.3 and 43 s; bare hand and hidden steering wheel at 38.3 s.
 
 **Needs a person's ears:** "last of the cars still running" (41.9 s), which two programs write as "car is still" when heard alone; the tone; the hard sound at the loop.
+
+## Quality Controller, round 2, 2027-01-02
+
+**Verdict: PASS** on `kojima_v2.mp4` (d0bb90b2). Both faults of round 1 are fixed. Full review in `Reviews/final 2.json`.
+
+- **Hands, shots 18 and 19:** same size, at his sides.
+- **Drop, shot 25:** comes out below the sill; rings thin and flat.
+- **Rest of the film:** the same as v1, compared frame by frame over 1,698 frames. The sound differs only from about 42.1 to 43.0 s.
+- **Measured:** -14.4 LUFS, true peak -1.3 dBFS, 56.6 s, 77.4 MB. Captions file equals the script, 206 of 206 words.
+- **Facts, rights, texts:** unchanged by fingerprint, pages opened again. Autosport refused curl and was read through the page reader.
+- **"Cars still running", 42 s:** better, not settled. Voxtral now writes it right. Qwen has it right in the sentence, but still "car is still" on a short clip, and so does the speech recogniser. Qwen also reports a very subtle click there; the waveform shows none.
+
+**Needs a person's ears:** that line at 42 s, the tone, and the hard sound at the loop. The smaller picture remarks of round 1 still stand.
