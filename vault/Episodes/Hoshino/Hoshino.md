@@ -2,10 +2,10 @@
 type: "episode"
 title: "Hoshino, Fuji 1985"
 series:
-stage: "2 Research"
-owner: "Researcher"
-waiting_on: "Researcher"
-next_step: "Every fact with an ID, a link and a label"
+stage: "3 Script"
+owner: "Scriptwriter"
+waiting_on: "Scriptwriter"
+next_step: "Script with a fact ID on every line"
 rejections: 0
 retention_pass:
 accuracy_pass:
