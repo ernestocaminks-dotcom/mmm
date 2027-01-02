@@ -139,3 +139,7 @@ One sentence: a film star faces down the inspector blocking his team's race car.
 ## Ernesto's approval, 2027-01-02
 
 Chose "Post it now" on the card for this exact film and package, and wrote at 05:38 UTC (00:38 in New York): "Publish the finished Kojima Short now using the existing final video and the exact posting package". YouTube Shorts, TikTok and Instagram Reels; if one network has a problem, post to the others and report what remains.
+
+## Posted, 2027-01-02
+
+Once to each network, 05:40 UTC (00:40 in New York). Each page was looked at from outside: YouTube's channel page and TikTok's page show it publicly, and the Instagram connector lists the reel. The receipt in `results` was typed over from 1Social's answers, because those are shown to Claude and not saved as a file. Pinned comments: Ernesto adds them by hand.

@@ -9,7 +9,7 @@ tiktok: {privacyLevel: PUBLIC_TO_EVERYONE, allowComment: true, allowDuet: true, 
 audio_rights_checked: 2027-01-01
 approved_film: d0bb90b2c7846cbc2f28878c332f597f68f51400074279e2bb7e1232534b32a6
 approved_texts: 047bf7635ac9f3e76665c2be55131bbfa35475ffa4f317a90b23a6305f406de3
-results: {}
+results: {"youtube": {"state": "posted", "url": "https://www.youtube.com/shorts/1Wg6vid31jM", "post": "8adb3e3f-d803-469f-a491-a93e8faa89d0", "delivery": "d2748880-91e8-4366-b630-f6a52a5aa2ea", "note": "", "retry": ""}, "tiktok": {"state": "posted", "url": "https://www.tiktok.com/@otto.did.what/video/7726080994096303374", "post": "12150f1c-44b4-48b7-bab3-7aa8855c2e23", "delivery": "7ec0e07f-82e2-452e-992d-eecc9ec440f1", "note": "", "retry": ""}, "instagram": {"state": "posted", "url": "https://www.instagram.com/reel/Dhrpf3AB2jH/", "post": "a1bb9409-06c3-4ef2-8e78-4fb4beed62ab", "delivery": "e26358a0-94cf-409c-b143-98c3b292e125", "note": "", "retry": ""}}
 ---
 # Kojima Publishing
 

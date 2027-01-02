@@ -39,3 +39,14 @@ Views read with `popular.py`. Search only shows a sample, and the upload dates w
 | The same Porsche, repaired with a rival's help, in Japanese | [19k](https://www.youtube.com/shorts/EALRS5-hOqM) | The channel's recent median was 9.8k over 48 Shorts |
 
 - The wording "JDM legend true story" is weak: median 812 views over 25 Shorts, none over 1M.
+
+## Car history Shorts (read 2 January 2027)
+
+Same method and limits as above. Details in [[_scouting 2027-01-02]].
+
+| Story | Views | Reading |
+|---|---|---|
+| Isuzu Gemini stunt adverts, in Japanese | [9.1M](https://www.youtube.com/shorts/Q9j1xDLqoU8), [500k](https://www.youtube.com/shorts/fZupi5jCYtY) | Interest in the real advert |
+| Kazuyoshi Hoshino, in Japanese | [1.0M](https://www.youtube.com/shorts/9DrrzUGpBso), [436k](https://www.youtube.com/shorts/XG7lgIMDsl0) | A strong person in Japan; [674](https://www.youtube.com/shorts/vixEn2G-Q7c) in English |
+| Herbert wins Le Mans, misses the podium | [944k](https://www.youtube.com/shorts/g2RRw4ZMSJs) in Japanese, [2.1k](https://www.youtube.com/shorts/Tf4funjxT4E) in English | Crowded in English |
+| Breedlove's jet car crash, 1964 | [3.3k](https://www.youtube.com/shorts/NOdVSx2rk04) | Told many times, weak |
