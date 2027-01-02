@@ -135,3 +135,7 @@ One sentence: a film star faces down the inspector blocking his team's race car.
 - **"Cars still running", 42 s:** better, not settled. Voxtral now writes it right. Qwen has it right in the sentence, but still "car is still" on a short clip, and so does the speech recogniser. Qwen also reports a very subtle click there; the waveform shows none.
 
 **Needs a person's ears:** that line at 42 s, the tone, and the hard sound at the loop. The smaller picture remarks of round 1 still stand.
+
+## Ernesto's approval, 2027-01-02
+
+Chose "Post it now" on the card for this exact film and package, and wrote at 05:38 UTC (00:38 in New York): "Publish the finished Kojima Short now using the existing final video and the exact posting package". YouTube Shorts, TikTok and Instagram Reels; if one network has a problem, post to the others and report what remains.

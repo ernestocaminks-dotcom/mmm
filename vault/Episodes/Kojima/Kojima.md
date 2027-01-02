@@ -11,7 +11,7 @@ retention_pass: 2027-01-01
 accuracy_pass: 2027-01-01
 script_locked: 2027-01-01
 quality_pass: 2027-01-02
-video_approved:
+video_approved: 2027-01-02
 published:
 video_url:
 views:

@@ -7,8 +7,8 @@ networks: [youtube, tiktok, instagram]
 youtube_privacy: public
 tiktok: {privacyLevel: PUBLIC_TO_EVERYONE, allowComment: true, allowDuet: true, allowStitch: true, brandOrganic: false, brandedContent: false, consent: true}
 audio_rights_checked: 2027-01-01
-approved_film:
-approved_texts:
+approved_film: d0bb90b2c7846cbc2f28878c332f597f68f51400074279e2bb7e1232534b32a6
+approved_texts: 047bf7635ac9f3e76665c2be55131bbfa35475ffa4f317a90b23a6305f406de3
 results: {}
 ---
 # Kojima Publishing
