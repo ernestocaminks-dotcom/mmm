@@ -1,15 +1,15 @@
 ---
 type: "episode"
-title: "Hoshino, Fuji 1985"
+title: "He Won the Race. Why Was He Angry?"
 series:
-stage: "4 Script review"
-owner: "Retention Editor"
-waiting_on: "Retention Editor"
-next_step: "Round 2 of both reviews, draft 2"
+stage: "6 Production"
+owner: "Producer"
+waiting_on: "Producer"
+next_step: "Voice, shots, sound, film"
 rejections: 1
-retention_pass:
-accuracy_pass:
-script_locked:
+retention_pass: 2027-01-02
+accuracy_pass: 2027-01-02
+script_locked: 2027-01-02
 quality_pass:
 video_approved:
 published:

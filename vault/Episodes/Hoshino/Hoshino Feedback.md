@@ -82,3 +82,26 @@ The 1985 broadcast could not be opened from here: YouTube asks for a sign-in aga
 **For the fact table:** F7 should separate the withdrawal (corroborated) from the decision before the start (Motor Sport alone). F9 should carry the Motorz line about aquaplaning. F17's suggested "Two other drivers are waiting" should go. F28 can name the winners check.
 
 **For the Producer:** the rear wing is dark blue in the press photo, not black (F26).
+
+## Round 2, retention editor, 2027-01-02
+
+**Verdict:** PASS on draft 2. Hook 9, clarity 8, escalation 8, payoff 8, reason to watch the next one 8. My judgement, not measurements.
+
+- **0 to 3 s:** win, then "angry" before second 2. I stay.
+- **3 to 10 s:** a spin, a climbing puddle, the question, the answer. The wait now moves.
+- **Accuracy:** all 13 lines true as worded; pages opened again.
+- **Writer's refusals:** right on lines 1, 7 and 10. My "he chose to drive alone" was too strong.
+- **Weakest:** Line 12, 9 seconds: it holds only if the clock stopping and the return to his face land on the words. 'Next one' is a bare 8: an arguable question and a loop, no promise of another story.
+- **Beside Kojima:** Different enough: a decision against a wait, not a rebuild against a clock. Same track, rain and closing loop, so do not post them back to back.
+- **Optional:** Not faults. (a) Lines 1, 10 and 12 mean the same magazine: the description should name Web Motor Magazine once as the source of all three. (b) The note says the organisers' count does not say 'paid'. Motor Sport does: 'According to the organisers 83,100 spectators had paid their money'. 'Are waiting' may stay.
+
+## Round 2, accuracy review, researcher, 2027-01-02
+
+**Verdict:** PASS on draft 2. All 13 lines are true as worded, and the five faults of round 1 are repaired. I opened the sources again; they are listed in `Reviews/facts 2.json`.
+
+- **"He drove on in anger":** no more than the caption. It leaves out the runaway lead and claims no choice.
+- **Stamp credit in lines 2 and 6:** enough. The voice attributes each claim to the man who made it, as the rules ask. The stamp adds the magazine and must stay readable.
+- **"He wins this race. He's angry":** true, with the credit in the same sentence.
+- **"The decision" before the European no:** the right order in Motor Sport and autosport web. It names nobody, so it needs no credit.
+- **"Are waiting", line 13:** passes. The count is for the whole day, and the sign says whose count it is. "Have paid" would also be supported: Motor Sport writes that, according to the organisers, 83,100 "had paid their money". The note in the script that says otherwise is wrong.
+- **Titles:** all three hold. With title 1, the description must credit the magazine for the anger. It must also give Matsumoto's version of why nobody took over.

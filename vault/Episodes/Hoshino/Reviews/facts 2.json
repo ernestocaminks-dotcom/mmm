@@ -1,0 +1,137 @@
+{
+ "gate": "facts",
+ "reviewer": "shorts-researcher",
+ "date": "2027-01-02",
+ "verdict": "PASS",
+ "fingerprint": "b14baf60ac631661382b42b1ac058fcfdd3868f93327875ec22341ee5d687528",
+ "lines": {
+  "1": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://web.motormagazine.co.jp/_ct/17258178",
+    "https://motorsports.jaf.or.jp/results/search/1985/race/1985-9999-89",
+    "https://plaza.rakuten.co.jp/norizowimpul/diary/202001050001"
+   ],
+   "note": "F15, F20, F26. 'He's angry, a Japanese magazine reports' says no more than the caption, and the credit sits in the same sentence. REPORTED on the face. ANGRY and THE WINNER hold."
+  },
+  "2": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.motorsportmagazine.com/archive/article/november-1985/21/world-endurance-championship/",
+    "https://motorsports.jaf.or.jp/results/search/1985/race/1985-9999-89"
+   ],
+   "note": "F1, F3. True. The rule asks the voice to attribute a single account: it does, to the man who said it. The stamp names the magazine. Enough, if readable on both shots."
+  },
+  "3": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://ameblo.jp/machinehero/entry-12624342780.html",
+    "https://motorsports.jaf.or.jp/results/search/1985/race/1985-9999-89"
+   ],
+   "note": "F4. Ticket 11:00, start 13:55. 'Delayed' is true with or without the trial laps."
+  },
+  "4": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://motorsports.jaf.or.jp/results/search/1985/race/1985-9999-89",
+    "https://www.as-web.jp/racing-on/687050",
+    "https://www.motorsportmagazine.com/archive/article/november-1985/21/world-endurance-championship/"
+   ],
+   "note": "F6. Shortened race corroborated, no decider named, so no spoken credit is needed. The place before line 5 is right: Motor Sport gives the decision first and then the Europeans' no, and autosport web gives the cut first and then the withdrawals. One strip losing most of its boxes fits two hours or 76 laps out of 226."
+  },
+  "5": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.motorsportmagazine.com/archive/article/november-1985/21/world-endurance-championship/",
+    "https://www.as-web.jp/racing-on/687050",
+    "https://www.racingsportscars.com/results/Fuji-1985-10-06.html",
+    "https://motorsports.jaf.or.jp/results/search/1985/race/1985-9999-89",
+    "https://plaza.rakuten.co.jp/norizowimpul/diary/202001050001",
+    "https://motorz.jp/race/36830"
+   ],
+   "note": "F7, F36. My round 1 wording. 'Decide too' claims no moment before the pace car laps."
+  },
+  "6": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.motorsportmagazine.com/archive/article/november-1985/21/world-endurance-championship/",
+    "https://ameblo.jp/jkatais/entry-12617659300.html"
+   ],
+   "note": "F9, F10. Tyres: two sources. The accidents are attributed aloud to the driver who raised them, and the stamp names the magazine: enough. 'Later' and the indoor table fit the prize-giving."
+  },
+  "7": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.racingsportscars.com/results/Fuji-1985-10-06.html",
+    "https://motorsports.jaf.or.jp/results/search/1985/race/1985-9999-89",
+    "https://www.motorsportmagazine.com/archive/article/november-1985/21/world-endurance-championship/",
+    "https://ameblo.jp/jkatais/entry-12617659300.html",
+    "https://motorz.jp/race/36830",
+    "https://web.motormagazine.co.jp/_ct/17258178"
+   ],
+   "note": "F8, F9, F26. 'Cope better' and the tyre that lifts for a moment fit both Motor Sport and Motorz."
+  },
+  "8": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://motorsports.jaf.or.jp/results/search/1985/race/1985-9999-89",
+    "https://www.racingsportscars.com/results/Fuji-1985-10-06.html",
+    "https://ameblo.jp/jkatais/entry-12617659300.html",
+    "https://plaza.rakuten.co.jp/norizowimpul/diary/202001050001",
+    "https://www.as-web.jp/racing-on/687050"
+   ],
+   "note": "F14. Order repaired. Both Porsches: 0 laps, already in the pits in the grandstand witness's photo caption, on lap 1 in the fan's account."
+  },
+  "9": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.racingsportscars.com/results/Fuji-1985-10-06.html",
+    "https://www.racingsportscars.com/photo/Fuji-1985-10-06.html",
+    "https://web.motormagazine.co.jp/_ct/17258178",
+    "https://www.as-web.jp/racing-on/687050",
+    "https://motorz.jp/race/36830"
+   ],
+   "note": "F15, F17. Sixteen classified; both teammates entered and not starting. No claim that they stood ready."
+  },
+  "10": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://web.motormagazine.co.jp/_ct/17258178",
+    "https://www.as-web.jp/racing-on/687050",
+    "https://motorz.jp/race/36830"
+   ],
+   "note": "F19. The caption gives his angry runaway drive as the reason the two never drove. 'He drove on in anger' says the same and less: no runaway, no choice, no refusal. autosport web: kept in because he knew the track surface. Two publishers, both credited, ACCOUNTS DIFFER on screen. Matsumoto's version must be in the description."
+  },
+  "11": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://motorsports.jaf.or.jp/results/search/1985/race/1985-9999-89",
+    "https://www.motorsportmagazine.com/archive/article/november-1985/21/world-endurance-championship/",
+    "https://www.racingsportscars.com/results/Fuji-1985-10-06.html",
+    "https://www.as-web.jp/racing-on/687050",
+    "https://web.motormagazine.co.jp/_ct/17258178",
+    "https://www.racingsportscars.com/championship/World%20Championship.html",
+    "https://jahfa.jp/en/inductees/069KenjiroShinozuka.html"
+   ],
+   "note": "F15, F28. Unchanged in meaning since round 1, where I read the 347 winner lines; the sign now carries the limit 'on 4 wheels'. Formula One and karting not checked from a list."
+  },
+  "12": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://web.motormagazine.co.jp/_ct/17258178"
+   ],
+   "note": "F17, F20, F26. Both points in the order of the caption, nobody accused, credited. 'How tense drivers are' is the plain meaning."
+  },
+  "13": {
+   "verdict": "TRUE AS WORDED",
+   "opened": [
+    "https://www.motorsportmagazine.com/archive/article/november-1985/21/world-endurance-championship/",
+    "https://motorsports.jaf.or.jp/results/search/1985/race/1985-9999-89",
+    "https://web.motormagazine.co.jp/_ct/17258178"
+   ],
+   "note": "F29. Passes. The count is the day's attendance, not a count at one moment; the sign ORGANISERS' COUNT and 'the organisers say' carry that. Motor Sport describes the soaked crowd before the start. The script's note is wrong on one point: Motor Sport does say that, according to the organisers, 83,100 'had paid their money', so 'have paid' is also supported."
+  }
+ },
+ "faults": [],
+ "unresolved": []
+}
