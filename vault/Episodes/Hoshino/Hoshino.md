@@ -2,10 +2,10 @@
 type: "episode"
 title: "He Won the Race. Why Was He Angry?"
 series:
-stage: "6 Production"
-owner: "Producer"
-waiting_on: "Producer"
-next_step: "Voice, shots, sound, film"
+stage: "7 Quality check"
+owner: "Quality Controller"
+waiting_on: "Quality Controller"
+next_step: "Independent check of the finished film"
 rejections: 1
 retention_pass: 2027-01-02
 accuracy_pass: 2027-01-02

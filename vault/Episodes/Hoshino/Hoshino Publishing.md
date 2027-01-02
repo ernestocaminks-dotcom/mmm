@@ -1,8 +1,8 @@
 ---
 type: publishing
 episode: "[[Hoshino]]"
-final_file:
-final_sha:
+final_file: /mnt/project-files/shorts/hoshino/hoshino_v1.mp4
+final_sha: 1e22d6e0e985836c334f05765b1dfe39ecc9fd63d1fb27a0e8a9ac8bf6818769
 networks: [youtube, tiktok, instagram]
 youtube_privacy: public
 tiktok: {privacyLevel: PUBLIC_TO_EVERYONE, allowComment: true, allowDuet: true, allowStitch: true, brandOrganic: false, brandedContent: false, consent: true}
